@@ -1,0 +1,9 @@
+{
+  "name": "hosabowl",
+  "compatibility_date": "2026-12-30",
+  "assets": { "directory": "./public" },
+  "routes": [
+    { "pattern": "hosabowl.win", "custom_domain": true },
+    { "pattern": "www.hosabowl.win", "custom_domain": true }
+  ]
+}
