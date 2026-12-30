@@ -2,6 +2,7 @@
 (function (root) {
   'use strict';
   root.io = function io(base, opts) {
+    if (typeof base === 'object') { opts = base; base = undefined; }
     const origin = typeof base === 'string' ? base : root.location.origin;
     const url = origin.replace(/^http/, 'ws') + '/ws';
     const handlers = {};
