@@ -12388,5 +12388,1608 @@
 "source": "General medical terms (study set)",
 "origin": "generated",
 "id": "sx-1084"
+},
+{
+"category": "Infection Control",
+"question": "What is the term for a small living organism that can only be seen with a microscope?",
+"answer": "Microorganism",
+"acceptable": [
+"microbe"
+],
+"source": "Based on DHO Health Science, 10th ed., p. 420",
+"origin": "generated",
+"id": "sx-1085"
+},
+{
+"category": "Infection Control",
+"question": "Microorganisms that live on or in the body and help maintain normal processes are called what?",
+"answer": "Normal flora",
+"acceptable": [
+"flora"
+],
+"source": "Based on DHO Health Science, 10th ed., p. 420",
+"origin": "generated",
+"id": "sx-1086"
+},
+{
+"category": "Infection Control",
+"question": "What is an organism that lives in or on another species and takes nutrients at the host's expense?",
+"answer": "Parasite",
+"acceptable": [],
+"source": "Based on DHO Health Science, 10th ed., p. 420",
+"origin": "generated",
+"id": "sx-1087"
+},
+{
+"category": "Infection Control",
+"question": "What environment temperature is ideal for the growth of most pathogens?",
+"answer": "Body temperature",
+"acceptable": [
+"warm"
+],
+"source": "Based on DHO Health Science, 10th ed., p. 420",
+"origin": "generated",
+"id": "sx-1088"
+},
+{
+"category": "Infection Control",
+"question": "What bacterium is normal in the large intestine but causes infection if it enters the urinary tract?",
+"answer": "Escherichia coli",
+"acceptable": [
+"E. coli",
+"e coli"
+],
+"source": "Based on DHO Health Science, 10th ed., p. 420",
+"origin": "generated",
+"id": "sx-1089"
+},
+{
+"category": "Infection Control",
+"question": "Cocci that occur in pairs are called what?",
+"answer": "Diplococci",
+"acceptable": [
+"diplococcus"
+],
+"source": "Based on DHO Health Science, 10th ed., p. 420-421",
+"origin": "generated",
+"id": "sx-1090"
+},
+{
+"category": "Infection Control",
+"question": "Cocci that occur in chains are called what?",
+"answer": "Streptococci",
+"acceptable": [
+"streptococcus"
+],
+"source": "Based on DHO Health Science, 10th ed., p. 420-421",
+"origin": "generated",
+"id": "sx-1091"
+},
+{
+"category": "Infection Control",
+"question": "Cocci that occur in clusters are called what?",
+"answer": "Staphylococci",
+"acceptable": [
+"staphylococcus"
+],
+"source": "Based on DHO Health Science, 10th ed., p. 420-421",
+"origin": "generated",
+"id": "sx-1092"
+},
+{
+"category": "Infection Control",
+"question": "What shape are bacteria called spirilla?",
+"answer": "Spiral or corkscrew",
+"acceptable": [
+"spiral",
+"corkscrew"
+],
+"source": "Based on DHO Health Science, 10th ed., p. 420-421",
+"origin": "generated",
+"id": "sx-1093"
+},
+{
+"category": "Infection Control",
+"question": "What thick-walled capsules let some bacilli survive poor growth conditions?",
+"answer": "Spores",
+"acceptable": [
+"spore"
+],
+"source": "Based on DHO Health Science, 10th ed., p. 420-421",
+"origin": "generated",
+"id": "sx-1094"
+},
+{
+"category": "Infection Control",
+"question": "What threadlike projections help some bacilli move?",
+"answer": "Flagella",
+"acceptable": [
+"flagellum"
+],
+"source": "Based on DHO Health Science, 10th ed., p. 420-421",
+"origin": "generated",
+"id": "sx-1095"
+},
+{
+"category": "Infection Control",
+"question": "What food-borne illness is caused by a bacillus found in contaminated food?",
+"answer": "Listeriosis",
+"acceptable": [
+"listeria"
+],
+"source": "Based on DHO Health Science, 10th ed., p. 420-421",
+"origin": "generated",
+"id": "sx-1096"
+},
+{
+"category": "Infection Control",
+"question": "What does the abbreviation VRE stand for?",
+"answer": "Vancomycin-resistant enterococcus",
+"acceptable": [],
+"source": "Based on DHO Health Science, 10th ed., p. 420-421",
+"origin": "generated",
+"id": "sx-1097"
+},
+{
+"category": "Infection Control",
+"question": "What one-celled animal-like organisms cause malaria and amebic dysentery?",
+"answer": "Protozoa",
+"acceptable": [
+"protozoan",
+"protozoans"
+],
+"source": "Based on DHO Health Science, 10th ed., p. 422",
+"origin": "generated",
+"id": "sx-1098"
+},
+{
+"category": "Infection Control",
+"question": "What simple plant-like organisms cause ringworm and athlete's foot?",
+"answer": "Fungi",
+"acceptable": [
+"fungus"
+],
+"source": "Based on DHO Health Science, 10th ed., p. 422",
+"origin": "generated",
+"id": "sx-1099"
+},
+{
+"category": "Infection Control",
+"question": "What two forms of fungi can be pathogenic?",
+"answer": "Yeasts and molds",
+"acceptable": [
+"yeast mold"
+],
+"source": "Based on DHO Health Science, 10th ed., p. 422",
+"origin": "generated",
+"id": "sx-1100"
+},
+{
+"category": "Infection Control",
+"question": "Antibiotics do not kill which plant-like class of pathogens?",
+"answer": "Fungi",
+"acceptable": [
+"fungus"
+],
+"source": "Based on DHO Health Science, 10th ed., p. 422",
+"origin": "generated",
+"id": "sx-1101"
+},
+{
+"category": "Infection Control",
+"question": "What parasitic microorganisms, carried by fleas, lice, ticks, and mites, cannot live outside another organism's cells?",
+"answer": "Rickettsiae",
+"acceptable": [
+"rickettsia"
+],
+"source": "Based on DHO Health Science, 10th ed., p. 422",
+"origin": "generated",
+"id": "sx-1102"
+},
+{
+"category": "Infection Control",
+"question": "Rickettsiae cause typhus and which spotted fever?",
+"answer": "Rocky Mountain spotted fever",
+"acceptable": [],
+"source": "Based on DHO Health Science, 10th ed., p. 422",
+"origin": "generated",
+"id": "sx-1103"
+},
+{
+"category": "Infection Control",
+"question": "What type of microscope is needed to see viruses?",
+"answer": "Electron microscope",
+"acceptable": [
+"electron"
+],
+"source": "Based on DHO Health Science, 10th ed., p. 422",
+"origin": "generated",
+"id": "sx-1104"
+},
+{
+"category": "Infection Control",
+"question": "How many injections make up the hepatitis B vaccine series described in DHO?",
+"answer": "Three",
+"acceptable": [
+"3"
+],
+"source": "Based on DHO Health Science, 10th ed., p. 423-424",
+"origin": "generated",
+"id": "sx-1105"
+},
+{
+"category": "Infection Control",
+"question": "Under federal law, who must pay for the hepatitis B vaccine for workers with occupational exposure?",
+"answer": "The employer",
+"acceptable": [
+"employer"
+],
+"source": "Based on DHO Health Science, 10th ed., p. 423-424",
+"origin": "generated",
+"id": "sx-1106"
+},
+{
+"category": "Infection Control",
+"question": "What disease is caused by HIV and suppresses the immune system?",
+"answer": "AIDS",
+"acceptable": [
+"acquired immune deficiency syndrome"
+],
+"source": "Based on DHO Health Science, 10th ed., p. 423-424",
+"origin": "generated",
+"id": "sx-1107"
+},
+{
+"category": "Infection Control",
+"question": "What multicellular parasites are commonly called worms or flukes?",
+"answer": "Helminths",
+"acceptable": [
+"helminth"
+],
+"source": "Based on DHO Health Science, 10th ed., p. 423-424",
+"origin": "generated",
+"id": "sx-1108"
+},
+{
+"category": "Infection Control",
+"question": "Trichinosis is contracted by eating raw or undercooked what?",
+"answer": "Pork",
+"acceptable": [],
+"source": "Based on DHO Health Science, 10th ed., p. 423-424",
+"origin": "generated",
+"id": "sx-1109"
+},
+{
+"category": "Infection Control",
+"question": "What helminth is also known as pinworm infection?",
+"answer": "Enterobiasis",
+"acceptable": [],
+"source": "Based on DHO Health Science, 10th ed., p. 423-424",
+"origin": "generated",
+"id": "sx-1110"
+},
+{
+"category": "Infection Control",
+"question": "What type of infection originates inside the body?",
+"answer": "Endogenous",
+"acceptable": [],
+"source": "Based on DHO Health Science, 10th ed., p. 424-425",
+"origin": "generated",
+"id": "sx-1111"
+},
+{
+"category": "Infection Control",
+"question": "What type of infection originates outside the body?",
+"answer": "Exogenous",
+"acceptable": [],
+"source": "Based on DHO Health Science, 10th ed., p. 424-425",
+"origin": "generated",
+"id": "sx-1112"
+},
+{
+"category": "Infection Control",
+"question": "What type of infection occurs when the body's defenses are weak?",
+"answer": "Opportunistic",
+"acceptable": [],
+"source": "Based on DHO Health Science, 10th ed., p. 424-425",
+"origin": "generated",
+"id": "sx-1113"
+},
+{
+"category": "Infection Control",
+"question": "What healthcare job title describes the professional who runs infection control programs?",
+"answer": "Infection preventionist",
+"acceptable": [
+"infection control professional"
+],
+"source": "Based on DHO Health Science, 10th ed., p. 424-425",
+"origin": "generated",
+"id": "sx-1114"
+},
+{
+"category": "Infection Control",
+"question": "In the chain of infection, what is the way a pathogen escapes the reservoir called?",
+"answer": "Portal of exit",
+"acceptable": [],
+"source": "Based on DHO Health Science, 10th ed., p. 424-425",
+"origin": "generated",
+"id": "sx-1115"
+},
+{
+"category": "Infection Control",
+"question": "In the chain of infection, how a pathogen travels to a new host is called what?",
+"answer": "Mode of transmission",
+"acceptable": [
+"transmission"
+],
+"source": "Based on DHO Health Science, 10th ed., p. 424-425",
+"origin": "generated",
+"id": "sx-1116"
+},
+{
+"category": "Infection Control",
+"question": "In the chain of infection, the way a pathogen enters a new host is called what?",
+"answer": "Portal of entry",
+"acceptable": [],
+"source": "Based on DHO Health Science, 10th ed., p. 424-425",
+"origin": "generated",
+"id": "sx-1117"
+},
+{
+"category": "Infection Control",
+"question": "What tiny hairlike structures line the respiratory tract and push pathogens out?",
+"answer": "Cilia",
+"acceptable": [],
+"source": "Based on DHO Health Science, 10th ed., p. 424-425",
+"origin": "generated",
+"id": "sx-1118"
+},
+{
+"category": "Infection Control",
+"question": "What stomach secretion destroys many pathogens as a body defense?",
+"answer": "Hydrochloric acid",
+"acceptable": [],
+"source": "Based on DHO Health Science, 10th ed., p. 426",
+"origin": "generated",
+"id": "sx-1119"
+},
+{
+"category": "Infection Control",
+"question": "What word describes an object that is free of all organisms, pathogenic and nonpathogenic?",
+"answer": "Sterile",
+"acceptable": [],
+"source": "Based on DHO Health Science, 10th ed., p. 426",
+"origin": "generated",
+"id": "sx-1120"
+},
+{
+"category": "Infection Control",
+"question": "What word means an object may contain organisms and pathogens?",
+"answer": "Contaminated",
+"acceptable": [],
+"source": "Based on DHO Health Science, 10th ed., p. 426",
+"origin": "generated",
+"id": "sx-1121"
+},
+{
+"category": "Infection Control",
+"question": "Vaccination of enough people to protect the whole community is called what?",
+"answer": "Herd immunity",
+"acceptable": [
+"community immunity"
+],
+"source": "Based on DHO Health Science, 10th ed., p. 426",
+"origin": "generated",
+"id": "sx-1122"
+},
+{
+"category": "Infection Control",
+"question": "How many essential moments for hand hygiene does the World Health Organization describe?",
+"answer": "Five",
+"acceptable": [
+"5"
+],
+"source": "Based on DHO Health Science, 10th ed., p. 427-429",
+"origin": "generated",
+"id": "sx-1123"
+},
+{
+"category": "Infection Control",
+"question": "Alcohol hand rubs should contain at least what percentage of alcohol, according to DHO?",
+"answer": "60 percent",
+"acceptable": [
+"60",
+"60%"
+],
+"source": "Based on DHO Health Science, 10th ed., p. 427-429",
+"origin": "generated",
+"id": "sx-1124"
+},
+{
+"category": "Infection Control",
+"question": "When washing hands, in which direction should the fingertips point?",
+"answer": "Downward",
+"acceptable": [
+"down"
+],
+"source": "Based on DHO Health Science, 10th ed., p. 427-429",
+"origin": "generated",
+"id": "sx-1125"
+},
+{
+"category": "Infection Control",
+"question": "What should you use to turn a faucet off after washing your hands?",
+"answer": "A dry paper towel",
+"acceptable": [
+"paper towel",
+"dry towel"
+],
+"source": "Based on DHO Health Science, 10th ed., p. 427-429",
+"origin": "generated",
+"id": "sx-1126"
+},
+{
+"category": "Infection Control",
+"question": "Why should a wet towel not be used to turn off a faucet?",
+"answer": "Pathogens travel through it",
+"acceptable": [
+"pathogens",
+"germs pass through",
+"contamination"
+],
+"source": "Based on DHO Health Science, 10th ed., p. 427-429",
+"origin": "generated",
+"id": "sx-1127"
+},
+{
+"category": "Infection Control",
+"question": "What is the use of microorganisms or biologic agents as weapons called?",
+"answer": "Bioterrorism",
+"acceptable": [],
+"source": "Based on DHO Health Science, 10th ed., p. 430-431",
+"origin": "generated",
+"id": "sx-1128"
+},
+{
+"category": "Infection Control",
+"question": "Which highly contagious bioterrorism agent is caused by the variola virus?",
+"answer": "Smallpox",
+"acceptable": [],
+"source": "Based on DHO Health Science, 10th ed., p. 430-431",
+"origin": "generated",
+"id": "sx-1129"
+},
+{
+"category": "Infection Control",
+"question": "Anthrax is caused by the spores of what bacterium?",
+"answer": "Bacillus anthracis",
+"acceptable": [],
+"source": "Based on DHO Health Science, 10th ed., p. 430-431",
+"origin": "generated",
+"id": "sx-1130"
+},
+{
+"category": "Infection Control",
+"question": "What plague bacterium is usually transmitted by infected flea bites?",
+"answer": "Yersinia pestis",
+"acceptable": [],
+"source": "Based on DHO Health Science, 10th ed., p. 430-431",
+"origin": "generated",
+"id": "sx-1131"
+},
+{
+"category": "Infection Control",
+"question": "What highly toxic protein comes from the seeds of the castor oil plant?",
+"answer": "Ricin",
+"acceptable": [],
+"source": "Based on DHO Health Science, 10th ed., p. 430-431",
+"origin": "generated",
+"id": "sx-1132"
+},
+{
+"category": "Infection Control",
+"question": "What paralytic illness is caused by a nerve toxin from Clostridium botulinum?",
+"answer": "Botulism",
+"acceptable": [],
+"source": "Based on DHO Health Science, 10th ed., p. 430-431",
+"origin": "generated",
+"id": "sx-1133"
+},
+{
+"category": "Infection Control",
+"question": "What bioterrorism disease, common in rabbits and ticks, is caused by Francisella tularensis?",
+"answer": "Tularemia",
+"acceptable": [],
+"source": "Based on DHO Health Science, 10th ed., p. 430-431",
+"origin": "generated",
+"id": "sx-1134"
+},
+{
+"category": "Infection Control",
+"question": "Ebola and Marburg viruses cause what type of fever?",
+"answer": "Hemorrhagic fever",
+"acceptable": [
+"hemorrhagic"
+],
+"source": "Based on DHO Health Science, 10th ed., p. 430-431",
+"origin": "generated",
+"id": "sx-1135"
+},
+{
+"category": "Infection Control",
+"question": "Which form of anthrax causes death in most of its victims?",
+"answer": "Inhalation anthrax",
+"acceptable": [
+"pulmonary",
+"inhalation"
+],
+"source": "Based on DHO Health Science, 10th ed., p. 430-431",
+"origin": "generated",
+"id": "sx-1136"
+},
+{
+"category": "Infection Control",
+"question": "In what year did OSHA establish the Bloodborne Pathogens Standard?",
+"answer": "1991",
+"acceptable": [],
+"source": "Based on DHO Health Science, 10th ed., p. 432-434",
+"origin": "generated",
+"id": "sx-1137"
+},
+{
+"category": "Infection Control",
+"question": "Besides HIV and hepatitis B, what other virus is a major bloodborne pathogen concern?",
+"answer": "Hepatitis C",
+"acceptable": [
+"HCV"
+],
+"source": "Based on DHO Health Science, 10th ed., p. 432-434",
+"origin": "generated",
+"id": "sx-1138"
+},
+{
+"category": "Infection Control",
+"question": "#DROP",
+"answer": "Hepatitis B or hepatitis C",
+"acceptable": [
+"hepatitis B",
+"hepatitis C",
+"HBV",
+"HCV"
+],
+"source": "Based on DHO Health Science, 10th ed., p. 432-434",
+"origin": "generated",
+"id": "sx-1139"
+},
+{
+"category": "Infection Control",
+"question": "In what year did the CDC first develop standard precautions, according to DHO?",
+"answer": "1985",
+"acceptable": [],
+"source": "Based on DHO Health Science, 10th ed., p. 432-434",
+"origin": "generated",
+"id": "sx-1140"
+},
+{
+"category": "Infection Control",
+"question": "How often must an employer's written exposure control plan be updated?",
+"answer": "Annually",
+"acceptable": [
+"yearly",
+"once a year"
+],
+"source": "Based on DHO Health Science, 10th ed., p. 432-434",
+"origin": "generated",
+"id": "sx-1141"
+},
+{
+"category": "Infection Control",
+"question": "What 2000 law led OSHA to revise the Bloodborne Pathogens Standard to require safer needle devices?",
+"answer": "Needlestick Safety and Prevention Act",
+"acceptable": [
+"Needlestick Safety Act"
+],
+"source": "Based on DHO Health Science, 10th ed., p. 432-434",
+"origin": "generated",
+"id": "sx-1142"
+},
+{
+"category": "Infection Control",
+"question": "Employers with more than 11 employees must keep what log for needle injuries?",
+"answer": "Sharps injury log",
+"acceptable": [
+"sharps log"
+],
+"source": "Based on DHO Health Science, 10th ed., p. 432-434",
+"origin": "generated",
+"id": "sx-1143"
+},
+{
+"category": "Infection Control",
+"question": "What percent bleach solution is given as an example for decontaminating blood spills?",
+"answer": "10 percent",
+"acceptable": [
+"10",
+"10%"
+],
+"source": "Based on DHO Health Science, 10th ed., p. 436-440",
+"origin": "generated",
+"id": "sx-1144"
+},
+{
+"category": "Infection Control",
+"question": "After use, a disposable needle should never be bent, broken, or what?",
+"answer": "Recapped",
+"acceptable": [
+"recap"
+],
+"source": "Based on DHO Health Science, 10th ed., p. 436-440",
+"origin": "generated",
+"id": "sx-1145"
+},
+{
+"category": "Infection Control",
+"question": "What should be used to avoid mouth-to-mouth contact during resuscitation?",
+"answer": "A mouthpiece or resuscitation device",
+"acceptable": [
+"mouthpiece",
+"resuscitation device",
+"barrier device"
+],
+"source": "Based on DHO Health Science, 10th ed., p. 436-440",
+"origin": "generated",
+"id": "sx-1146"
+},
+{
+"category": "Infection Control",
+"question": "When removing the first glove, you grasp which surface with the other gloved hand?",
+"answer": "The outside",
+"acceptable": [
+"outside"
+],
+"source": "Based on DHO Health Science, 10th ed., p. 436-440",
+"origin": "generated",
+"id": "sx-1147"
+},
+{
+"category": "Infection Control",
+"question": "When removing a gown, which side do you fold inward?",
+"answer": "The contaminated outside",
+"acceptable": [
+"outside",
+"contaminated side"
+],
+"source": "Based on DHO Health Science, 10th ed., p. 436-440",
+"origin": "generated",
+"id": "sx-1148"
+},
+{
+"category": "Infection Control",
+"question": "What machine uses steam under pressure to sterilize equipment?",
+"answer": "Autoclave",
+"acceptable": [],
+"source": "Based on DHO Health Science, 10th ed., p. 441-444",
+"origin": "generated",
+"id": "sx-1149"
+},
+{
+"category": "Infection Control",
+"question": "How long do autoclaved items usually remain sterile if the wrap stays intact and dry?",
+"answer": "30 days",
+"acceptable": [
+"30"
+],
+"source": "Based on DHO Health Science, 10th ed., p. 441-444",
+"origin": "generated",
+"id": "sx-1150"
+},
+{
+"category": "Infection Control",
+"question": "What tape or capsule changes appearance to show an item went through sterilization?",
+"answer": "Autoclave indicator",
+"acceptable": [
+"indicator",
+"autoclave tape"
+],
+"source": "Based on DHO Health Science, 10th ed., p. 441-444",
+"origin": "generated",
+"id": "sx-1151"
+},
+{
+"category": "Infection Control",
+"question": "Which sterilization method uses high heat for a long time without moisture?",
+"answer": "Dry heat",
+"acceptable": [],
+"source": "Based on DHO Health Science, 10th ed., p. 441-444",
+"origin": "generated",
+"id": "sx-1152"
+},
+{
+"category": "Infection Control",
+"question": "Why must wrapped items be dried before removal from an autoclave?",
+"answer": "Wet surfaces let organisms infiltrate",
+"acceptable": [
+"moisture lets organisms in",
+"contamination",
+"wet"
+],
+"source": "Based on DHO Health Science, 10th ed., p. 441-444",
+"origin": "generated",
+"id": "sx-1153"
+},
+{
+"category": "Infection Control",
+"question": "In an autoclave, packages should be placed on their sides or flat?",
+"answer": "On their sides",
+"acceptable": [
+"sides"
+],
+"source": "Based on DHO Health Science, 10th ed., p. 441-444",
+"origin": "generated",
+"id": "sx-1154"
+},
+{
+"category": "Infection Control",
+"question": "What kind of water should be used to fill an autoclave reservoir?",
+"answer": "Distilled water",
+"acceptable": [
+"distilled"
+],
+"source": "Based on DHO Health Science, 10th ed., p. 446-449",
+"origin": "generated",
+"id": "sx-1155"
+},
+{
+"category": "Infection Control",
+"question": "Why is chemical disinfection not considered sterilization?",
+"answer": "It does not reliably kill spores and viruses",
+"acceptable": [
+"does not kill spores",
+"spores survive"
+],
+"source": "Based on DHO Health Science, 10th ed., p. 446-449",
+"origin": "generated",
+"id": "sx-1156"
+},
+{
+"category": "Infection Control",
+"question": "What must completely cover instruments during chemical disinfection?",
+"answer": "The disinfectant solution",
+"acceptable": [
+"solution",
+"chemical"
+],
+"source": "Based on DHO Health Science, 10th ed., p. 446-449",
+"origin": "generated",
+"id": "sx-1157"
+},
+{
+"category": "Infection Control",
+"question": "What percentage of isopropyl alcohol is listed as a chemical disinfectant?",
+"answer": "90 percent",
+"acceptable": [
+"90",
+"90%"
+],
+"source": "Based on DHO Health Science, 10th ed., p. 446-449",
+"origin": "generated",
+"id": "sx-1158"
+},
+{
+"category": "Health Careers",
+"question": "Nurse assistants usually work under the supervision of a registered nurse or what other nurse?",
+"answer": "Licensed practical nurse",
+"acceptable": [
+"LPN",
+"licensed vocational nurse",
+"LVN"
+],
+"source": "Based on DHO Health Science, 10th ed., Chapter 22",
+"origin": "generated",
+"id": "sx-1159"
+},
+{
+"category": "Health Careers",
+"question": "A nurse assistant focused on activities of daily living for older adults is called what kind of aide?",
+"answer": "Geriatric aide",
+"acceptable": [
+"geriatric assistant"
+],
+"source": "Based on DHO Health Science, 10th ed., Chapter 22",
+"origin": "generated",
+"id": "sx-1160"
+},
+{
+"category": "Safety",
+"question": "What is made at admission to list a patient's clothing, valuables, and personal items?",
+"answer": "Personal inventory list",
+"acceptable": [
+"inventory list"
+],
+"source": "Based on DHO Health Science, 10th ed., p. 785-789",
+"origin": "generated",
+"id": "sx-1161"
+},
+{
+"category": "Safety",
+"question": "What is required before a patient can be discharged from a facility?",
+"answer": "A physician's written order",
+"acceptable": [
+"doctor's order",
+"physician order"
+],
+"source": "Based on DHO Health Science, 10th ed., p. 785-789",
+"origin": "generated",
+"id": "sx-1162"
+},
+{
+"category": "Safety",
+"question": "What does AMA stand for when a patient leaves without permission?",
+"answer": "Against medical advice",
+"acceptable": [],
+"source": "Based on DHO Health Science, 10th ed., p. 785-789",
+"origin": "generated",
+"id": "sx-1163"
+},
+{
+"category": "Safety",
+"question": "What term means positioning body parts in correct relation to each other?",
+"answer": "Alignment",
+"acceptable": [
+"body alignment"
+],
+"source": "Based on DHO Health Science, 10th ed., p. 791-793",
+"origin": "generated",
+"id": "sx-1164"
+},
+{
+"category": "Safety",
+"question": "What is another name for a pressure ulcer?",
+"answer": "Decubitus ulcer",
+"acceptable": [
+"bedsore",
+"pressure sore",
+"pressure injury"
+],
+"source": "Based on DHO Health Science, 10th ed., p. 791-793",
+"origin": "generated",
+"id": "sx-1165"
+},
+{
+"category": "Safety",
+"question": "In which stage of a pressure ulcer is the skin intact with discoloration that does not fade?",
+"answer": "Stage 1",
+"acceptable": [
+"stage one",
+"1",
+"first"
+],
+"source": "Based on DHO Health Science, 10th ed., p. 791-793",
+"origin": "generated",
+"id": "sx-1166"
+},
+{
+"category": "Safety",
+"question": "Which pressure ulcer stage involves the top skin layers with abrasions, blisters, or open sores?",
+"answer": "Stage 2",
+"acceptable": [
+"stage two",
+"2",
+"second"
+],
+"source": "Based on DHO Health Science, 10th ed., p. 791-793",
+"origin": "generated",
+"id": "sx-1167"
+},
+{
+"category": "Safety",
+"question": "Which pressure ulcer stage is a deep crater exposing fat and muscle?",
+"answer": "Stage 3",
+"acceptable": [
+"stage three",
+"3",
+"third"
+],
+"source": "Based on DHO Health Science, 10th ed., p. 791-793",
+"origin": "generated",
+"id": "sx-1168"
+},
+{
+"category": "Safety",
+"question": "Which pressure ulcer stage extends into muscle, tendon, and bone?",
+"answer": "Stage 4",
+"acceptable": [
+"stage four",
+"4",
+"fourth"
+],
+"source": "Based on DHO Health Science, 10th ed., p. 791-793",
+"origin": "generated",
+"id": "sx-1169"
+},
+{
+"category": "Safety",
+"question": "What is the tightening or shortening of a muscle from lack of use called?",
+"answer": "Contracture",
+"acceptable": [],
+"source": "Based on DHO Health Science, 10th ed., p. 791-793",
+"origin": "generated",
+"id": "sx-1170"
+},
+{
+"category": "Safety",
+"question": "What is the name of the common contracture that affects the ankle and foot?",
+"answer": "Foot drop",
+"acceptable": [
+"footdrop"
+],
+"source": "Based on DHO Health Science, 10th ed., p. 791-793",
+"origin": "generated",
+"id": "sx-1171"
+},
+{
+"category": "Safety",
+"question": "What negative pressure device helps heal pressure ulcers and wounds?",
+"answer": "Wound VAC",
+"acceptable": [
+"vacuum-assisted closure"
+],
+"source": "Based on DHO Health Science, 10th ed., p. 791-793",
+"origin": "generated",
+"id": "sx-1172"
+},
+{
+"category": "Safety",
+"question": "At least how often, in hours, should a patient confined to bed be repositioned?",
+"answer": "Every 2 hours",
+"acceptable": [
+"2",
+"two hours"
+],
+"source": "Based on DHO Health Science, 10th ed., p. 791-793",
+"origin": "generated",
+"id": "sx-1173"
+},
+{
+"category": "Safety",
+"question": "What is sitting with the legs hanging over the side of the bed called?",
+"answer": "Dangling",
+"acceptable": [],
+"source": "Based on DHO Health Science, 10th ed., p. 794-799",
+"origin": "generated",
+"id": "sx-1174"
+},
+{
+"category": "Safety",
+"question": "What drop in blood pressure can occur when a patient changes position?",
+"answer": "Orthostatic hypotension",
+"acceptable": [
+"postural hypotension"
+],
+"source": "Based on DHO Health Science, 10th ed., p. 794-799",
+"origin": "generated",
+"id": "sx-1175"
+},
+{
+"category": "Safety",
+"question": "How many times is the pulse checked at minimum during a dangling procedure?",
+"answer": "Three",
+"acceptable": [
+"3"
+],
+"source": "Based on DHO Health Science, 10th ed., p. 794-799",
+"origin": "generated",
+"id": "sx-1176"
+},
+{
+"category": "Safety",
+"question": "What sheet do two people use to move a patient up in bed?",
+"answer": "Lift sheet",
+"acceptable": [
+"draw sheet"
+],
+"source": "Based on DHO Health Science, 10th ed., p. 794-799",
+"origin": "generated",
+"id": "sx-1177"
+},
+{
+"category": "Safety",
+"question": "After what joint replacement should the legs not be crossed when turning a patient?",
+"answer": "Hip replacement",
+"acceptable": [
+"hip"
+],
+"source": "Based on DHO Health Science, 10th ed., p. 794-799",
+"origin": "generated",
+"id": "sx-1178"
+},
+{
+"category": "Safety",
+"question": "When transporting a patient on a stretcher, which end of the patient goes first?",
+"answer": "Feet",
+"acceptable": [
+"feet first"
+],
+"source": "Based on DHO Health Science, 10th ed., p. 806-809",
+"origin": "generated",
+"id": "sx-1179"
+},
+{
+"category": "Safety",
+"question": "What should be locked on the bed and stretcher before a transfer?",
+"answer": "The wheels",
+"acceptable": [
+"wheels",
+"wheel locks"
+],
+"source": "Based on DHO Health Science, 10th ed., p. 806-809",
+"origin": "generated",
+"id": "sx-1180"
+},
+{
+"category": "Safety",
+"question": "How many providers do most facilities require to operate a mechanical lift?",
+"answer": "Two",
+"acceptable": [
+"2"
+],
+"source": "Based on DHO Health Science, 10th ed., p. 806-809",
+"origin": "generated",
+"id": "sx-1181"
+},
+{
+"category": "Safety",
+"question": "What part of a mechanical lift is positioned under the patient?",
+"answer": "Sling",
+"acceptable": [],
+"source": "Based on DHO Health Science, 10th ed., p. 806-809",
+"origin": "generated",
+"id": "sx-1182"
+},
+{
+"category": "Safety",
+"question": "What kind of bed is made after a patient is discharged and the unit is cleaned?",
+"answer": "Closed bed",
+"acceptable": [],
+"source": "Based on DHO Health Science, 10th ed., p. 810-811",
+"origin": "generated",
+"id": "sx-1183"
+},
+{
+"category": "Safety",
+"question": "What is it called when a closed bed is converted by folding the top sheets down?",
+"answer": "Open bed",
+"acceptable": [],
+"source": "Based on DHO Health Science, 10th ed., p. 810-811",
+"origin": "generated",
+"id": "sx-1184"
+},
+{
+"category": "Safety",
+"question": "What bed is made while the patient is still in it?",
+"answer": "Occupied bed",
+"acceptable": [],
+"source": "Based on DHO Health Science, 10th ed., p. 810-811",
+"origin": "generated",
+"id": "sx-1185"
+},
+{
+"category": "Safety",
+"question": "What frame keeps top sheets from touching parts of a patient's body?",
+"answer": "Bed cradle",
+"acceptable": [
+"cradle"
+],
+"source": "Based on DHO Health Science, 10th ed., p. 810-811",
+"origin": "generated",
+"id": "sx-1186"
+},
+{
+"category": "Safety",
+"question": "What special folded corners hold linens firmly in place?",
+"answer": "Mitered corners",
+"acceptable": [
+"mitered"
+],
+"source": "Based on DHO Health Science, 10th ed., p. 810-811",
+"origin": "generated",
+"id": "sx-1187"
+},
+{
+"category": "Safety",
+"question": "What half sheet extends from a patient's shoulders to knees to protect the bed?",
+"answer": "Draw sheet",
+"acceptable": [
+"lift sheet"
+],
+"source": "Based on DHO Health Science, 10th ed., p. 810-811",
+"origin": "generated",
+"id": "sx-1188"
+},
+{
+"category": "Safety",
+"question": "Accordion-style folding of linens is called what?",
+"answer": "Fanfolding",
+"acceptable": [
+"fanfold"
+],
+"source": "Based on DHO Health Science, 10th ed., p. 810-811",
+"origin": "generated",
+"id": "sx-1189"
+},
+{
+"category": "Safety",
+"question": "What bath bathes all parts of a patient's body in bed?",
+"answer": "Complete bed bath",
+"acceptable": [
+"bed bath",
+"CBB"
+],
+"source": "Based on DHO Health Science, 10th ed., p. 810-811",
+"origin": "generated",
+"id": "sx-1190"
+},
+{
+"category": "Safety",
+"question": "At least how many times a day should oral hygiene be provided, according to DHO?",
+"answer": "Three",
+"acceptable": [
+"3"
+],
+"source": "Based on DHO Health Science, 10th ed., p. 812-813",
+"origin": "generated",
+"id": "sx-1191"
+},
+{
+"category": "Safety",
+"question": "Which patients need special oral hygiene, often because they breathe through the mouth?",
+"answer": "Unconscious patients",
+"acceptable": [
+"unconscious",
+"semiconscious"
+],
+"source": "Based on DHO Health Science, 10th ed., p. 812-813",
+"origin": "generated",
+"id": "sx-1192"
+},
+{
+"category": "Safety",
+"question": "Why should very hot water not be used to clean dentures?",
+"answer": "It can change their shape",
+"acceptable": [
+"warp",
+"damage"
+],
+"source": "Based on DHO Health Science, 10th ed., p. 812-813",
+"origin": "generated",
+"id": "sx-1193"
+},
+{
+"category": "Safety",
+"question": "How should toenails be trimmed?",
+"answer": "Do not cut them; file straight across",
+"acceptable": [
+"file them",
+"never cut",
+"file"
+],
+"source": "Based on DHO Health Science, 10th ed., p. 812-813",
+"origin": "generated",
+"id": "sx-1194"
+},
+{
+"category": "Safety",
+"question": "Which razor is often required for patients taking anticoagulants?",
+"answer": "Electric razor",
+"acceptable": [
+"electric"
+],
+"source": "Based on DHO Health Science, 10th ed., p. 812-813",
+"origin": "generated",
+"id": "sx-1195"
+},
+{
+"category": "Safety",
+"question": "When changing a gown, which arm do you remove from the sleeve first: affected or unaffected?",
+"answer": "Unaffected",
+"acceptable": [
+"uninjured"
+],
+"source": "Based on DHO Health Science, 10th ed., p. 812-813",
+"origin": "generated",
+"id": "sx-1196"
+},
+{
+"category": "Safety",
+"question": "What is the medical term for difficulty swallowing that makes straws risky?",
+"answer": "Dysphagia",
+"acceptable": [],
+"source": "Based on DHO Health Science, 10th ed., p. 844-847",
+"origin": "generated",
+"id": "sx-1197"
+},
+{
+"category": "Safety",
+"question": "When feeding a blind patient, food locations can be described using what?",
+"answer": "A clock face",
+"acceptable": [
+"clock"
+],
+"source": "Based on DHO Health Science, 10th ed., p. 844-847",
+"origin": "generated",
+"id": "sx-1198"
+},
+{
+"category": "Safety",
+"question": "What product makes liquids thicker and easier to swallow?",
+"answer": "Food thickener",
+"acceptable": [
+"thickener"
+],
+"source": "Based on DHO Health Science, 10th ed., p. 844-847",
+"origin": "generated",
+"id": "sx-1199"
+},
+{
+"category": "Safety",
+"question": "What type of bedpan is flatter and used for orthopedic patients?",
+"answer": "Fracture bedpan",
+"acceptable": [
+"fracture pan",
+"orthopedic bedpan"
+],
+"source": "Based on DHO Health Science, 10th ed., p. 844-847",
+"origin": "generated",
+"id": "sx-1200"
+},
+{
+"category": "Safety",
+"question": "What two other words mean to urinate?",
+"answer": "Micturate and void",
+"acceptable": [
+"micturate",
+"void"
+],
+"source": "Based on DHO Health Science, 10th ed., p. 844-847",
+"origin": "generated",
+"id": "sx-1201"
+},
+{
+"category": "Safety",
+"question": "What term means to have a bowel movement?",
+"answer": "Defecate",
+"acceptable": [],
+"source": "Based on DHO Health Science, 10th ed., p. 844-847",
+"origin": "generated",
+"id": "sx-1202"
+},
+{
+"category": "Safety",
+"question": "What two body waste routes are recorded as output along with emesis and drainage?",
+"answer": "Urine and liquid bowel movements",
+"acceptable": [
+"urine and stool"
+],
+"source": "Based on DHO Health Science, 10th ed., p. 844-847",
+"origin": "generated",
+"id": "sx-1203"
+},
+{
+"category": "Safety",
+"question": "What hollow tube is inserted into the bladder to drain urine?",
+"answer": "Catheter",
+"acceptable": [],
+"source": "Based on DHO Health Science, 10th ed., p. 848-849",
+"origin": "generated",
+"id": "sx-1204"
+},
+{
+"category": "Safety",
+"question": "What catheter has a balloon to keep it in the bladder for long periods?",
+"answer": "Foley catheter",
+"acceptable": [
+"Foley",
+"indwelling",
+"retention catheter"
+],
+"source": "Based on DHO Health Science, 10th ed., p. 848-849",
+"origin": "generated",
+"id": "sx-1205"
+},
+{
+"category": "Safety",
+"question": "What external catheter is used for male patients?",
+"answer": "Condom catheter",
+"acceptable": [
+"condom"
+],
+"source": "Based on DHO Health Science, 10th ed., p. 848-849",
+"origin": "generated",
+"id": "sx-1206"
+},
+{
+"category": "Safety",
+"question": "Where should a urinary drainage bag be kept relative to the bladder?",
+"answer": "Below the bladder",
+"acceptable": [
+"below",
+"lower"
+],
+"source": "Based on DHO Health Science, 10th ed., p. 848-849",
+"origin": "generated",
+"id": "sx-1207"
+},
+{
+"category": "Safety",
+"question": "What is the surgical opening where an ostomy exits the abdomen called?",
+"answer": "Stoma",
+"acceptable": [],
+"source": "Based on DHO Health Science, 10th ed., p. 852-853",
+"origin": "generated",
+"id": "sx-1208"
+},
+{
+"category": "Safety",
+"question": "What color should a healthy stoma be?",
+"answer": "Bright to dark red",
+"acceptable": [
+"red",
+"pink red"
+],
+"source": "Based on DHO Health Science, 10th ed., p. 852-853",
+"origin": "generated",
+"id": "sx-1209"
+},
+{
+"category": "Safety",
+"question": "A clean-catch urine specimen is also known as what?",
+"answer": "Midstream specimen",
+"acceptable": [
+"midstream",
+"midstream voided"
+],
+"source": "Based on DHO Health Science, 10th ed., p. 852-853",
+"origin": "generated",
+"id": "sx-1210"
+},
+{
+"category": "Safety",
+"question": "What time of day is a routine urine specimen usually collected?",
+"answer": "Morning",
+"acceptable": [
+"first morning",
+"first voided"
+],
+"source": "Based on DHO Health Science, 10th ed., p. 852-853",
+"origin": "generated",
+"id": "sx-1211"
+},
+{
+"category": "Safety",
+"question": "About how many milliliters of urine are usually enough for a routine specimen?",
+"answer": "120",
+"acceptable": [
+"120 mL"
+],
+"source": "Based on DHO Health Science, 10th ed., p. 852-853",
+"origin": "generated",
+"id": "sx-1212"
+},
+{
+"category": "Safety",
+"question": "What is the loss of sensation used to prevent pain during surgery called?",
+"answer": "Anesthesia",
+"acceptable": [],
+"source": "Based on DHO Health Science, 10th ed., p. 880-881",
+"origin": "generated",
+"id": "sx-1213"
+},
+{
+"category": "Safety",
+"question": "Which anesthesia causes unconsciousness?",
+"answer": "General anesthesia",
+"acceptable": [
+"general"
+],
+"source": "Based on DHO Health Science, 10th ed., p. 880-881",
+"origin": "generated",
+"id": "sx-1214"
+},
+{
+"category": "Safety",
+"question": "Which anesthesia is injected into the spinal canal?",
+"answer": "Spinal anesthesia",
+"acceptable": [
+"spinal"
+],
+"source": "Based on DHO Health Science, 10th ed., p. 880-881",
+"origin": "generated",
+"id": "sx-1215"
+},
+{
+"category": "Safety",
+"question": "What does PCA stand for in pain control?",
+"answer": "Patient-controlled analgesia",
+"acceptable": [],
+"source": "Based on DHO Health Science, 10th ed., p. 880-881",
+"origin": "generated",
+"id": "sx-1216"
+},
+{
+"category": "Safety",
+"question": "Who is the only person who should push the button on a PCA pump?",
+"answer": "The patient",
+"acceptable": [
+"patient"
+],
+"source": "Based on DHO Health Science, 10th ed., p. 880-881",
+"origin": "generated",
+"id": "sx-1217"
+},
+{
+"category": "Safety",
+"question": "What exercise helps postoperative patients remove mucus and prevent pneumonia?",
+"answer": "Coughing and deep breathing",
+"acceptable": [
+"cough and deep breathe"
+],
+"source": "Based on DHO Health Science, 10th ed., p. 880-881",
+"origin": "generated",
+"id": "sx-1218"
+},
+{
+"category": "Safety",
+"question": "What inflatable sleeves improve blood flow in the legs after surgery?",
+"answer": "Sequential compression devices",
+"acceptable": [
+"SCDs",
+"SCD"
+],
+"source": "Based on DHO Health Science, 10th ed., p. 880-881",
+"origin": "generated",
+"id": "sx-1219"
+},
+{
+"category": "Safety",
+"question": "What condition of clots in veins do surgical hose help prevent?",
+"answer": "Venous thromboembolism",
+"acceptable": [
+"VTE",
+"deep vein thrombosis",
+"DVT",
+"blood clots"
+],
+"source": "Based on DHO Health Science, 10th ed., p. 880-881",
+"origin": "generated",
+"id": "sx-1220"
+},
+{
+"category": "Safety",
+"question": "What is the term for a deficiency of oxygen?",
+"answer": "Hypoxia",
+"acceptable": [],
+"source": "Based on DHO Health Science, 10th ed., p. 887-890",
+"origin": "generated",
+"id": "sx-1221"
+},
+{
+"category": "Safety",
+"question": "What device uses two short prongs to deliver oxygen into the nostrils?",
+"answer": "Nasal cannula",
+"acceptable": [
+"cannula"
+],
+"source": "Based on DHO Health Science, 10th ed., p. 887-890",
+"origin": "generated",
+"id": "sx-1222"
+},
+{
+"category": "Safety",
+"question": "Which oxygen delivery method surrounds a patient and is often used for infants?",
+"answer": "Oxygen tent",
+"acceptable": [
+"tent",
+"croupette"
+],
+"source": "Based on DHO Health Science, 10th ed., p. 887-890",
+"origin": "generated",
+"id": "sx-1223"
+},
+{
+"category": "Safety",
+"question": "What machine removes other gases from room air to supply oxygen?",
+"answer": "Oxygen concentrator",
+"acceptable": [
+"concentrator"
+],
+"source": "Based on DHO Health Science, 10th ed., p. 887-890",
+"origin": "generated",
+"id": "sx-1224"
+},
+{
+"category": "Safety",
+"question": "What device moisturizes oxygen before it reaches the patient?",
+"answer": "Humidifier",
+"acceptable": [],
+"source": "Based on DHO Health Science, 10th ed., p. 887-890",
+"origin": "generated",
+"id": "sx-1225"
+},
+{
+"category": "Safety",
+"question": "What device clipped to a finger measures blood oxygen level?",
+"answer": "Pulse oximeter",
+"acceptable": [
+"oximeter"
+],
+"source": "Based on DHO Health Science, 10th ed., p. 887-890",
+"origin": "generated",
+"id": "sx-1226"
+},
+{
+"category": "Safety",
+"question": "What is the normal range of blood oxygen saturation, as a percentage?",
+"answer": "95 to 100",
+"acceptable": [
+"95-100"
+],
+"source": "Based on DHO Health Science, 10th ed., p. 887-890",
+"origin": "generated",
+"id": "sx-1227"
+},
+{
+"category": "Safety",
+"question": "What type of blankets and clothing should be used during oxygen therapy to reduce static?",
+"answer": "Cotton",
+"acceptable": [],
+"source": "Based on DHO Health Science, 10th ed., p. 887-890",
+"origin": "generated",
+"id": "sx-1228"
+},
+{
+"category": "Legal & Ethical",
+"question": "What care is given to the body after death?",
+"answer": "Postmortem care",
+"acceptable": [
+"post mortem"
+],
+"source": "Based on DHO Health Science, 10th ed., p. 892-893",
+"origin": "generated",
+"id": "sx-1229"
+},
+{
+"category": "Legal & Ethical",
+"question": "Postmortem care begins after who has pronounced the patient dead?",
+"answer": "A physician",
+"acceptable": [
+"physician",
+"doctor"
+],
+"source": "Based on DHO Health Science, 10th ed., p. 892-893",
+"origin": "generated",
+"id": "sx-1230"
+},
+{
+"category": "Legal & Ethical",
+"question": "To what angle is the head of the bed raised during postmortem care?",
+"answer": "30 degrees",
+"acceptable": [
+"30"
+],
+"source": "Based on DHO Health Science, 10th ed., p. 892-893",
+"origin": "generated",
+"id": "sx-1231"
+},
+{
+"category": "Legal & Ethical",
+"question": "Why is the head elevated after death?",
+"answer": "To prevent discoloration of the face and neck",
+"acceptable": [
+"prevent discoloration",
+"pooling of blood"
+],
+"source": "Based on DHO Health Science, 10th ed., p. 892-893",
+"origin": "generated",
+"id": "sx-1232"
 }
 ]
