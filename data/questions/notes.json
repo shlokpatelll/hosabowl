@@ -1,0 +1,4869 @@
+[
+  {
+    "id": "nt-0001",
+    "category": "Math Conversions",
+    "question": "The metric prefix giga represents 10 raised to what power?",
+    "answer": "9",
+    "acceptable": [
+      "ninth"
+    ],
+    "source": "Abuss HOSA Notebook, p. 1",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0002",
+    "category": "Math Conversions",
+    "question": "Which metric prefix, with the symbol T, represents 10 to the 12th power?",
+    "answer": "Tera",
+    "acceptable": [],
+    "source": "HOSA_Bowl_3 team notes (2025-26), p. 59",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0003",
+    "category": "Math Conversions",
+    "question": "Which metric prefix, symbol h, means one hundred?",
+    "answer": "Hecto",
+    "acceptable": [],
+    "source": "HOSA_Bowl_3 team notes (2025-26), p. 59",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0004",
+    "category": "Math Conversions",
+    "question": "Which metric prefix, symbol da, means ten?",
+    "answer": "Deca",
+    "acceptable": [
+      "deka"
+    ],
+    "source": "HOSA_Bowl_3 team notes (2025-26), p. 59",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0005",
+    "category": "Math Conversions",
+    "question": "Which metric prefix means one trillionth, or 10 to the negative 12th power?",
+    "answer": "Pico",
+    "acceptable": [],
+    "source": "HOSA_Bowl_3 team notes (2025-26), p. 59",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0006",
+    "category": "Math Conversions",
+    "question": "A patient drinks 2 cups of juice. How many milliliters should be charted?",
+    "answer": "480 mL",
+    "acceptable": [],
+    "source": "Abuss HOSA Notebook, p. 1",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0007",
+    "category": "Math Conversions",
+    "question": "How many teaspoons are in 1 fluid ounce?",
+    "answer": "6 teaspoons",
+    "acceptable": [
+      "6 tsp"
+    ],
+    "source": "Abuss HOSA Notebook, p. 1",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0008",
+    "category": "Math Conversions",
+    "question": "How many tablespoons are in one cup?",
+    "answer": "16 tablespoons",
+    "acceptable": [
+      "16 tbsp"
+    ],
+    "source": "Abuss HOSA Notebook, p. 1",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0009",
+    "category": "Math Conversions",
+    "question": "The Latin word gutta, the source of a common dosing abbreviation, means what?",
+    "answer": "Drop",
+    "acceptable": [
+      "drops"
+    ],
+    "source": "HOSA_Bowl_3 team notes (2025-26), p. 58",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0010",
+    "category": "Math Conversions",
+    "question": "Using 15 drops per milliliter, how many drops are in 3 mL?",
+    "answer": "45 drops",
+    "acceptable": [
+      "45 gtt"
+    ],
+    "source": "Abuss HOSA Notebook, p. 1",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0011",
+    "category": "Math Conversions",
+    "question": "One meter is equal to about how many inches?",
+    "answer": "39.4 inches",
+    "acceptable": [
+      "39.4 in",
+      "39.37"
+    ],
+    "source": "Abuss HOSA Notebook, p. 1",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0012",
+    "category": "Math Conversions",
+    "question": "A volume of 1 cubic centimeter is equal to what metric fluid volume?",
+    "answer": "1 mL",
+    "acceptable": [
+      "1 milliliter"
+    ],
+    "source": "HOSA_Bowl_3 team notes (2025-26), p. 59",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0013",
+    "category": "Math Conversions",
+    "question": "To convert Fahrenheit to Celsius, you subtract 32 and then multiply by what fraction?",
+    "answer": "5/9",
+    "acceptable": [
+      "five ninths"
+    ],
+    "source": "HOSA_Bowl_3 team notes (2025-26), p. 58",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0014",
+    "category": "Math Conversions",
+    "question": "In the metric Mosteller formula for body surface area, height times weight is divided by what number before taking the square root?",
+    "answer": "3600",
+    "acceptable": [],
+    "source": "HOSA_Bowl_3 team notes (2025-26), p. 60",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0015",
+    "category": "Math Conversions",
+    "question": "The Mosteller formula estimates what body measurement, reported in square meters?",
+    "answer": "Body surface area",
+    "acceptable": [
+      "BSA"
+    ],
+    "source": "HOSA_Bowl_3 team notes (2025-26), p. 60",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0016",
+    "category": "Infection Control",
+    "question": "What term means the absence of disease-causing microorganisms?",
+    "answer": "Asepsis",
+    "acceptable": [],
+    "source": "Abuss HOSA Notebook, p. 2; HOSA_Bowl_3 team notes (2025-26), p. 54",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0017",
+    "category": "Infection Control",
+    "question": "Which type of asepsis, also called clean technique, reduces the number and spread of pathogens?",
+    "answer": "Medical asepsis",
+    "acceptable": [],
+    "source": "HOSA_Bowl_3 team notes (2025-26), p. 54",
+    "origin": "notes",
+    "choices": [
+      "Surgical asepsis",
+      "Sterilization",
+      "Disinfection",
+      "Medical asepsis"
+    ]
+  },
+  {
+    "id": "nt-0018",
+    "category": "Infection Control",
+    "question": "Which type of asepsis, also called sterile technique, eliminates all microorganisms?",
+    "answer": "Surgical asepsis",
+    "acceptable": [],
+    "source": "HOSA_Bowl_3 team notes (2025-26), p. 54",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0019",
+    "category": "Infection Control",
+    "question": "In the chain of infection, what is the term for the place where the germ lives, such as a person, animal, or object?",
+    "answer": "Reservoir",
+    "acceptable": [],
+    "source": "Abuss HOSA Notebook, p. 2; HOSA_Bowl_3 team notes (2025-26), p. 54",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0020",
+    "category": "Infection Control",
+    "question": "In the chain of infection, a cough, sneeze, or draining wound is an example of which link?",
+    "answer": "Portal of exit",
+    "acceptable": [],
+    "source": "Abuss HOSA Notebook, p. 2; HOSA_Bowl_3 team notes (2025-26), p. 54",
+    "origin": "notes",
+    "choices": [
+      "Portal of exit",
+      "Portal of entry",
+      "Reservoir",
+      "Susceptible host"
+    ]
+  },
+  {
+    "id": "nt-0021",
+    "category": "Infection Control",
+    "question": "An elderly or diabetic patient with weak immunity represents which link in the chain of infection?",
+    "answer": "Susceptible host",
+    "acceptable": [],
+    "source": "Abuss HOSA Notebook, p. 2; HOSA_Bowl_3 team notes (2025-26), p. 54",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0022",
+    "category": "Infection Control",
+    "question": "What is the general term for an inanimate object that carries pathogens in indirect transmission?",
+    "answer": "Fomite",
+    "acceptable": [],
+    "source": "Abuss HOSA Notebook, p. 2",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0023",
+    "category": "Infection Control",
+    "question": "Which type of precautions calls for an N95 respirator and a negative pressure room?",
+    "answer": "Airborne precautions",
+    "acceptable": [
+      "airborne"
+    ],
+    "source": "Abuss HOSA Notebook, p. 2; HOSA_Bowl_3 team notes (2025-26), p. 54",
+    "origin": "notes",
+    "choices": [
+      "Contact precautions",
+      "Airborne precautions",
+      "Droplet precautions",
+      "Standard precautions"
+    ]
+  },
+  {
+    "id": "nt-0024",
+    "category": "Infection Control",
+    "question": "Gloves and a gown are the basic protective equipment for which type of transmission-based precautions?",
+    "answer": "Contact precautions",
+    "acceptable": [
+      "contact"
+    ],
+    "source": "Abuss HOSA Notebook, p. 2; HOSA_Bowl_3 team notes (2025-26), p. 54",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0026",
+    "category": "Infection Control",
+    "question": "When putting on PPE, which item goes on last?",
+    "answer": "Gloves",
+    "acceptable": [],
+    "source": "Abuss HOSA Notebook, p. 2; HOSA_Bowl_3 team notes (2025-26), p. 54",
+    "origin": "notes",
+    "choices": [
+      "Gown",
+      "Mask",
+      "Gloves",
+      "Goggles"
+    ]
+  },
+  {
+    "id": "nt-0027",
+    "category": "Infection Control",
+    "question": "What process kills all microorganisms, including spores?",
+    "answer": "Sterilization",
+    "acceptable": [],
+    "source": "Abuss HOSA Notebook, p. 2; HOSA_Bowl_3 team notes (2025-26), p. 54",
+    "origin": "notes",
+    "choices": [
+      "Disinfection",
+      "Sterilization",
+      "Antisepsis",
+      "Sanitizing"
+    ]
+  },
+  {
+    "id": "nt-0028",
+    "category": "Infection Control",
+    "question": "An autoclave is used to carry out what process?",
+    "answer": "Sterilization",
+    "acceptable": [
+      "sterilizing"
+    ],
+    "source": "Abuss HOSA Notebook, p. 2; HOSA_Bowl_3 team notes (2025-26), p. 54",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0029",
+    "category": "Infection Control",
+    "question": "What is the term for a germ-killing agent that can be applied to the skin, such as alcohol?",
+    "answer": "Antiseptic",
+    "acceptable": [],
+    "source": "Abuss HOSA Notebook, p. 2; HOSA_Bowl_3 team notes (2025-26), p. 55",
+    "origin": "notes",
+    "choices": [
+      "Disinfectant",
+      "Sterilant",
+      "Autoclave",
+      "Antiseptic"
+    ]
+  },
+  {
+    "id": "nt-0030",
+    "category": "Infection Control",
+    "question": "Vancomycin-resistant enterococci normally come from what part of the body's flora?",
+    "answer": "Gut",
+    "acceptable": [
+      "intestines",
+      "intestinal flora",
+      "GI tract"
+    ],
+    "source": "Abuss HOSA Notebook, p. 3; HOSA_Bowl_3 team notes (2025-26), p. 55",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0031",
+    "category": "Infection Control",
+    "question": "Which healthcare-associated infection causes severe diarrhea and requires soap and water because alcohol sanitizer does not kill it?",
+    "answer": "Clostridioides difficile",
+    "acceptable": [
+      "C. difficile",
+      "C diff",
+      "Clostridium difficile"
+    ],
+    "source": "Abuss HOSA Notebook, p. 3; HOSA_Bowl_3 team notes (2025-26), p. 55",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0032",
+    "category": "Infection Control",
+    "question": "What does MRSA stand for?",
+    "answer": "Methicillin-resistant Staphylococcus aureus",
+    "acceptable": [
+      "methicillin resistant staph aureus"
+    ],
+    "source": "Abuss HOSA Notebook, p. 3; HOSA_Bowl_3 team notes (2025-26), p. 55",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0033",
+    "category": "Infection Control",
+    "question": "Using sterile technique and removing the device as soon as possible helps prevent which catheter-related infection?",
+    "answer": "Catheter-associated urinary tract infection",
+    "acceptable": [
+      "CAUTI",
+      "urinary tract infection",
+      "UTI"
+    ],
+    "source": "Abuss HOSA Notebook, p. 3; HOSA_Bowl_3 team notes (2025-26), p. 55",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0034",
+    "category": "Infection Control",
+    "question": "Elevating the head of the bed and giving oral care help prevent which infection in intubated patients?",
+    "answer": "Ventilator-associated pneumonia",
+    "acceptable": [
+      "VAP",
+      "pneumonia"
+    ],
+    "source": "Abuss HOSA Notebook, p. 4; HOSA_Bowl_3 team notes (2025-26), p. 56",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0035",
+    "category": "Infection Control",
+    "question": "What term describes spherical bacteria arranged in pairs?",
+    "answer": "Diplococci",
+    "acceptable": [],
+    "source": "Abuss HOSA Notebook, p. 4; HOSA_Bowl_3 team notes (2025-26), p. 56",
+    "origin": "notes",
+    "choices": [
+      "Streptococci",
+      "Diplococci",
+      "Staphylococci",
+      "Diplobacilli"
+    ]
+  },
+  {
+    "id": "nt-0036",
+    "category": "Infection Control",
+    "question": "Spherical bacteria that grow in grape-like clusters are called what?",
+    "answer": "Staphylococci",
+    "acceptable": [
+      "staph",
+      "staphylococcus"
+    ],
+    "source": "Abuss HOSA Notebook, p. 4; HOSA_Bowl_3 team notes (2025-26), p. 56",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0037",
+    "category": "Infection Control",
+    "question": "Strep throat and scarlet fever are caused by cocci arranged in what pattern?",
+    "answer": "Chains",
+    "acceptable": [
+      "chain"
+    ],
+    "source": "Abuss HOSA Notebook, p. 4; HOSA_Bowl_3 team notes (2025-26), p. 56",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0039",
+    "category": "Infection Control",
+    "question": "Rat-bite fever is associated with which arrangement of rod-shaped bacteria?",
+    "answer": "Streptobacilli",
+    "acceptable": [
+      "streptobacillus"
+    ],
+    "source": "Abuss HOSA Notebook, p. 4; HOSA_Bowl_3 team notes (2025-26), p. 56",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0040",
+    "category": "Infection Control",
+    "question": "Flexible spiral bacteria, the group that causes syphilis and Lyme disease, are called what?",
+    "answer": "Spirochetes",
+    "acceptable": [
+      "spirochete"
+    ],
+    "source": "Abuss HOSA Notebook, p. 5; HOSA_Bowl_3 team notes (2025-26), p. 56",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0041",
+    "category": "Infection Control",
+    "question": "Cholera is caused by a comma-shaped bacterium classified as what?",
+    "answer": "Vibrio",
+    "acceptable": [],
+    "source": "Abuss HOSA Notebook, p. 5; HOSA_Bowl_3 team notes (2025-26), p. 56",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0042",
+    "category": "Infection Control",
+    "question": "Which virus causes both chickenpox and shingles?",
+    "answer": "Varicella-zoster virus",
+    "acceptable": [
+      "varicella zoster",
+      "varicella",
+      "VZV"
+    ],
+    "source": "Abuss HOSA Notebook, p. 5; HOSA_Bowl_3 team notes (2025-26), p. 56",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0043",
+    "category": "Infection Control",
+    "question": "Mononucleosis is most commonly caused by which virus, spread through saliva?",
+    "answer": "Epstein-Barr virus",
+    "acceptable": [
+      "EBV",
+      "Epstein Barr"
+    ],
+    "source": "Abuss HOSA Notebook, p. 6; HOSA_Bowl_3 team notes (2025-26), p. 57",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0044",
+    "category": "Infection Control",
+    "question": "Which sexually transmitted virus can cause genital warts and cervical cancer?",
+    "answer": "Human papillomavirus",
+    "acceptable": [
+      "HPV"
+    ],
+    "source": "Abuss HOSA Notebook, p. 6; HOSA_Bowl_3 team notes (2025-26), p. 57",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0045",
+    "category": "Infection Control",
+    "question": "Rubeola is another name for which airborne viral disease?",
+    "answer": "Measles",
+    "acceptable": [],
+    "source": "Abuss HOSA Notebook, p. 6; HOSA_Bowl_3 team notes (2025-26), p. 57",
+    "origin": "notes",
+    "choices": [
+      "Rubella",
+      "Mumps",
+      "Roseola",
+      "Measles"
+    ]
+  },
+  {
+    "id": "nt-0046",
+    "category": "Infection Control",
+    "question": "Dengue fever is transmitted to humans by what insect?",
+    "answer": "Mosquito",
+    "acceptable": [
+      "mosquitoes"
+    ],
+    "source": "Abuss HOSA Notebook, p. 6; HOSA_Bowl_3 team notes (2025-26), p. 57",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0047",
+    "category": "Infection Control",
+    "question": "Which virus, named for an Ohio town, is a leading cause of viral gastroenteritis and spreads on contaminated surfaces?",
+    "answer": "Norovirus",
+    "acceptable": [
+      "Norwalk virus"
+    ],
+    "source": "Abuss HOSA Notebook, p. 6; HOSA_Bowl_3 team notes (2025-26), p. 57",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0048",
+    "category": "Infection Control",
+    "question": "Which of these hepatitis viruses spreads mainly by the fecal-oral route?",
+    "answer": "Hepatitis A",
+    "acceptable": [
+      "hep A"
+    ],
+    "source": "Abuss HOSA Notebook, p. 5; HOSA_Bowl_3 team notes (2025-26), p. 56",
+    "origin": "notes",
+    "choices": [
+      "Hepatitis A",
+      "Hepatitis B",
+      "Hepatitis C"
+    ]
+  },
+  {
+    "id": "nt-0049",
+    "category": "Infection Control",
+    "question": "Which virus, abbreviated RSV, is spread by droplets and can cause bronchiolitis in infants?",
+    "answer": "Respiratory syncytial virus",
+    "acceptable": [
+      "RSV"
+    ],
+    "source": "Abuss HOSA Notebook, p. 7",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0052",
+    "category": "Safety",
+    "question": "In the fire extinguisher acronym PASS, what is the first step?",
+    "answer": "Pull the pin",
+    "acceptable": [
+      "pull",
+      "pull pin"
+    ],
+    "source": "Abuss HOSA Notebook, p. 3; HOSA_Bowl_3 team notes (2025-26), p. 55",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0053",
+    "category": "Safety",
+    "question": "In the fire extinguisher acronym PASS, what does the final S stand for?",
+    "answer": "Sweep",
+    "acceptable": [
+      "sweep side to side"
+    ],
+    "source": "Abuss HOSA Notebook, p. 3; HOSA_Bowl_3 team notes (2025-26), p. 55",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0054",
+    "category": "Safety",
+    "question": "What document, once abbreviated MSDS, explains how to safely handle and dispose of a chemical?",
+    "answer": "Material Safety Data Sheet",
+    "acceptable": [
+      "MSDS",
+      "Safety Data Sheet",
+      "SDS"
+    ],
+    "source": "Abuss HOSA Notebook, p. 3; HOSA_Bowl_3 team notes (2025-26), p. 55",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0055",
+    "category": "Safety",
+    "question": "Which federal agency's purpose is to keep workplaces safe for employees?",
+    "answer": "Occupational Safety and Health Administration",
+    "acceptable": [
+      "OSHA"
+    ],
+    "source": "Abuss HOSA Notebook, p. 3; HOSA_Bowl_3 team notes (2025-26), p. 55",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0056",
+    "category": "Legal & Ethical",
+    "question": "What legal term means threatening or attempting to injure someone?",
+    "answer": "Assault",
+    "acceptable": [],
+    "source": "Abuss HOSA Notebook, p. 8; HOSA_Bowl_3 team notes (2025-26), p. 22",
+    "origin": "notes",
+    "choices": [
+      "Assault",
+      "Battery",
+      "Libel",
+      "Negligence"
+    ]
+  },
+  {
+    "id": "nt-0057",
+    "category": "Legal & Ethical",
+    "question": "Restraining a patient or causing bodily harm is an example of what tort?",
+    "answer": "Battery",
+    "acceptable": [],
+    "source": "HOSA_Bowl_3 team notes (2025-26), p. 22",
+    "origin": "notes",
+    "choices": [
+      "Assault",
+      "Slander",
+      "Abandonment",
+      "Battery"
+    ]
+  },
+  {
+    "id": "nt-0058",
+    "category": "Legal & Ethical",
+    "question": "Professional negligence, a failure to meet the standard of care, is called what?",
+    "answer": "Malpractice",
+    "acceptable": [],
+    "source": "Abuss HOSA Notebook, p. 8; HOSA_Bowl_3 team notes (2025-26), p. 22",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0059",
+    "category": "Legal & Ethical",
+    "question": "A false written statement that damages a person's reputation is called what?",
+    "answer": "Libel",
+    "acceptable": [],
+    "source": "Abuss HOSA Notebook, p. 8; HOSA_Bowl_3 team notes (2025-26), p. 22",
+    "origin": "notes",
+    "choices": [
+      "Slander",
+      "Libel",
+      "Perjury",
+      "Assault"
+    ]
+  },
+  {
+    "id": "nt-0061",
+    "category": "Legal & Ethical",
+    "question": "Keeping a patient in a facility against their will is what tort?",
+    "answer": "False imprisonment",
+    "acceptable": [],
+    "source": "Abuss HOSA Notebook, p. 8; HOSA_Bowl_3 team notes (2025-26), p. 23",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0062",
+    "category": "Legal & Ethical",
+    "question": "What type of consent is assumed in an emergency when a patient cannot give permission?",
+    "answer": "Implied consent",
+    "acceptable": [
+      "implied"
+    ],
+    "source": "HOSA_Bowl_3 team notes (2025-26), p. 22",
+    "origin": "notes",
+    "choices": [
+      "Expressed consent",
+      "Informed consent",
+      "Implied consent",
+      "Written consent"
+    ]
+  },
+  {
+    "id": "nt-0063",
+    "category": "Legal & Ethical",
+    "question": "Which kind of consent requires that the patient first understand the procedure, its risks, and the alternatives?",
+    "answer": "Informed consent",
+    "acceptable": [
+      "informed"
+    ],
+    "source": "Abuss HOSA Notebook, p. 8; HOSA_Bowl_3 team notes (2025-26), p. 22",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0064",
+    "category": "Legal & Ethical",
+    "question": "Offer, acceptance, awareness, consideration, and capacity are the elements of what?",
+    "answer": "A contract",
+    "acceptable": [
+      "contract"
+    ],
+    "source": "Abuss HOSA Notebook, p. 8",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0065",
+    "category": "Legal & Ethical",
+    "question": "What term means failing to fulfill the terms of a contract?",
+    "answer": "Breach of contract",
+    "acceptable": [
+      "breach"
+    ],
+    "source": "Abuss HOSA Notebook, p. 8",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0066",
+    "category": "Legal & Ethical",
+    "question": "Leaving a patient after care has begun without a proper handoff is called what?",
+    "answer": "Abandonment",
+    "acceptable": [
+      "patient abandonment"
+    ],
+    "source": "HOSA_Bowl_3 team notes (2025-26), p. 24",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0067",
+    "category": "Legal & Ethical",
+    "question": "Which laws give limited legal protection to people who provide emergency care in good faith?",
+    "answer": "Good Samaritan laws",
+    "acceptable": [
+      "good samaritan"
+    ],
+    "source": "HOSA_Bowl_3 team notes (2025-26), p. 23",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0068",
+    "category": "Legal & Ethical",
+    "question": "What term describes the legal limits of the duties a healthcare worker is allowed to perform?",
+    "answer": "Scope of practice",
+    "acceptable": [],
+    "source": "Abuss HOSA Notebook, p. 8; HOSA_Bowl_3 team notes (2025-26), p. 23",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0069",
+    "category": "Legal & Ethical",
+    "question": "Respecting a patient's right to make their own healthcare decisions reflects which ethical principle?",
+    "answer": "Autonomy",
+    "acceptable": [],
+    "source": "Abuss HOSA Notebook, p. 9; HOSA_Bowl_3 team notes (2025-26), p. 23",
+    "origin": "notes",
+    "choices": [
+      "Beneficence",
+      "Justice",
+      "Fidelity",
+      "Autonomy"
+    ]
+  },
+  {
+    "id": "nt-0070",
+    "category": "Legal & Ethical",
+    "question": "The duty to do no harm is known by what ethical term?",
+    "answer": "Non-maleficence",
+    "acceptable": [
+      "nonmaleficence"
+    ],
+    "source": "Abuss HOSA Notebook, p. 9; HOSA_Bowl_3 team notes (2025-26), p. 23",
+    "origin": "notes",
+    "choices": [
+      "Beneficence",
+      "Autonomy",
+      "Non-maleficence",
+      "Veracity"
+    ]
+  },
+  {
+    "id": "nt-0071",
+    "category": "Legal & Ethical",
+    "question": "Acting in the patient's best interest is which ethical principle?",
+    "answer": "Beneficence",
+    "acceptable": [],
+    "source": "Abuss HOSA Notebook, p. 9; HOSA_Bowl_3 team notes (2025-26), p. 23",
+    "origin": "notes",
+    "choices": [
+      "Non-maleficence",
+      "Beneficence",
+      "Justice",
+      "Autonomy"
+    ]
+  },
+  {
+    "id": "nt-0073",
+    "category": "Legal & Ethical",
+    "question": "Which ethical principle is the duty to tell the truth?",
+    "answer": "Veracity",
+    "acceptable": [],
+    "source": "Abuss HOSA Notebook, p. 9",
+    "origin": "notes",
+    "choices": [
+      "Fidelity",
+      "Justice",
+      "Autonomy",
+      "Veracity"
+    ]
+  },
+  {
+    "id": "nt-0074",
+    "category": "Legal & Ethical",
+    "question": "Which ethical principle is the duty to keep promises and maintain trust?",
+    "answer": "Fidelity",
+    "acceptable": [],
+    "source": "Abuss HOSA Notebook, p. 9",
+    "origin": "notes",
+    "choices": [
+      "Veracity",
+      "Beneficence",
+      "Fidelity",
+      "Justice"
+    ]
+  },
+  {
+    "id": "nt-0075",
+    "category": "Legal & Ethical",
+    "question": "Which law requires healthcare facilities to inform patients about advance directives?",
+    "answer": "Patient Self-Determination Act",
+    "acceptable": [
+      "PSDA"
+    ],
+    "source": "Abuss HOSA Notebook, p. 9; HOSA_Bowl_3 team notes (2025-26), p. 23",
+    "origin": "notes",
+    "choices": [
+      "HIPAA",
+      "Patient Self-Determination Act",
+      "Good Samaritan Act",
+      "Americans with Disabilities Act"
+    ]
+  },
+  {
+    "id": "nt-0076",
+    "category": "Legal & Ethical",
+    "question": "Which report, outlining respect for persons, beneficence, and justice, guides research on human subjects?",
+    "answer": "Belmont Report",
+    "acceptable": [
+      "belmont"
+    ],
+    "source": "Abuss HOSA Notebook, p. 9",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0077",
+    "category": "Legal & Ethical",
+    "question": "Which unethical study of untreated disease in Black men led to the Belmont Report?",
+    "answer": "Tuskegee syphilis study",
+    "acceptable": [
+      "Tuskegee",
+      "Tuskegee study"
+    ],
+    "source": "Abuss HOSA Notebook, p. 10",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0078",
+    "category": "Legal & Ethical",
+    "question": "Cruzan v. Director, Missouri Department of Health is a landmark case about the right to do what?",
+    "answer": "Refuse treatment",
+    "acceptable": [
+      "refuse medical treatment",
+      "refuse care",
+      "right to die",
+      "refuse life support"
+    ],
+    "source": "Abuss HOSA Notebook, p. 10",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0079",
+    "category": "Legal & Ethical",
+    "question": "Whose right-to-die case centered on withdrawing life support from a Florida woman, with her husband and parents in dispute?",
+    "answer": "Terri Schiavo",
+    "acceptable": [
+      "Schiavo"
+    ],
+    "source": "Abuss HOSA Notebook, p. 10",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0080",
+    "category": "Legal & Ethical",
+    "question": "What does the abbreviation POLST stand for?",
+    "answer": "Physician Orders for Life-Sustaining Treatment",
+    "acceptable": [
+      "physician order for life sustaining treatment"
+    ],
+    "source": "Abuss HOSA Notebook, p. 8",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0081",
+    "category": "Legal & Ethical",
+    "question": "A legal document appointing someone to make healthcare decisions for you is called what?",
+    "answer": "Durable power of attorney",
+    "acceptable": [
+      "durable power of attorney for health care",
+      "health care proxy"
+    ],
+    "source": "HOSA_Bowl_3 team notes (2025-26), p. 23",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0082",
+    "category": "Legal & Ethical",
+    "question": "Which laws allow infants to be left legally and safely at designated emergency service locations?",
+    "answer": "Safe Haven laws",
+    "acceptable": [
+      "safe haven"
+    ],
+    "source": "HOSA_Bowl_3 team notes (2025-26), p. 24",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0083",
+    "category": "Health Care Systems",
+    "question": "Which private organization is best known for accrediting hospitals in the United States?",
+    "answer": "The Joint Commission",
+    "acceptable": [
+      "Joint Commission",
+      "TJC",
+      "JCAHO"
+    ],
+    "source": "Abuss HOSA Notebook, p. 10",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0084",
+    "category": "Health Care Systems",
+    "question": "What federal agency, abbreviated CMS, oversees two major public insurance programs?",
+    "answer": "Centers for Medicare and Medicaid Services",
+    "acceptable": [
+      "Centers for Medicare & Medicaid Services",
+      "CMS"
+    ],
+    "source": "Abuss HOSA Notebook, p. 10",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0085",
+    "category": "Nutrition",
+    "question": "The diet order NPO means what?",
+    "answer": "Nothing by mouth",
+    "acceptable": [
+      "nil per os"
+    ],
+    "source": "Abuss HOSA Notebook, p. 11",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0086",
+    "category": "Nutrition",
+    "question": "What abbreviation, meaning total parenteral nutrition, describes feeding given entirely through a vein?",
+    "answer": "TPN",
+    "acceptable": [],
+    "source": "Abuss HOSA Notebook, p. 11",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0087",
+    "category": "Nutrition",
+    "question": "The diet order FF instructs staff to do what?",
+    "answer": "Force fluids",
+    "acceptable": [
+      "encourage fluids"
+    ],
+    "source": "Abuss HOSA Notebook, p. 11",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0088",
+    "category": "Nutrition",
+    "question": "Which eating plan, short for Dietary Approaches to Stop Hypertension, is used for high blood pressure?",
+    "answer": "DASH diet",
+    "acceptable": [
+      "DASH"
+    ],
+    "source": "Abuss HOSA Notebook, p. 11",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0089",
+    "category": "Nutrition",
+    "question": "A patient with celiac disease should follow what kind of diet?",
+    "answer": "Gluten-free",
+    "acceptable": [
+      "gluten free diet"
+    ],
+    "source": "Abuss HOSA Notebook, p. 11",
+    "origin": "notes",
+    "choices": [
+      "Low-sodium",
+      "Low-fiber",
+      "Ketogenic",
+      "Gluten-free"
+    ]
+  },
+  {
+    "id": "nt-0090",
+    "category": "Nutrition",
+    "question": "A renal diet for kidney failure typically restricts fluids and which macronutrient?",
+    "answer": "Protein",
+    "acceptable": [],
+    "source": "Abuss HOSA Notebook, p. 11",
+    "origin": "notes",
+    "choices": [
+      "Carbohydrate",
+      "Fiber",
+      "Protein",
+      "Water-soluble vitamins"
+    ]
+  },
+  {
+    "id": "nt-0091",
+    "category": "Nutrition",
+    "question": "Which high-fat, very low carbohydrate diet is used to help control epilepsy?",
+    "answer": "Ketogenic diet",
+    "acceptable": [
+      "keto"
+    ],
+    "source": "Abuss HOSA Notebook, p. 11",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0092",
+    "category": "Nutrition",
+    "question": "A bland diet is commonly ordered for heartburn, gastritis, and what kind of sores in the stomach?",
+    "answer": "Ulcers",
+    "acceptable": [
+      "ulcer",
+      "peptic ulcers"
+    ],
+    "source": "Abuss HOSA Notebook, p. 11",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0094",
+    "category": "Nutrition",
+    "question": "Which macronutrient is the body's long-term energy store and helps it absorb vitamins A, D, E, and K?",
+    "answer": "Fat",
+    "acceptable": [
+      "fats",
+      "lipids",
+      "lipid"
+    ],
+    "source": "HOSA_Bowl_3 team notes (2025-26), p. 51",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0096",
+    "category": "Nutrition",
+    "question": "What is the chemical name of vitamin B1?",
+    "answer": "Thiamine",
+    "acceptable": [
+      "thiamin"
+    ],
+    "source": "Abuss HOSA Notebook, p. 12",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0097",
+    "category": "Nutrition",
+    "question": "Which disease results from a deficiency of thiamine?",
+    "answer": "Beriberi",
+    "acceptable": [
+      "beri beri"
+    ],
+    "source": "Abuss HOSA Notebook, p. 12",
+    "origin": "notes",
+    "choices": [
+      "Scurvy",
+      "Rickets",
+      "Pellagra",
+      "Beriberi"
+    ]
+  },
+  {
+    "id": "nt-0098",
+    "category": "Nutrition",
+    "question": "Cobalamin is the chemical name for which vitamin?",
+    "answer": "Vitamin B12",
+    "acceptable": [
+      "B12"
+    ],
+    "source": "Abuss HOSA Notebook, p. 12",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0099",
+    "category": "Nutrition",
+    "question": "Deficiency of vitamin B12 is linked to what type of anemia?",
+    "answer": "Pernicious anemia",
+    "acceptable": [
+      "pernicious",
+      "megaloblastic"
+    ],
+    "source": "Abuss HOSA Notebook, p. 12",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0100",
+    "category": "Nutrition",
+    "question": "Ascorbic acid is the chemical name for which vitamin?",
+    "answer": "Vitamin C",
+    "acceptable": [
+      "C"
+    ],
+    "source": "Abuss HOSA Notebook, p. 12",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0101",
+    "category": "Nutrition",
+    "question": "Which disease is caused by a lack of vitamin C?",
+    "answer": "Scurvy",
+    "acceptable": [],
+    "source": "Abuss HOSA Notebook, p. 12; HOSA_Bowl_3 team notes (2025-26), p. 51",
+    "origin": "notes",
+    "choices": [
+      "Rickets",
+      "Beriberi",
+      "Goiter",
+      "Scurvy"
+    ]
+  },
+  {
+    "id": "nt-0102",
+    "category": "Nutrition",
+    "question": "Calciferol is the chemical name for which vitamin?",
+    "answer": "Vitamin D",
+    "acceptable": [
+      "D"
+    ],
+    "source": "Abuss HOSA Notebook, p. 12",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0103",
+    "category": "Nutrition",
+    "question": "A child lacking vitamin D can develop what bone-softening disease?",
+    "answer": "Rickets",
+    "acceptable": [],
+    "source": "Abuss HOSA Notebook, p. 12",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0104",
+    "category": "Nutrition",
+    "question": "Tocopherol, an antioxidant, is the chemical name for which vitamin?",
+    "answer": "Vitamin E",
+    "acceptable": [
+      "E"
+    ],
+    "source": "Abuss HOSA Notebook, p. 12",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0106",
+    "category": "Nutrition",
+    "question": "Which mineral is needed for thyroid hormone production, and a lack of it causes goiter?",
+    "answer": "Iodine",
+    "acceptable": [],
+    "source": "Abuss HOSA Notebook, p. 12",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0107",
+    "category": "Nutrition",
+    "question": "Which mineral is required to form hemoglobin, and a lack of it causes anemia?",
+    "answer": "Iron",
+    "acceptable": [],
+    "source": "Abuss HOSA Notebook, p. 12; HOSA_Bowl_3 team notes (2025-26), p. 52",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0108",
+    "category": "Nutrition",
+    "question": "What is the storage form of glucose in the liver and muscles?",
+    "answer": "Glycogen",
+    "acceptable": [],
+    "source": "HOSA_Bowl_3 team notes (2025-26), p. 52",
+    "origin": "notes",
+    "choices": [
+      "Glycogen",
+      "Glucagon",
+      "Glycerol",
+      "Fiber"
+    ]
+  },
+  {
+    "id": "nt-0109",
+    "category": "Nutrition",
+    "question": "What term means the energy needed to maintain life-sustaining activities at rest?",
+    "answer": "Basal metabolic rate",
+    "acceptable": [
+      "BMR"
+    ],
+    "source": "HOSA_Bowl_3 team notes (2025-26), p. 52",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0110",
+    "category": "Nutrition",
+    "question": "In nutrition and medicine, anorexia literally refers to what symptom?",
+    "answer": "Loss of appetite",
+    "acceptable": [
+      "lack of appetite",
+      "no appetite"
+    ],
+    "source": "HOSA_Bowl_3 team notes (2025-26), p. 52",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0111",
+    "category": "Nutrition",
+    "question": "Which lipoprotein is often called good cholesterol?",
+    "answer": "HDL",
+    "acceptable": [
+      "high density lipoprotein",
+      "high-density lipoprotein"
+    ],
+    "source": "Abuss HOSA Notebook, p. 12",
+    "origin": "notes",
+    "choices": [
+      "LDL",
+      "HDL",
+      "VLDL",
+      "Chylomicron"
+    ]
+  },
+  {
+    "id": "nt-0112",
+    "category": "History of Medicine",
+    "question": "What prehistoric procedure involved drilling or cutting a hole into the skull?",
+    "answer": "Trepanation",
+    "acceptable": [
+      "trephination",
+      "trepanning"
+    ],
+    "source": "HOSA_Bowl_3 team notes (2025-26), p. 15",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0113",
+    "category": "History of Medicine",
+    "question": "The belief that illness is caused by spirits is known as what?",
+    "answer": "Animism",
+    "acceptable": [],
+    "source": "HOSA_Bowl_3 team notes (2025-26), p. 15",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0114",
+    "category": "History of Medicine",
+    "question": "Which ancient Egyptian is often called the first physician?",
+    "answer": "Imhotep",
+    "acceptable": [],
+    "source": "Abuss HOSA Notebook, p. 13; HOSA_Bowl_3 team notes (2025-26), p. 15",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0115",
+    "category": "History of Medicine",
+    "question": "In traditional Chinese medicine, what is the name for the body's life force energy?",
+    "answer": "Qi",
+    "acceptable": [
+      "chi"
+    ],
+    "source": "HOSA_Bowl_3 team notes (2025-26), p. 15",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0116",
+    "category": "History of Medicine",
+    "question": "Which traditional Chinese practice burns herbs on or near the skin?",
+    "answer": "Moxibustion",
+    "acceptable": [],
+    "source": "HOSA_Bowl_3 team notes (2025-26), p. 15",
+    "origin": "notes",
+    "choices": [
+      "Moxibustion",
+      "Acupuncture",
+      "Cupping",
+      "Trepanation"
+    ]
+  },
+  {
+    "id": "nt-0117",
+    "category": "History of Medicine",
+    "question": "What is the name of the holistic medical system of ancient India?",
+    "answer": "Ayurveda",
+    "acceptable": [
+      "ayurvedic medicine"
+    ],
+    "source": "HOSA_Bowl_3 team notes (2025-26), p. 15",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0118",
+    "category": "History of Medicine",
+    "question": "Which ancient Indian surgeon, known for nasal reconstruction, is called the Father of Surgery?",
+    "answer": "Sushruta",
+    "acceptable": [],
+    "source": "HOSA_Bowl_3 team notes (2025-26), p. 15",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0119",
+    "category": "History of Medicine",
+    "question": "Blood, phlegm, yellow bile, and which fourth fluid made up the Greek humoral theory?",
+    "answer": "Black bile",
+    "acceptable": [],
+    "source": "HOSA_Bowl_3 team notes (2025-26), p. 16",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0120",
+    "category": "History of Medicine",
+    "question": "What was the name of the great sewer system of ancient Rome?",
+    "answer": "Cloaca Maxima",
+    "acceptable": [],
+    "source": "HOSA_Bowl_3 team notes (2025-26), p. 16",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0121",
+    "category": "History of Medicine",
+    "question": "Which Persian physician, also called Al-Razi, distinguished smallpox from measles?",
+    "answer": "Rhazes",
+    "acceptable": [
+      "Al-Razi",
+      "Razi"
+    ],
+    "source": "Abuss HOSA Notebook, p. 13; HOSA_Bowl_3 team notes (2025-26), p. 17",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0122",
+    "category": "History of Medicine",
+    "question": "Ibn Sina, author of The Canon of Medicine, is known in the West by what name?",
+    "answer": "Avicenna",
+    "acceptable": [],
+    "source": "Abuss HOSA Notebook, p. 13; HOSA_Bowl_3 team notes (2025-26), p. 17",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0123",
+    "category": "History of Medicine",
+    "question": "Which Renaissance anatomist wrote De Humani Corporis Fabrica and corrected many of Galen's errors?",
+    "answer": "Andreas Vesalius",
+    "acceptable": [
+      "Vesalius"
+    ],
+    "source": "Abuss HOSA Notebook, p. 13; HOSA_Bowl_3 team notes (2025-26), p. 17",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0124",
+    "category": "History of Medicine",
+    "question": "Which French surgeon used ligatures to tie off bleeding vessels in place of cautery?",
+    "answer": "Ambroise Paré",
+    "acceptable": [
+      "Pare",
+      "Ambroise Pare"
+    ],
+    "source": "Abuss HOSA Notebook, p. 13; HOSA_Bowl_3 team notes (2025-26), p. 17",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0126",
+    "category": "History of Medicine",
+    "question": "Who used his handmade microscopes to become an early observer of bacteria?",
+    "answer": "Antonie van Leeuwenhoek",
+    "acceptable": [
+      "Leeuwenhoek",
+      "Anton van Leeuwenhoek"
+    ],
+    "source": "Abuss HOSA Notebook, p. 13; HOSA_Bowl_3 team notes (2025-26), p. 17",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0127",
+    "category": "History of Medicine",
+    "question": "Edward Jenner used material from which milder disease to vaccinate against smallpox?",
+    "answer": "Cowpox",
+    "acceptable": [],
+    "source": "Abuss HOSA Notebook, p. 13; HOSA_Bowl_3 team notes (2025-26), p. 17",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0128",
+    "category": "History of Medicine",
+    "question": "Louis Pasteur's experiments disproved what theory that life arises from nonliving matter?",
+    "answer": "Spontaneous generation",
+    "acceptable": [],
+    "source": "HOSA_Bowl_3 team notes (2025-26), p. 17",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0129",
+    "category": "History of Medicine",
+    "question": "Which scientist created a set of postulates for proving that a specific microbe causes a disease?",
+    "answer": "Robert Koch",
+    "acceptable": [
+      "Koch"
+    ],
+    "source": "HOSA_Bowl_3 team notes (2025-26), p. 18",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0131",
+    "category": "History of Medicine",
+    "question": "Which physician showed that handwashing prevents childbed fever?",
+    "answer": "Ignaz Semmelweis",
+    "acceptable": [
+      "Semmelweis"
+    ],
+    "source": "Abuss HOSA Notebook, p. 13; HOSA_Bowl_3 team notes (2025-26), p. 18",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0132",
+    "category": "History of Medicine",
+    "question": "John Snow traced a London cholera outbreak to a water pump on what street?",
+    "answer": "Broad Street",
+    "acceptable": [
+      "Broad"
+    ],
+    "source": "Abuss HOSA Notebook, p. 14; HOSA_Bowl_3 team notes (2025-26), p. 18",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0133",
+    "category": "History of Medicine",
+    "question": "Howard Florey and which partner developed the mass production of penicillin?",
+    "answer": "Ernst Chain",
+    "acceptable": [
+      "Chain"
+    ],
+    "source": "HOSA_Bowl_3 team notes (2025-26), p. 18",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0134",
+    "category": "History of Medicine",
+    "question": "In what country did Christiaan Barnard perform the first human heart transplant in 1967?",
+    "answer": "South Africa",
+    "acceptable": [],
+    "source": "Abuss HOSA Notebook, p. 13; HOSA_Bowl_3 team notes (2025-26), p. 18",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0135",
+    "category": "History of Medicine",
+    "question": "Wilhelm Roentgen's 1895 discovery gave medicine what imaging tool?",
+    "answer": "X-rays",
+    "acceptable": [
+      "x ray"
+    ],
+    "source": "Abuss HOSA Notebook, p. 13; HOSA_Bowl_3 team notes (2025-26), p. 18",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0136",
+    "category": "History of Medicine",
+    "question": "Albert Sabin developed the oral version of the vaccine against what disease?",
+    "answer": "Polio",
+    "acceptable": [
+      "poliomyelitis"
+    ],
+    "source": "HOSA_Bowl_3 team notes (2025-26), p. 18",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0138",
+    "category": "History of Medicine",
+    "question": "Who was the first woman to earn a medical degree in the United States?",
+    "answer": "Elizabeth Blackwell",
+    "acceptable": [
+      "Blackwell"
+    ],
+    "source": "Abuss HOSA Notebook, p. 13",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0140",
+    "category": "History of Medicine",
+    "question": "Frederick Banting and Charles Best are credited with discovering what hormone?",
+    "answer": "Insulin",
+    "acceptable": [],
+    "source": "Abuss HOSA Notebook, p. 13",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0141",
+    "category": "History of Medicine",
+    "question": "Which English scientist first used the word cell, laying groundwork for cell theory?",
+    "answer": "Robert Hooke",
+    "acceptable": [
+      "Hooke"
+    ],
+    "source": "Abuss HOSA Notebook, p. 13",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0142",
+    "category": "History of Medicine",
+    "question": "What large research effort, led in part by Francis Collins, mapped all human genes?",
+    "answer": "Human Genome Project",
+    "acceptable": [],
+    "source": "Abuss HOSA Notebook, p. 13",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0143",
+    "category": "History of Medicine",
+    "question": "Which German scientist, a pioneer of chemotherapy, developed the idea of the magic bullet?",
+    "answer": "Paul Ehrlich",
+    "acceptable": [
+      "Ehrlich"
+    ],
+    "source": "Abuss HOSA Notebook, p. 14",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0144",
+    "category": "History of Medicine",
+    "question": "Who is considered the founder of psychoanalysis?",
+    "answer": "Sigmund Freud",
+    "acceptable": [
+      "Freud"
+    ],
+    "source": "Abuss HOSA Notebook, p. 14",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0145",
+    "category": "History of Medicine",
+    "question": "Which Swiss psychiatrist proposed the idea of the collective unconscious?",
+    "answer": "Carl Jung",
+    "acceptable": [
+      "Jung"
+    ],
+    "source": "Abuss HOSA Notebook, p. 14",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0146",
+    "category": "History of Medicine",
+    "question": "Which psychologist is known for the hierarchy of needs?",
+    "answer": "Abraham Maslow",
+    "acceptable": [
+      "Maslow"
+    ],
+    "source": "Abuss HOSA Notebook, p. 14",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0147",
+    "category": "History of Medicine",
+    "question": "Which 19th century American reformer campaigned for humane treatment of people with mental illness?",
+    "answer": "Dorothea Dix",
+    "acceptable": [
+      "Dix"
+    ],
+    "source": "Abuss HOSA Notebook, p. 14",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0148",
+    "category": "History of Medicine",
+    "question": "Jennifer Doudna and Emmanuelle Charpentier developed what gene-editing tool?",
+    "answer": "CRISPR",
+    "acceptable": [
+      "CRISPR-Cas9",
+      "CRISPR Cas9"
+    ],
+    "source": "Abuss HOSA Notebook, p. 14",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0149",
+    "category": "History of Medicine",
+    "question": "Whose cervical cancer cells, taken in 1951, became the HeLa cell line?",
+    "answer": "Henrietta Lacks",
+    "acceptable": [
+      "Lacks"
+    ],
+    "source": "Abuss HOSA Notebook, p. 14",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0151",
+    "category": "Health Care Systems",
+    "question": "What is the amount a patient must pay before insurance begins to share costs?",
+    "answer": "Deductible",
+    "acceptable": [],
+    "source": "Abuss HOSA Notebook, p. 15",
+    "origin": "notes",
+    "choices": [
+      "Premium",
+      "Deductible",
+      "Copay",
+      "Out-of-pocket maximum"
+    ]
+  },
+  {
+    "id": "nt-0152",
+    "category": "Health Care Systems",
+    "question": "What is a flat fee a patient pays for a service called?",
+    "answer": "Copay",
+    "acceptable": [
+      "copayment",
+      "co-pay"
+    ],
+    "source": "Abuss HOSA Notebook, p. 15",
+    "origin": "notes",
+    "choices": [
+      "Copay",
+      "Premium",
+      "Deductible",
+      "Coinsurance"
+    ]
+  },
+  {
+    "id": "nt-0153",
+    "category": "Health Care Systems",
+    "question": "What is the patient's percentage share of the cost of a service called?",
+    "answer": "Coinsurance",
+    "acceptable": [
+      "co-insurance"
+    ],
+    "source": "Abuss HOSA Notebook, p. 15",
+    "origin": "notes",
+    "choices": [
+      "Copay",
+      "Premium",
+      "Deductible",
+      "Coinsurance"
+    ]
+  },
+  {
+    "id": "nt-0154",
+    "category": "Health Care Systems",
+    "question": "Which part of Medicare covers hospital care?",
+    "answer": "Part A",
+    "acceptable": [
+      "Medicare Part A"
+    ],
+    "source": "Abuss HOSA Notebook, p. 15",
+    "origin": "notes",
+    "choices": [
+      "Part B",
+      "Part C",
+      "Part A",
+      "Part D"
+    ]
+  },
+  {
+    "id": "nt-0156",
+    "category": "Health Care Systems",
+    "question": "Medicare Part C is also known by what name?",
+    "answer": "Medicare Advantage",
+    "acceptable": [
+      "Advantage"
+    ],
+    "source": "Abuss HOSA Notebook, p. 15",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0157",
+    "category": "Health Care Systems",
+    "question": "What health program serves military service members and their families?",
+    "answer": "TRICARE",
+    "acceptable": [],
+    "source": "Abuss HOSA Notebook, p. 15",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0159",
+    "category": "Health Care Systems",
+    "question": "Which type of plan usually requires a primary care physician and referrals in exchange for lower cost?",
+    "answer": "HMO",
+    "acceptable": [
+      "health maintenance organization"
+    ],
+    "source": "Abuss HOSA Notebook, p. 16",
+    "origin": "notes",
+    "choices": [
+      "PPO",
+      "HMO",
+      "EPO",
+      "HDHP"
+    ]
+  },
+  {
+    "id": "nt-0160",
+    "category": "Health Care Systems",
+    "question": "Which plan type gives more freedom to choose providers but usually costs more: an HMO or a PPO?",
+    "answer": "PPO",
+    "acceptable": [
+      "preferred provider organization"
+    ],
+    "source": "Abuss HOSA Notebook, p. 16",
+    "origin": "notes",
+    "choices": [
+      "PPO",
+      "HMO"
+    ]
+  },
+  {
+    "id": "nt-0161",
+    "category": "Health Care Systems",
+    "question": "A high-deductible health plan is often paired with what kind of tax-advantaged account?",
+    "answer": "Health savings account",
+    "acceptable": [
+      "HSA"
+    ],
+    "source": "Abuss HOSA Notebook, p. 16",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0162",
+    "category": "Health Care Systems",
+    "question": "A patient's first point of contact with the health system is what level of care?",
+    "answer": "Primary care",
+    "acceptable": [
+      "primary"
+    ],
+    "source": "Abuss HOSA Notebook, p. 16",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0163",
+    "category": "Health Care Systems",
+    "question": "Specialized care obtained by referral is what level of care?",
+    "answer": "Secondary care",
+    "acceptable": [
+      "secondary"
+    ],
+    "source": "Abuss HOSA Notebook, p. 16",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0164",
+    "category": "Health Care Systems",
+    "question": "What payment model rewards providers based on patient outcomes rather than the number of services?",
+    "answer": "Value-based care",
+    "acceptable": [
+      "value based"
+    ],
+    "source": "Abuss HOSA Notebook, p. 16",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0165",
+    "category": "Health Care Systems",
+    "question": "What term means legal permission from a government body to practice a profession?",
+    "answer": "Licensure",
+    "acceptable": [
+      "license",
+      "licensing"
+    ],
+    "source": "Abuss HOSA Notebook, p. 16",
+    "origin": "notes",
+    "choices": [
+      "Certification",
+      "Accreditation",
+      "Registration",
+      "Licensure"
+    ]
+  },
+  {
+    "id": "nt-0166",
+    "category": "Health Care Systems",
+    "question": "What process recognizes that a facility or program meets set quality standards?",
+    "answer": "Accreditation",
+    "acceptable": [],
+    "source": "Abuss HOSA Notebook, p. 16",
+    "origin": "notes",
+    "choices": [
+      "Licensure",
+      "Certification",
+      "Accreditation",
+      "Registration"
+    ]
+  },
+  {
+    "id": "nt-0167",
+    "category": "Health Careers",
+    "question": "Which professional takes X-rays, CT scans, and MRI images?",
+    "answer": "Radiologic technologist",
+    "acceptable": [
+      "radiology technician",
+      "radiologic technician",
+      "MRI technologist"
+    ],
+    "source": "Abuss HOSA Notebook, p. 17",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0168",
+    "category": "Health Careers",
+    "question": "Which professional analyzes blood, urine, and tissue samples in a laboratory?",
+    "answer": "Medical laboratory technologist",
+    "acceptable": [
+      "medical lab technologist",
+      "clinical laboratory scientist",
+      "medical laboratory scientist",
+      "medical lab technician"
+    ],
+    "source": "Abuss HOSA Notebook, p. 17",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0169",
+    "category": "Health Careers",
+    "question": "Which physician specialist examines tissues and body fluids to diagnose disease?",
+    "answer": "Pathologist",
+    "acceptable": [],
+    "source": "Abuss HOSA Notebook, p. 17",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0170",
+    "category": "Health Careers",
+    "question": "Which advanced emergency provider can give drugs and intubate, at a higher level than an EMT?",
+    "answer": "Paramedic",
+    "acceptable": [],
+    "source": "Abuss HOSA Notebook, p. 17; HOSA_Bowl_3 team notes (2025-26), p. 21",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0171",
+    "category": "Health Careers",
+    "question": "Which health careers cluster includes professionals directly involved in treating patients?",
+    "answer": "Therapeutic services",
+    "acceptable": [
+      "therapeutic"
+    ],
+    "source": "HOSA_Bowl_3 team notes (2025-26), p. 21",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0172",
+    "category": "Health Careers",
+    "question": "Which professional treats speech, swallowing, and communication disorders?",
+    "answer": "Speech-language pathologist",
+    "acceptable": [
+      "speech therapist",
+      "SLP",
+      "speech pathologist"
+    ],
+    "source": "HOSA_Bowl_3 team notes (2025-26), p. 21",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0173",
+    "category": "Health Careers",
+    "question": "Which professional specializes in preventing and treating sports injuries?",
+    "answer": "Athletic trainer",
+    "acceptable": [],
+    "source": "Abuss HOSA Notebook, p. 17",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0174",
+    "category": "Health Careers",
+    "question": "Who assigns codes to diagnoses and procedures for billing?",
+    "answer": "Medical coder",
+    "acceptable": [
+      "coder"
+    ],
+    "source": "Abuss HOSA Notebook, p. 18",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0175",
+    "category": "Health Careers",
+    "question": "Who types a doctor's dictated notes into medical reports?",
+    "answer": "Medical transcriptionist",
+    "acceptable": [
+      "transcriptionist"
+    ],
+    "source": "Abuss HOSA Notebook, p. 18",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0176",
+    "category": "Health Careers",
+    "question": "Who studies disease patterns in order to control outbreaks?",
+    "answer": "Epidemiologist",
+    "acceptable": [],
+    "source": "Abuss HOSA Notebook, p. 18",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0177",
+    "category": "Health Careers",
+    "question": "Who sterilizes and prepares surgical instruments for a hospital?",
+    "answer": "Central sterile supply technician",
+    "acceptable": [
+      "sterile processing technician",
+      "central service technician",
+      "central sterile supply tech"
+    ],
+    "source": "Abuss HOSA Notebook, p. 18",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0178",
+    "category": "Health Careers",
+    "question": "Who maintains and repairs medical equipment?",
+    "answer": "Biomedical equipment technician",
+    "acceptable": [
+      "BMET",
+      "biomedical technician",
+      "biomed tech"
+    ],
+    "source": "Abuss HOSA Notebook, p. 18",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0179",
+    "category": "Health Careers",
+    "question": "Which scientist studies the harmful effects of chemicals and helps set safety standards?",
+    "answer": "Toxicologist",
+    "acceptable": [],
+    "source": "Abuss HOSA Notebook, p. 18",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0180",
+    "category": "Health Careers",
+    "question": "Which dentistry specialist straightens teeth and aligns the jaw with braces?",
+    "answer": "Orthodontist",
+    "acceptable": [],
+    "source": "Abuss HOSA Notebook, p. 18",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0181",
+    "category": "Health Careers",
+    "question": "Which dentistry specialist performs root canals and treats the dental pulp?",
+    "answer": "Endodontist",
+    "acceptable": [],
+    "source": "Abuss HOSA Notebook, p. 18",
+    "origin": "notes",
+    "choices": [
+      "Orthodontist",
+      "Periodontist",
+      "Prosthodontist",
+      "Endodontist"
+    ]
+  },
+  {
+    "id": "nt-0182",
+    "category": "Health Careers",
+    "question": "Which eye professional is a medical doctor who can perform eye surgery?",
+    "answer": "Ophthalmologist",
+    "acceptable": [],
+    "source": "Abuss HOSA Notebook, p. 18",
+    "origin": "notes",
+    "choices": [
+      "Optometrist",
+      "Optician",
+      "Ophthalmologist",
+      "Orthoptist"
+    ]
+  },
+  {
+    "id": "nt-0183",
+    "category": "Health Careers",
+    "question": "Which eye care worker fits and adjusts glasses but does not examine eyes for disease?",
+    "answer": "Optician",
+    "acceptable": [],
+    "source": "Abuss HOSA Notebook, p. 18",
+    "origin": "notes",
+    "choices": [
+      "Optometrist",
+      "Optician",
+      "Ophthalmologist",
+      "Pathologist"
+    ]
+  },
+  {
+    "id": "nt-0184",
+    "category": "Parliamentary Procedure",
+    "question": "At most, how many main motions may be pending before an assembly at once?",
+    "answer": "One",
+    "acceptable": [
+      "1",
+      "only one"
+    ],
+    "source": "Abuss HOSA Notebook, p. 19",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0185",
+    "category": "Parliamentary Procedure",
+    "question": "Parliamentary procedure lets the majority rule while protecting the rights of whom?",
+    "answer": "The minority",
+    "acceptable": [
+      "minority"
+    ],
+    "source": "Abuss HOSA Notebook, p. 19",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0186",
+    "category": "Parliamentary Procedure",
+    "question": "In a standard order of business, what comes immediately after the reading and approval of minutes and before committee reports?",
+    "answer": "Treasurer's report",
+    "acceptable": [
+      "treasurers report",
+      "officer reports",
+      "reports of officers"
+    ],
+    "source": "Abuss HOSA Notebook, p. 19",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0188",
+    "category": "Parliamentary Procedure",
+    "question": "In a standard agenda, which comes first: new business or unfinished business?",
+    "answer": "Unfinished business",
+    "acceptable": [
+      "unfinished"
+    ],
+    "source": "Abuss HOSA Notebook, p. 19",
+    "origin": "notes",
+    "choices": [
+      "Unfinished business",
+      "New business"
+    ]
+  },
+  {
+    "id": "nt-0189",
+    "category": "Parliamentary Procedure",
+    "question": "Standing and special are two types of what bodies that report at meetings?",
+    "answer": "Committees",
+    "acceptable": [
+      "committee"
+    ],
+    "source": "Abuss HOSA Notebook, p. 19",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0190",
+    "category": "Parliamentary Procedure",
+    "question": "Which class of motions helps modify or dispose of a main motion?",
+    "answer": "Subsidiary motions",
+    "acceptable": [
+      "subsidiary"
+    ],
+    "source": "Abuss HOSA Notebook, p. 19",
+    "origin": "notes",
+    "choices": [
+      "Privileged motions",
+      "Incidental motions",
+      "Subsidiary motions",
+      "Main motions"
+    ]
+  },
+  {
+    "id": "nt-0191",
+    "category": "Parliamentary Procedure",
+    "question": "Which class of motions deals with urgent matters not related to the pending business?",
+    "answer": "Privileged motions",
+    "acceptable": [
+      "privileged"
+    ],
+    "source": "Abuss HOSA Notebook, p. 19",
+    "origin": "notes",
+    "choices": [
+      "Subsidiary motions",
+      "Privileged motions",
+      "Incidental motions",
+      "Restorative motions"
+    ]
+  },
+  {
+    "id": "nt-0192",
+    "category": "Parliamentary Procedure",
+    "question": "Which class of motions deals with questions of rules and procedure that arise from other business?",
+    "answer": "Incidental motions",
+    "acceptable": [
+      "incidental"
+    ],
+    "source": "Abuss HOSA Notebook, p. 19",
+    "origin": "notes",
+    "choices": [
+      "Incidental motions",
+      "Privileged motions",
+      "Subsidiary motions",
+      "Main motions"
+    ]
+  },
+  {
+    "id": "nt-0193",
+    "category": "Parliamentary Procedure",
+    "question": "What must another member do before a main motion can be considered?",
+    "answer": "Second it",
+    "acceptable": [
+      "second",
+      "a second",
+      "second the motion"
+    ],
+    "source": "Abuss HOSA Notebook, p. 20",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0194",
+    "category": "Parliamentary Procedure",
+    "question": "Which subsidiary motion changes the wording of the motion being considered?",
+    "answer": "Amend",
+    "acceptable": [
+      "amendment"
+    ],
+    "source": "Abuss HOSA Notebook, p. 20",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0195",
+    "category": "Parliamentary Procedure",
+    "question": "Is the motion to lay on the table debatable?",
+    "answer": "No",
+    "acceptable": [
+      "not debatable"
+    ],
+    "source": "Abuss HOSA Notebook, p. 20",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0197",
+    "category": "Parliamentary Procedure",
+    "question": "Which is the highest ranking motion in the order of precedence?",
+    "answer": "Fix the time to which to adjourn",
+    "acceptable": [
+      "fix time to adjourn",
+      "fix the time to adjourn"
+    ],
+    "source": "Abuss HOSA Notebook, p. 21",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0198",
+    "category": "Parliamentary Procedure",
+    "question": "What vote is required to adopt the previous question, which closes debate?",
+    "answer": "Two-thirds",
+    "acceptable": [
+      "2/3",
+      "two thirds vote"
+    ],
+    "source": "Abuss HOSA Notebook, p. 21",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0200",
+    "category": "Parliamentary Procedure",
+    "question": "Which incidental motion challenges a breach of the rules?",
+    "answer": "Point of order",
+    "acceptable": [],
+    "source": "Abuss HOSA Notebook, p. 21",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0201",
+    "category": "Parliamentary Procedure",
+    "question": "Which motion challenges a ruling made by the chair?",
+    "answer": "Appeal",
+    "acceptable": [
+      "appeal from the decision of the chair"
+    ],
+    "source": "Abuss HOSA Notebook, p. 21",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0202",
+    "category": "Parliamentary Procedure",
+    "question": "A member who doubts the result of a voice vote can call for what?",
+    "answer": "Division",
+    "acceptable": [
+      "division of the assembly"
+    ],
+    "source": "Abuss HOSA Notebook, p. 21",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0203",
+    "category": "Parliamentary Procedure",
+    "question": "A member with a question about how to proceed under the rules should raise what?",
+    "answer": "Parliamentary inquiry",
+    "acceptable": [],
+    "source": "Abuss HOSA Notebook, p. 21",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0204",
+    "category": "Parliamentary Procedure",
+    "question": "What motion, needing a two-thirds vote, lets an assembly temporarily set aside one of its rules?",
+    "answer": "Suspend the rules",
+    "acceptable": [
+      "suspend rules"
+    ],
+    "source": "Abuss HOSA Notebook, p. 21",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0206",
+    "category": "Parliamentary Procedure",
+    "question": "Which motion allows the assembly to vote again on a recently decided question?",
+    "answer": "Reconsider",
+    "acceptable": [],
+    "source": "Abuss HOSA Notebook, p. 21",
+    "origin": "notes",
+    "choices": [
+      "Rescind",
+      "Take from the table",
+      "Reconsider",
+      "Postpone indefinitely"
+    ]
+  },
+  {
+    "id": "nt-0208",
+    "category": "Anatomy & Physiology",
+    "question": "Which layer of the epidermis is found only in thick skin such as the palms and soles?",
+    "answer": "Stratum lucidum",
+    "acceptable": [
+      "lucidum"
+    ],
+    "source": "Abuss HOSA Notebook, p. 22; HOSA_Bowl_3 team notes (2025-26), p. 40",
+    "origin": "notes",
+    "choices": [
+      "Stratum lucidum",
+      "Stratum granulosum",
+      "Stratum spinosum",
+      "Stratum basale"
+    ]
+  },
+  {
+    "id": "nt-0209",
+    "category": "Anatomy & Physiology",
+    "question": "In which deepest layer of the epidermis are new skin cells produced?",
+    "answer": "Stratum basale",
+    "acceptable": [
+      "basale",
+      "stratum germinativum"
+    ],
+    "source": "Abuss HOSA Notebook, p. 22; HOSA_Bowl_3 team notes (2025-26), p. 40",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0210",
+    "category": "Anatomy & Physiology",
+    "question": "What is the outermost layer of the epidermis, made of dead cells that shed?",
+    "answer": "Stratum corneum",
+    "acceptable": [
+      "corneum"
+    ],
+    "source": "Abuss HOSA Notebook, p. 22; HOSA_Bowl_3 team notes (2025-26), p. 40",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0211",
+    "category": "Anatomy & Physiology",
+    "question": "Which immune cells of the epidermis are found prominently in the stratum spinosum?",
+    "answer": "Langerhans cells",
+    "acceptable": [
+      "langerhans",
+      "dendritic cells"
+    ],
+    "source": "HOSA_Bowl_3 team notes (2025-26), p. 40",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0212",
+    "category": "Anatomy & Physiology",
+    "question": "Which cells in the basal epidermis are important for the sense of light touch?",
+    "answer": "Merkel cells",
+    "acceptable": [
+      "merkel"
+    ],
+    "source": "HOSA_Bowl_3 team notes (2025-26), p. 40",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0213",
+    "category": "Anatomy & Physiology",
+    "question": "The dermis, also called the corium, is made mostly of what protein?",
+    "answer": "Collagen",
+    "acceptable": [],
+    "source": "Abuss HOSA Notebook, p. 22",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0214",
+    "category": "Anatomy & Physiology",
+    "question": "What is the oily secretion of the sebaceous glands called?",
+    "answer": "Sebum",
+    "acceptable": [],
+    "source": "Abuss HOSA Notebook, p. 22",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0215",
+    "category": "Anatomy & Physiology",
+    "question": "What small muscle makes hair stand up and causes goose bumps?",
+    "answer": "Arrector pili",
+    "acceptable": [],
+    "source": "Abuss HOSA Notebook, p. 22",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0216",
+    "category": "Anatomy & Physiology",
+    "question": "Which sweat glands, found in the armpits and groin, produce secretions linked to body odor?",
+    "answer": "Apocrine glands",
+    "acceptable": [
+      "apocrine"
+    ],
+    "source": "Abuss HOSA Notebook, p. 22",
+    "origin": "notes",
+    "choices": [
+      "Apocrine glands",
+      "Eccrine glands",
+      "Sebaceous glands",
+      "Ceruminous glands"
+    ]
+  },
+  {
+    "id": "nt-0217",
+    "category": "Medical Terminology",
+    "question": "What is the medical term for a scar?",
+    "answer": "Cicatrix",
+    "acceptable": [],
+    "source": "Abuss HOSA Notebook, p. 23",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0218",
+    "category": "Medical Terminology",
+    "question": "What is the medical term for a large blister?",
+    "answer": "Bulla",
+    "acceptable": [
+      "bullae"
+    ],
+    "source": "Abuss HOSA Notebook, p. 23",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0219",
+    "category": "Medical Terminology",
+    "question": "What is the medical term for a blackhead?",
+    "answer": "Comedo",
+    "acceptable": [
+      "comedone"
+    ],
+    "source": "Abuss HOSA Notebook, p. 23",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0220",
+    "category": "Medical Terminology",
+    "question": "What term means redness of the skin?",
+    "answer": "Erythema",
+    "acceptable": [],
+    "source": "Abuss HOSA Notebook, p. 23",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0221",
+    "category": "Medical Terminology",
+    "question": "What is the term for the dead tissue that forms over a severe burn?",
+    "answer": "Eschar",
+    "acceptable": [],
+    "source": "Abuss HOSA Notebook, p. 23",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0222",
+    "category": "Pathophysiology & Disease",
+    "question": "What is a localized collection of pus called?",
+    "answer": "Abscess",
+    "acceptable": [],
+    "source": "Abuss HOSA Notebook, p. 23",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0223",
+    "category": "Pathophysiology & Disease",
+    "question": "Which burn depth is characterized mainly by blistering?",
+    "answer": "Partial thickness",
+    "acceptable": [
+      "second degree",
+      "partial-thickness burn"
+    ],
+    "source": "Abuss HOSA Notebook, p. 23",
+    "origin": "notes",
+    "choices": [
+      "Superficial",
+      "Partial thickness",
+      "Full thickness",
+      "Fourth degree"
+    ]
+  },
+  {
+    "id": "nt-0224",
+    "category": "Anatomy & Physiology",
+    "question": "What is the shaft of a long bone called?",
+    "answer": "Diaphysis",
+    "acceptable": [],
+    "source": "Abuss HOSA Notebook, p. 24",
+    "origin": "notes",
+    "choices": [
+      "Diaphysis",
+      "Epiphysis",
+      "Metaphysis",
+      "Periosteum"
+    ]
+  },
+  {
+    "id": "nt-0225",
+    "category": "Anatomy & Physiology",
+    "question": "What is each end of a long bone called?",
+    "answer": "Epiphysis",
+    "acceptable": [],
+    "source": "Abuss HOSA Notebook, p. 24",
+    "origin": "notes",
+    "choices": [
+      "Diaphysis",
+      "Periosteum",
+      "Endosteum",
+      "Epiphysis"
+    ]
+  },
+  {
+    "id": "nt-0226",
+    "category": "Anatomy & Physiology",
+    "question": "What membrane covers the outer surface of bone?",
+    "answer": "Periosteum",
+    "acceptable": [],
+    "source": "Abuss HOSA Notebook, p. 24",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0227",
+    "category": "Anatomy & Physiology",
+    "question": "What is the cavity inside the shaft of a long bone called?",
+    "answer": "Medullary canal",
+    "acceptable": [
+      "medullary cavity",
+      "marrow cavity"
+    ],
+    "source": "Abuss HOSA Notebook, p. 24",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0228",
+    "category": "Anatomy & Physiology",
+    "question": "What is the term for a smooth, round opening in a bone that nerves and vessels pass through?",
+    "answer": "Foramen",
+    "acceptable": [],
+    "source": "Abuss HOSA Notebook, p. 24",
+    "origin": "notes",
+    "choices": [
+      "Foramen",
+      "Fossa",
+      "Fissure",
+      "Condyle"
+    ]
+  },
+  {
+    "id": "nt-0229",
+    "category": "Anatomy & Physiology",
+    "question": "What is the term for a shallow depression on a bone surface?",
+    "answer": "Fossa",
+    "acceptable": [],
+    "source": "Abuss HOSA Notebook, p. 24",
+    "origin": "notes",
+    "choices": [
+      "Foramen",
+      "Tubercle",
+      "Sinus",
+      "Fossa"
+    ]
+  },
+  {
+    "id": "nt-0230",
+    "category": "Anatomy & Physiology",
+    "question": "What is the term for a narrow, slit-like opening in a bone?",
+    "answer": "Fissure",
+    "acceptable": [],
+    "source": "Abuss HOSA Notebook, p. 24",
+    "origin": "notes",
+    "choices": [
+      "Fossa",
+      "Foramen",
+      "Fissure",
+      "Condyle"
+    ]
+  },
+  {
+    "id": "nt-0231",
+    "category": "Anatomy & Physiology",
+    "question": "What is the name of the first cervical vertebra, which lets you nod?",
+    "answer": "Atlas",
+    "acceptable": [
+      "C1"
+    ],
+    "source": "Abuss HOSA Notebook, p. 25",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0232",
+    "category": "Anatomy & Physiology",
+    "question": "What is the name of the second cervical vertebra, which lets you pivot your head?",
+    "answer": "Axis",
+    "acceptable": [
+      "C2"
+    ],
+    "source": "Abuss HOSA Notebook, p. 25",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0234",
+    "category": "Anatomy & Physiology",
+    "question": "How many thoracic vertebrae are there?",
+    "answer": "12",
+    "acceptable": [
+      "twelve"
+    ],
+    "source": "Abuss HOSA Notebook, p. 25",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0235",
+    "category": "Anatomy & Physiology",
+    "question": "How many pairs of floating ribs does a person typically have?",
+    "answer": "2",
+    "acceptable": [
+      "two",
+      "2 pairs"
+    ],
+    "source": "Abuss HOSA Notebook, p. 25",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0236",
+    "category": "Anatomy & Physiology",
+    "question": "What is the small, lowest part of the sternum called?",
+    "answer": "Xiphoid process",
+    "acceptable": [
+      "xiphoid"
+    ],
+    "source": "Abuss HOSA Notebook, p. 25",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0237",
+    "category": "Anatomy & Physiology",
+    "question": "What is the upper part of the sternum called?",
+    "answer": "Manubrium",
+    "acceptable": [],
+    "source": "Abuss HOSA Notebook, p. 25",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0238",
+    "category": "Anatomy & Physiology",
+    "question": "Which type of joint contains lubricating fluid and allows the most movement?",
+    "answer": "Synovial joint",
+    "acceptable": [
+      "synovial"
+    ],
+    "source": "Abuss HOSA Notebook, p. 26",
+    "origin": "notes",
+    "choices": [
+      "Fibrous joint",
+      "Cartilaginous joint",
+      "Synovial joint",
+      "Suture"
+    ]
+  },
+  {
+    "id": "nt-0239",
+    "category": "Medical Terminology",
+    "question": "What is the medical term for joint pain?",
+    "answer": "Arthralgia",
+    "acceptable": [],
+    "source": "Abuss HOSA Notebook, p. 26",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0240",
+    "category": "Medical Terminology",
+    "question": "What term means abnormal softening of cartilage?",
+    "answer": "Chondromalacia",
+    "acceptable": [],
+    "source": "Abuss HOSA Notebook, p. 26",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0241",
+    "category": "Medical Terminology",
+    "question": "What is the term for the grating or crackling sound made when bone or cartilage surfaces rub together?",
+    "answer": "Crepitation",
+    "acceptable": [
+      "crepitus"
+    ],
+    "source": "Abuss HOSA Notebook, p. 26",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0242",
+    "category": "Pathophysiology & Disease",
+    "question": "What type of fracture shatters the bone into many pieces?",
+    "answer": "Comminuted fracture",
+    "acceptable": [
+      "comminuted"
+    ],
+    "source": "Abuss HOSA Notebook, p. 26",
+    "origin": "notes",
+    "choices": [
+      "Greenstick fracture",
+      "Spiral fracture",
+      "Comminuted fracture",
+      "Oblique fracture"
+    ]
+  },
+  {
+    "id": "nt-0243",
+    "category": "Pathophysiology & Disease",
+    "question": "A Colles fracture is a common fracture of what joint area?",
+    "answer": "Wrist",
+    "acceptable": [
+      "distal radius"
+    ],
+    "source": "Abuss HOSA Notebook, p. 26",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0244",
+    "category": "Pathophysiology & Disease",
+    "question": "What type of fracture is caused by repeated stress over time?",
+    "answer": "Stress fracture",
+    "acceptable": [
+      "stress"
+    ],
+    "source": "Abuss HOSA Notebook, p. 26",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0245",
+    "category": "Anatomy & Physiology",
+    "question": "What is the attachment of a muscle to the less movable bone called?",
+    "answer": "Origin",
+    "acceptable": [],
+    "source": "Abuss HOSA Notebook, p. 27",
+    "origin": "notes",
+    "choices": [
+      "Insertion",
+      "Action",
+      "Belly",
+      "Origin"
+    ]
+  },
+  {
+    "id": "nt-0246",
+    "category": "Anatomy & Physiology",
+    "question": "What is the attachment of a muscle to the more movable bone called?",
+    "answer": "Insertion",
+    "acceptable": [],
+    "source": "Abuss HOSA Notebook, p. 27",
+    "origin": "notes",
+    "choices": [
+      "Origin",
+      "Action",
+      "Insertion",
+      "Fascia"
+    ]
+  },
+  {
+    "id": "nt-0247",
+    "category": "Anatomy & Physiology",
+    "question": "Muscles that perform opposite actions are called what?",
+    "answer": "Antagonists",
+    "acceptable": [
+      "antagonistic muscles",
+      "antagonist"
+    ],
+    "source": "Abuss HOSA Notebook, p. 27",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0248",
+    "category": "Anatomy & Physiology",
+    "question": "Muscles that work together to perform the same action are called what?",
+    "answer": "Synergists",
+    "acceptable": [
+      "synergistic muscles",
+      "synergist"
+    ],
+    "source": "Abuss HOSA Notebook, p. 27",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0249",
+    "category": "Anatomy & Physiology",
+    "question": "What is the site where a motor nerve meets a muscle fiber called?",
+    "answer": "Neuromuscular junction",
+    "acceptable": [
+      "myoneural junction"
+    ],
+    "source": "Abuss HOSA Notebook, p. 27",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0250",
+    "category": "Medical Terminology",
+    "question": "What term means a lack of muscle tone?",
+    "answer": "Atonia",
+    "acceptable": [
+      "atony"
+    ],
+    "source": "Abuss HOSA Notebook, p. 27",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0251",
+    "category": "Medical Terminology",
+    "question": "What is the medical term for wryneck?",
+    "answer": "Torticollis",
+    "acceptable": [],
+    "source": "Abuss HOSA Notebook, p. 27",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0252",
+    "category": "Pathophysiology & Disease",
+    "question": "Tennis elbow is the common name for what condition?",
+    "answer": "Lateral epicondylitis",
+    "acceptable": [
+      "epicondylitis"
+    ],
+    "source": "Abuss HOSA Notebook, p. 27",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0253",
+    "category": "Pathophysiology & Disease",
+    "question": "What disorder causes widespread aching muscle pain and fatigue?",
+    "answer": "Fibromyalgia",
+    "acceptable": [],
+    "source": "Abuss HOSA Notebook, p. 27",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0254",
+    "category": "Anatomy & Physiology",
+    "question": "The brain and spinal cord make up which division of the nervous system?",
+    "answer": "Central nervous system",
+    "acceptable": [
+      "CNS"
+    ],
+    "source": "Abuss HOSA Notebook, p. 28",
+    "origin": "notes",
+    "choices": [
+      "Peripheral nervous system",
+      "Autonomic nervous system",
+      "Central nervous system",
+      "Somatic nervous system"
+    ]
+  },
+  {
+    "id": "nt-0255",
+    "category": "Anatomy & Physiology",
+    "question": "What fatty covering around axons speeds nerve impulses?",
+    "answer": "Myelin sheath",
+    "acceptable": [
+      "myelin"
+    ],
+    "source": "Abuss HOSA Notebook, p. 28",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0256",
+    "category": "Anatomy & Physiology",
+    "question": "What are the gaps in the myelin sheath called?",
+    "answer": "Nodes of Ranvier",
+    "acceptable": [],
+    "source": "Abuss HOSA Notebook, p. 28",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0257",
+    "category": "Anatomy & Physiology",
+    "question": "Which part of a neuron receives incoming signals?",
+    "answer": "Dendrites",
+    "acceptable": [
+      "dendrite"
+    ],
+    "source": "Abuss HOSA Notebook, p. 28",
+    "origin": "notes",
+    "choices": [
+      "Axon",
+      "Axon terminal",
+      "Myelin sheath",
+      "Dendrites"
+    ]
+  },
+  {
+    "id": "nt-0258",
+    "category": "Anatomy & Physiology",
+    "question": "Which lobe of the brain is primarily responsible for vision?",
+    "answer": "Occipital lobe",
+    "acceptable": [
+      "occipital"
+    ],
+    "source": "Abuss HOSA Notebook, p. 28",
+    "origin": "notes",
+    "choices": [
+      "Frontal lobe",
+      "Parietal lobe",
+      "Occipital lobe",
+      "Temporal lobe"
+    ]
+  },
+  {
+    "id": "nt-0259",
+    "category": "Anatomy & Physiology",
+    "question": "Which lobe of the brain is primarily responsible for hearing?",
+    "answer": "Temporal lobe",
+    "acceptable": [
+      "temporal"
+    ],
+    "source": "Abuss HOSA Notebook, p. 28",
+    "origin": "notes",
+    "choices": [
+      "Frontal lobe",
+      "Temporal lobe",
+      "Parietal lobe",
+      "Occipital lobe"
+    ]
+  },
+  {
+    "id": "nt-0261",
+    "category": "Anatomy & Physiology",
+    "question": "Which part of the brain coordinates voluntary movement and maintains balance?",
+    "answer": "Cerebellum",
+    "acceptable": [],
+    "source": "Abuss HOSA Notebook, p. 29",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0262",
+    "category": "Anatomy & Physiology",
+    "question": "Which part of the brainstem controls breathing, heart rate, and blood pressure?",
+    "answer": "Medulla oblongata",
+    "acceptable": [
+      "medulla"
+    ],
+    "source": "Abuss HOSA Notebook, p. 29",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0264",
+    "category": "Anatomy & Physiology",
+    "question": "Which meningeal layer lies directly on the brain and spinal cord?",
+    "answer": "Pia mater",
+    "acceptable": [
+      "pia"
+    ],
+    "source": "Abuss HOSA Notebook, p. 29",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0265",
+    "category": "Anatomy & Physiology",
+    "question": "What fluid fills the ventricles of the brain?",
+    "answer": "Cerebrospinal fluid",
+    "acceptable": [
+      "CSF"
+    ],
+    "source": "Abuss HOSA Notebook, p. 29",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0267",
+    "category": "Anatomy & Physiology",
+    "question": "Which branch of the autonomic nervous system produces the rest and digest response?",
+    "answer": "Parasympathetic",
+    "acceptable": [
+      "parasympathetic nervous system"
+    ],
+    "source": "Abuss HOSA Notebook, p. 30",
+    "origin": "notes",
+    "choices": [
+      "Sympathetic",
+      "Parasympathetic",
+      "Somatic",
+      "Central"
+    ]
+  },
+  {
+    "id": "nt-0268",
+    "category": "Anatomy & Physiology",
+    "question": "Which type of neuron carries information toward the brain?",
+    "answer": "Afferent",
+    "acceptable": [
+      "sensory",
+      "afferent neuron",
+      "sensory neuron"
+    ],
+    "source": "Abuss HOSA Notebook, p. 30",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0269",
+    "category": "Anatomy & Physiology",
+    "question": "Which cranial nerve, number one, is responsible for smell?",
+    "answer": "Olfactory nerve",
+    "acceptable": [
+      "olfactory"
+    ],
+    "source": "Abuss HOSA Notebook, p. 30",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0270",
+    "category": "Anatomy & Physiology",
+    "question": "Which is the second cranial nerve, responsible for sight?",
+    "answer": "Optic nerve",
+    "acceptable": [
+      "optic"
+    ],
+    "source": "Abuss HOSA Notebook, p. 30",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0271",
+    "category": "Anatomy & Physiology",
+    "question": "Which cranial nerve supplies the superior oblique muscle of the eye?",
+    "answer": "Trochlear nerve",
+    "acceptable": [
+      "trochlear",
+      "cranial nerve 4",
+      "CN IV"
+    ],
+    "source": "Abuss HOSA Notebook, p. 30",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0272",
+    "category": "Anatomy & Physiology",
+    "question": "Which cranial nerve handles sensation from the face and controls chewing?",
+    "answer": "Trigeminal nerve",
+    "acceptable": [
+      "trigeminal"
+    ],
+    "source": "Abuss HOSA Notebook, p. 30",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0273",
+    "category": "Anatomy & Physiology",
+    "question": "Which sixth cranial nerve turns the eye to the side?",
+    "answer": "Abducens nerve",
+    "acceptable": [
+      "abducens",
+      "abducent"
+    ],
+    "source": "Abuss HOSA Notebook, p. 30",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0274",
+    "category": "Anatomy & Physiology",
+    "question": "Which cranial nerve serves hearing and equilibrium?",
+    "answer": "Vestibulocochlear nerve",
+    "acceptable": [
+      "vestibulocochlear",
+      "auditory",
+      "acoustic"
+    ],
+    "source": "Abuss HOSA Notebook, p. 30",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0275",
+    "category": "Anatomy & Physiology",
+    "question": "Which cranial nerve reaches into the thoracic and abdominal cavities?",
+    "answer": "Vagus nerve",
+    "acceptable": [
+      "vagus"
+    ],
+    "source": "Abuss HOSA Notebook, p. 30",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0276",
+    "category": "Anatomy & Physiology",
+    "question": "Which twelfth cranial nerve controls movement of the tongue?",
+    "answer": "Hypoglossal nerve",
+    "acceptable": [
+      "hypoglossal"
+    ],
+    "source": "Abuss HOSA Notebook, p. 30",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0277",
+    "category": "Anatomy & Physiology",
+    "question": "Which area of the brain is essential for understanding language?",
+    "answer": "Wernicke's area",
+    "acceptable": [
+      "Wernicke",
+      "Wernickes"
+    ],
+    "source": "Abuss HOSA Notebook, p. 31",
+    "origin": "notes",
+    "choices": [
+      "Broca's area",
+      "Motor cortex",
+      "Visual cortex",
+      "Wernicke's area"
+    ]
+  },
+  {
+    "id": "nt-0278",
+    "category": "Anatomy & Physiology",
+    "question": "Which area of the brain is essential for producing speech?",
+    "answer": "Broca's area",
+    "acceptable": [
+      "Broca",
+      "Brocas"
+    ],
+    "source": "Abuss HOSA Notebook, p. 31",
+    "origin": "notes",
+    "choices": [
+      "Wernicke's area",
+      "Cerebellum",
+      "Broca's area",
+      "Occipital lobe"
+    ]
+  },
+  {
+    "id": "nt-0279",
+    "category": "Medical Terminology",
+    "question": "What is the term for the inability to feel pain?",
+    "answer": "Analgesia",
+    "acceptable": [],
+    "source": "Abuss HOSA Notebook, p. 31",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0280",
+    "category": "Medical Terminology",
+    "question": "What is the term for a lack of muscle coordination?",
+    "answer": "Ataxia",
+    "acceptable": [],
+    "source": "Abuss HOSA Notebook, p. 31",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0281",
+    "category": "Medical Terminology",
+    "question": "What is the medical term for headache?",
+    "answer": "Cephalalgia",
+    "acceptable": [
+      "cephalgia"
+    ],
+    "source": "Abuss HOSA Notebook, p. 31",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0282",
+    "category": "Medical Terminology",
+    "question": "What is the term for nerve pain?",
+    "answer": "Neuralgia",
+    "acceptable": [],
+    "source": "Abuss HOSA Notebook, p. 31",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0283",
+    "category": "Medical Terminology",
+    "question": "What is the medical term for fainting?",
+    "answer": "Syncope",
+    "acceptable": [],
+    "source": "Abuss HOSA Notebook, p. 31",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0284",
+    "category": "Medical Terminology",
+    "question": "What term describes a burning or tingling sensation?",
+    "answer": "Paresthesia",
+    "acceptable": [],
+    "source": "Abuss HOSA Notebook, p. 31",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0285",
+    "category": "Pathophysiology & Disease",
+    "question": "What is the term for a warning sensation, such as seeing colors or smelling odors, before a seizure or migraine?",
+    "answer": "Aura",
+    "acceptable": [],
+    "source": "Abuss HOSA Notebook, p. 31",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0286",
+    "category": "Pathophysiology & Disease",
+    "question": "A tonic-clonic seizure was formerly known by what French name?",
+    "answer": "Grand mal",
+    "acceptable": [
+      "grand mal seizure"
+    ],
+    "source": "Abuss HOSA Notebook, p. 31",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0287",
+    "category": "Pathophysiology & Disease",
+    "question": "Reye's syndrome is associated with children who take what medication during a viral illness?",
+    "answer": "Aspirin",
+    "acceptable": [
+      "salicylates"
+    ],
+    "source": "Abuss HOSA Notebook, p. 31",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0288",
+    "category": "Pathophysiology & Disease",
+    "question": "Which disease destroys the myelin sheath of neurons in the central nervous system?",
+    "answer": "Multiple sclerosis",
+    "acceptable": [
+      "MS"
+    ],
+    "source": "Abuss HOSA Notebook, p. 31",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0289",
+    "category": "Pathophysiology & Disease",
+    "question": "Which disorder is marked by alternating periods of depression and mania?",
+    "answer": "Bipolar disorder",
+    "acceptable": [
+      "bipolar"
+    ],
+    "source": "Abuss HOSA Notebook, p. 31",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0290",
+    "category": "Medical Terminology",
+    "question": "What is the term for an uncontrollable impulse to set fires?",
+    "answer": "Pyromania",
+    "acceptable": [],
+    "source": "Abuss HOSA Notebook, p. 31",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0291",
+    "category": "Anatomy & Physiology",
+    "question": "What is the tough, white outer layer of the eyeball?",
+    "answer": "Sclera",
+    "acceptable": [],
+    "source": "Abuss HOSA Notebook, p. 33; HOSA_Bowl_3 team notes (2025-26), p. 42",
+    "origin": "notes",
+    "choices": [
+      "Choroid",
+      "Sclera",
+      "Retina",
+      "Conjunctiva"
+    ]
+  },
+  {
+    "id": "nt-0292",
+    "category": "Anatomy & Physiology",
+    "question": "Which vascular middle layer of the eye supplies it with blood?",
+    "answer": "Choroid",
+    "acceptable": [],
+    "source": "Abuss HOSA Notebook, p. 33; HOSA_Bowl_3 team notes (2025-26), p. 42",
+    "origin": "notes",
+    "choices": [
+      "Choroid",
+      "Sclera",
+      "Retina",
+      "Cornea"
+    ]
+  },
+  {
+    "id": "nt-0293",
+    "category": "Anatomy & Physiology",
+    "question": "Which part of the retina is the point of clearest vision?",
+    "answer": "Fovea centralis",
+    "acceptable": [
+      "fovea"
+    ],
+    "source": "Abuss HOSA Notebook, p. 33; HOSA_Bowl_3 team notes (2025-26), p. 42",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0294",
+    "category": "Anatomy & Physiology",
+    "question": "What is the blind spot of the eye, where there are no receptors, called?",
+    "answer": "Optic disc",
+    "acceptable": [
+      "optic disk"
+    ],
+    "source": "Abuss HOSA Notebook, p. 33; HOSA_Bowl_3 team notes (2025-26), p. 42",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0295",
+    "category": "Anatomy & Physiology",
+    "question": "What watery fluid fills the space between the cornea and the lens?",
+    "answer": "Aqueous humor",
+    "acceptable": [
+      "aqueous"
+    ],
+    "source": "Abuss HOSA Notebook, p. 33; HOSA_Bowl_3 team notes (2025-26), p. 42",
+    "origin": "notes",
+    "choices": [
+      "Vitreous humor",
+      "Aqueous humor",
+      "Endolymph",
+      "Cerebrospinal fluid"
+    ]
+  },
+  {
+    "id": "nt-0296",
+    "category": "Anatomy & Physiology",
+    "question": "What gel fills the space between the lens and the retina?",
+    "answer": "Vitreous humor",
+    "acceptable": [
+      "vitreous"
+    ],
+    "source": "Abuss HOSA Notebook, p. 33; HOSA_Bowl_3 team notes (2025-26), p. 42",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0297",
+    "category": "Anatomy & Physiology",
+    "question": "Which photoreceptors are responsible for color vision?",
+    "answer": "Cones",
+    "acceptable": [
+      "cone cells"
+    ],
+    "source": "HOSA_Bowl_3 team notes (2025-26), p. 42",
+    "origin": "notes",
+    "choices": [
+      "Rods",
+      "Hair cells",
+      "Merkel cells",
+      "Cones"
+    ]
+  },
+  {
+    "id": "nt-0298",
+    "category": "Medical Terminology",
+    "question": "What is the term for drooping of the upper eyelid?",
+    "answer": "Blepharoptosis",
+    "acceptable": [
+      "ptosis"
+    ],
+    "source": "Abuss HOSA Notebook, p. 34; HOSA_Bowl_3 team notes (2025-26), p. 42",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0299",
+    "category": "Medical Terminology",
+    "question": "What is the term for seeing double?",
+    "answer": "Diplopia",
+    "acceptable": [
+      "double vision"
+    ],
+    "source": "Abuss HOSA Notebook, p. 34; HOSA_Bowl_3 team notes (2025-26), p. 42",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0300",
+    "category": "Medical Terminology",
+    "question": "What is the medical term for night blindness?",
+    "answer": "Nyctalopia",
+    "acceptable": [],
+    "source": "Abuss HOSA Notebook, p. 34; HOSA_Bowl_3 team notes (2025-26), p. 42",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0301",
+    "category": "Medical Terminology",
+    "question": "What term describes age-related loss of the ability to focus on near objects?",
+    "answer": "Presbyopia",
+    "acceptable": [],
+    "source": "Abuss HOSA Notebook, p. 34; HOSA_Bowl_3 team notes (2025-26), p. 42",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0302",
+    "category": "Medical Terminology",
+    "question": "What is the term for normal vision?",
+    "answer": "Emmetropia",
+    "acceptable": [],
+    "source": "Abuss HOSA Notebook, p. 34; HOSA_Bowl_3 team notes (2025-26), p. 42",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0303",
+    "category": "Pathophysiology & Disease",
+    "question": "Which eye disease involves increased pressure that damages the optic nerve?",
+    "answer": "Glaucoma",
+    "acceptable": [],
+    "source": "HOSA_Bowl_3 team notes (2025-26), p. 42",
+    "origin": "notes",
+    "choices": [
+      "Cataract",
+      "Glaucoma",
+      "Astigmatism",
+      "Papilledema"
+    ]
+  },
+  {
+    "id": "nt-0304",
+    "category": "Pathophysiology & Disease",
+    "question": "What condition is a clouding of the lens of the eye?",
+    "answer": "Cataract",
+    "acceptable": [
+      "cataracts"
+    ],
+    "source": "HOSA_Bowl_3 team notes (2025-26), p. 42",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0305",
+    "category": "Anatomy & Physiology",
+    "question": "What is the medical name for the eardrum?",
+    "answer": "Tympanic membrane",
+    "acceptable": [],
+    "source": "Abuss HOSA Notebook, p. 34; HOSA_Bowl_3 team notes (2025-26), p. 43",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0306",
+    "category": "Anatomy & Physiology",
+    "question": "Which ossicle is attached to the eardrum?",
+    "answer": "Malleus",
+    "acceptable": [
+      "hammer"
+    ],
+    "source": "Abuss HOSA Notebook, p. 34; HOSA_Bowl_3 team notes (2025-26), p. 43",
+    "origin": "notes",
+    "choices": [
+      "Incus",
+      "Stapes",
+      "Malleus",
+      "Cochlea"
+    ]
+  },
+  {
+    "id": "nt-0307",
+    "category": "Anatomy & Physiology",
+    "question": "Which ossicle rests against the oval window?",
+    "answer": "Stapes",
+    "acceptable": [
+      "stirrup"
+    ],
+    "source": "Abuss HOSA Notebook, p. 34; HOSA_Bowl_3 team notes (2025-26), p. 43",
+    "origin": "notes",
+    "choices": [
+      "Malleus",
+      "Stapes",
+      "Incus",
+      "Vestibule"
+    ]
+  },
+  {
+    "id": "nt-0308",
+    "category": "Anatomy & Physiology",
+    "question": "What tube connects the middle ear to the nasopharynx and equalizes pressure?",
+    "answer": "Eustachian tube",
+    "acceptable": [
+      "auditory tube",
+      "eustachian"
+    ],
+    "source": "Abuss HOSA Notebook, p. 34; HOSA_Bowl_3 team notes (2025-26), p. 43",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0309",
+    "category": "Anatomy & Physiology",
+    "question": "Which snail-shaped structure of the inner ear contains the organ of Corti?",
+    "answer": "Cochlea",
+    "acceptable": [],
+    "source": "Abuss HOSA Notebook, p. 35; HOSA_Bowl_3 team notes (2025-26), p. 43",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0310",
+    "category": "Anatomy & Physiology",
+    "question": "The utricle and saccule are found in which part of the inner ear?",
+    "answer": "Vestibule",
+    "acceptable": [],
+    "source": "HOSA_Bowl_3 team notes (2025-26), p. 44",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0311",
+    "category": "Medical Terminology",
+    "question": "What is the medical term for earwax?",
+    "answer": "Cerumen",
+    "acceptable": [],
+    "source": "HOSA_Bowl_3 team notes (2025-26), p. 43",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0312",
+    "category": "Pathophysiology & Disease",
+    "question": "Hearing loss caused by a blockage or damage in the outer or middle ear is called what?",
+    "answer": "Conductive hearing loss",
+    "acceptable": [
+      "conductive"
+    ],
+    "source": "Abuss HOSA Notebook, p. 35; HOSA_Bowl_3 team notes (2025-26), p. 44",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0313",
+    "category": "Pathophysiology & Disease",
+    "question": "Damage to the inner ear hair cells or cochlear nerve causes what type of hearing loss?",
+    "answer": "Sensorineural hearing loss",
+    "acceptable": [
+      "sensorineural"
+    ],
+    "source": "Abuss HOSA Notebook, p. 35; HOSA_Bowl_3 team notes (2025-26), p. 44",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0314",
+    "category": "Anatomy & Physiology",
+    "question": "Which part of the brain links the nervous and endocrine systems and controls the pituitary?",
+    "answer": "Hypothalamus",
+    "acceptable": [],
+    "source": "HOSA_Bowl_3 team notes (2025-26), p. 47",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0315",
+    "category": "Anatomy & Physiology",
+    "question": "Which gland is often called the master gland?",
+    "answer": "Pituitary gland",
+    "acceptable": [
+      "pituitary",
+      "hypophysis"
+    ],
+    "source": "HOSA_Bowl_3 team notes (2025-26), p. 47",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0316",
+    "category": "Anatomy & Physiology",
+    "question": "Antidiuretic hormone and oxytocin are released by which part of the pituitary?",
+    "answer": "Posterior pituitary",
+    "acceptable": [
+      "posterior lobe",
+      "neurohypophysis",
+      "posterior"
+    ],
+    "source": "Abuss HOSA Notebook, p. 37; HOSA_Bowl_3 team notes (2025-26), p. 47",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0317",
+    "category": "Anatomy & Physiology",
+    "question": "Which anterior pituitary hormone stimulates the thyroid gland?",
+    "answer": "Thyroid-stimulating hormone",
+    "acceptable": [
+      "TSH"
+    ],
+    "source": "Abuss HOSA Notebook, p. 36; HOSA_Bowl_3 team notes (2025-26), p. 47",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0318",
+    "category": "Anatomy & Physiology",
+    "question": "Which pituitary hormone stimulates the adrenal cortex?",
+    "answer": "Adrenocorticotropic hormone",
+    "acceptable": [
+      "ACTH"
+    ],
+    "source": "HOSA_Bowl_3 team notes (2025-26), p. 47",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0319",
+    "category": "Anatomy & Physiology",
+    "question": "Which thyroid hormone lowers blood calcium?",
+    "answer": "Calcitonin",
+    "acceptable": [],
+    "source": "Abuss HOSA Notebook, p. 37; HOSA_Bowl_3 team notes (2025-26), p. 47",
+    "origin": "notes",
+    "choices": [
+      "Parathyroid hormone",
+      "Calcitonin",
+      "Thyroxine",
+      "Glucagon"
+    ]
+  },
+  {
+    "id": "nt-0320",
+    "category": "Anatomy & Physiology",
+    "question": "Which hormone raises blood calcium levels?",
+    "answer": "Parathyroid hormone",
+    "acceptable": [
+      "PTH"
+    ],
+    "source": "Abuss HOSA Notebook, p. 36; HOSA_Bowl_3 team notes (2025-26), p. 47",
+    "origin": "notes",
+    "choices": [
+      "Parathyroid hormone",
+      "Calcitonin",
+      "Insulin",
+      "Aldosterone"
+    ]
+  },
+  {
+    "id": "nt-0321",
+    "category": "Anatomy & Physiology",
+    "question": "Which adrenal cortex hormone causes the body to retain sodium?",
+    "answer": "Aldosterone",
+    "acceptable": [],
+    "source": "Abuss HOSA Notebook, p. 36; HOSA_Bowl_3 team notes (2025-26), p. 48",
+    "origin": "notes",
+    "choices": [
+      "Cortisol",
+      "Epinephrine",
+      "Insulin",
+      "Aldosterone"
+    ]
+  },
+  {
+    "id": "nt-0322",
+    "category": "Anatomy & Physiology",
+    "question": "Epinephrine and norepinephrine are secreted by which part of the adrenal gland?",
+    "answer": "Adrenal medulla",
+    "acceptable": [
+      "medulla"
+    ],
+    "source": "Abuss HOSA Notebook, p. 36; HOSA_Bowl_3 team notes (2025-26), p. 48",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0323",
+    "category": "Anatomy & Physiology",
+    "question": "Which pancreatic hormone tells the liver to release glucose, raising blood sugar?",
+    "answer": "Glucagon",
+    "acceptable": [],
+    "source": "Abuss HOSA Notebook, p. 36; HOSA_Bowl_3 team notes (2025-26), p. 48",
+    "origin": "notes",
+    "choices": [
+      "Insulin",
+      "Glucagon",
+      "Cortisol",
+      "Glycogen"
+    ]
+  },
+  {
+    "id": "nt-0324",
+    "category": "Anatomy & Physiology",
+    "question": "Which hormone from the pineal gland helps regulate the sleep-wake cycle?",
+    "answer": "Melatonin",
+    "acceptable": [],
+    "source": "Abuss HOSA Notebook, p. 36; HOSA_Bowl_3 team notes (2025-26), p. 48",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0325",
+    "category": "Anatomy & Physiology",
+    "question": "Which gland, large in children and shrinking after puberty, is where T cells mature?",
+    "answer": "Thymus",
+    "acceptable": [
+      "thymus gland"
+    ],
+    "source": "Abuss HOSA Notebook, p. 37; HOSA_Bowl_3 team notes (2025-26), p. 48",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0326",
+    "category": "Anatomy & Physiology",
+    "question": "Which hormone causes uterine contractions during labor?",
+    "answer": "Oxytocin",
+    "acceptable": [],
+    "source": "Abuss HOSA Notebook, p. 37; HOSA_Bowl_3 team notes (2025-26), p. 47",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0328",
+    "category": "Anatomy & Physiology",
+    "question": "What is the smooth inner lining of the heart called?",
+    "answer": "Endocardium",
+    "acceptable": [],
+    "source": "Abuss HOSA Notebook, p. 38",
+    "origin": "notes",
+    "choices": [
+      "Endocardium",
+      "Myocardium",
+      "Epicardium",
+      "Pericardium"
+    ]
+  },
+  {
+    "id": "nt-0329",
+    "category": "Anatomy & Physiology",
+    "question": "Which valve lies between the right atrium and right ventricle?",
+    "answer": "Tricuspid valve",
+    "acceptable": [
+      "tricuspid"
+    ],
+    "source": "Abuss HOSA Notebook, p. 38",
+    "origin": "notes",
+    "choices": [
+      "Mitral valve",
+      "Aortic valve",
+      "Pulmonary valve",
+      "Tricuspid valve"
+    ]
+  },
+  {
+    "id": "nt-0330",
+    "category": "Anatomy & Physiology",
+    "question": "Which valve lies between the left atrium and left ventricle?",
+    "answer": "Mitral valve",
+    "acceptable": [
+      "mitral",
+      "bicuspid"
+    ],
+    "source": "Abuss HOSA Notebook, p. 38",
+    "origin": "notes",
+    "choices": [
+      "Tricuspid valve",
+      "Aortic valve",
+      "Mitral valve",
+      "Pulmonary valve"
+    ]
+  },
+  {
+    "id": "nt-0332",
+    "category": "Anatomy & Physiology",
+    "question": "What is the natural pacemaker of the heart?",
+    "answer": "Sinoatrial node",
+    "acceptable": [
+      "SA node",
+      "sinus node"
+    ],
+    "source": "Abuss HOSA Notebook, p. 38",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0333",
+    "category": "Anatomy & Physiology",
+    "question": "After leaving the atrioventricular node, the electrical signal travels next to what structure?",
+    "answer": "Bundle of His",
+    "acceptable": [
+      "AV bundle",
+      "atrioventricular bundle"
+    ],
+    "source": "Abuss HOSA Notebook, p. 38",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0334",
+    "category": "Anatomy & Physiology",
+    "question": "Which fibers carry the electrical signal into the ventricular myocardium at the end of the conduction system?",
+    "answer": "Purkinje fibers",
+    "acceptable": [
+      "purkinje"
+    ],
+    "source": "Abuss HOSA Notebook, p. 38",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0335",
+    "category": "Anatomy & Physiology",
+    "question": "On an EKG, which wave represents atrial depolarization?",
+    "answer": "P wave",
+    "acceptable": [
+      "P"
+    ],
+    "source": "Abuss HOSA Notebook, p. 38",
+    "origin": "notes",
+    "choices": [
+      "QRS complex",
+      "P wave",
+      "T wave",
+      "U wave"
+    ]
+  },
+  {
+    "id": "nt-0336",
+    "category": "Anatomy & Physiology",
+    "question": "On an EKG, which complex represents ventricular depolarization?",
+    "answer": "QRS complex",
+    "acceptable": [
+      "QRS"
+    ],
+    "source": "Abuss HOSA Notebook, p. 38",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0338",
+    "category": "Anatomy & Physiology",
+    "question": "What opening between the atria in a fetus normally closes after birth?",
+    "answer": "Foramen ovale",
+    "acceptable": [],
+    "source": "Abuss HOSA Notebook, p. 38",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0339",
+    "category": "Medical Terminology",
+    "question": "What term means inflammation of a vessel?",
+    "answer": "Angiitis",
+    "acceptable": [
+      "vasculitis"
+    ],
+    "source": "Abuss HOSA Notebook, p. 39",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0340",
+    "category": "Medical Terminology",
+    "question": "What term means the narrowing of a vessel?",
+    "answer": "Angiostenosis",
+    "acceptable": [
+      "vasoconstriction"
+    ],
+    "source": "Abuss HOSA Notebook, p. 39",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0341",
+    "category": "Medical Terminology",
+    "question": "What is an area of tissue that has died from loss of blood supply called?",
+    "answer": "Infarct",
+    "acceptable": [
+      "infarction"
+    ],
+    "source": "Abuss HOSA Notebook, p. 39",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0342",
+    "category": "Pathophysiology & Disease",
+    "question": "Fluid building up in the pericardial sac so the heart cannot pump properly is called what?",
+    "answer": "Cardiac tamponade",
+    "acceptable": [
+      "tamponade"
+    ],
+    "source": "Abuss HOSA Notebook, p. 39",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0343",
+    "category": "Pathophysiology & Disease",
+    "question": "What is the term for chest pain caused by too little blood reaching the heart muscle?",
+    "answer": "Angina pectoris",
+    "acceptable": [
+      "angina"
+    ],
+    "source": "Abuss HOSA Notebook, p. 39",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0344",
+    "category": "Pathophysiology & Disease",
+    "question": "What condition causes periodic loss of circulation to the fingers and toes, often triggered by cold?",
+    "answer": "Raynaud's phenomenon",
+    "acceptable": [
+      "Raynaud",
+      "Raynauds disease"
+    ],
+    "source": "Abuss HOSA Notebook, p. 39",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0345",
+    "category": "Anatomy & Physiology",
+    "question": "What flap of cartilage covers the larynx during swallowing?",
+    "answer": "Epiglottis",
+    "acceptable": [],
+    "source": "Abuss HOSA Notebook, p. 40",
+    "origin": "notes",
+    "choices": [
+      "Glottis",
+      "Uvula",
+      "Soft palate",
+      "Epiglottis"
+    ]
+  },
+  {
+    "id": "nt-0346",
+    "category": "Anatomy & Physiology",
+    "question": "The thyroid cartilage of the larynx forms what is commonly called what?",
+    "answer": "Adam's apple",
+    "acceptable": [
+      "adams apple"
+    ],
+    "source": "Abuss HOSA Notebook, p. 40",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0347",
+    "category": "Anatomy & Physiology",
+    "question": "What are the tiny air sacs where gas exchange occurs?",
+    "answer": "Alveoli",
+    "acceptable": [
+      "alveolus"
+    ],
+    "source": "Abuss HOSA Notebook, p. 40",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0348",
+    "category": "Anatomy & Physiology",
+    "question": "What is the double-layered membrane surrounding the lungs?",
+    "answer": "Pleura",
+    "acceptable": [
+      "pleural membrane"
+    ],
+    "source": "Abuss HOSA Notebook, p. 41",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0349",
+    "category": "Anatomy & Physiology",
+    "question": "What is the central region of the chest between the lungs, containing the heart, esophagus, and trachea?",
+    "answer": "Mediastinum",
+    "acceptable": [],
+    "source": "Abuss HOSA Notebook, p. 41",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0350",
+    "category": "Anatomy & Physiology",
+    "question": "What is the area of the lung where vessels, bronchi, and nerves enter?",
+    "answer": "Hilum",
+    "acceptable": [
+      "hilus"
+    ],
+    "source": "Abuss HOSA Notebook, p. 41",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0351",
+    "category": "Medical Terminology",
+    "question": "What is the term for the inability to smell?",
+    "answer": "Anosmia",
+    "acceptable": [],
+    "source": "Abuss HOSA Notebook, p. 41",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0352",
+    "category": "Medical Terminology",
+    "question": "What term means normal breathing?",
+    "answer": "Eupnea",
+    "acceptable": [],
+    "source": "Abuss HOSA Notebook, p. 41",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0353",
+    "category": "Medical Terminology",
+    "question": "What is the medical term for coughing up blood?",
+    "answer": "Hemoptysis",
+    "acceptable": [],
+    "source": "Abuss HOSA Notebook, p. 41",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0354",
+    "category": "Medical Terminology",
+    "question": "What is the term for a runny nose?",
+    "answer": "Rhinorrhea",
+    "acceptable": [],
+    "source": "Abuss HOSA Notebook, p. 41",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0355",
+    "category": "Medical Terminology",
+    "question": "What is the medical name for the common cold?",
+    "answer": "Nasopharyngitis",
+    "acceptable": [
+      "acute nasopharyngitis",
+      "coryza"
+    ],
+    "source": "Abuss HOSA Notebook, p. 41",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0356",
+    "category": "Pathophysiology & Disease",
+    "question": "Which breathing pattern alternates periods of apnea with deepening and rapid breathing?",
+    "answer": "Cheyne-Stokes respiration",
+    "acceptable": [
+      "Cheyne Stokes"
+    ],
+    "source": "Abuss HOSA Notebook, p. 41",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0357",
+    "category": "Pathophysiology & Disease",
+    "question": "Black lung, or miner's lung, is formally known as what?",
+    "answer": "Anthracosis",
+    "acceptable": [
+      "coal workers pneumoconiosis"
+    ],
+    "source": "Abuss HOSA Notebook, p. 41",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0358",
+    "category": "Pathophysiology & Disease",
+    "question": "Which inherited disorder produces abnormally thick mucus in the lungs and digestive tract?",
+    "answer": "Cystic fibrosis",
+    "acceptable": [
+      "CF"
+    ],
+    "source": "Abuss HOSA Notebook, p. 41",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0359",
+    "category": "Pathophysiology & Disease",
+    "question": "Which lung disease destroys the walls of the alveoli?",
+    "answer": "Emphysema",
+    "acceptable": [],
+    "source": "Abuss HOSA Notebook, p. 42",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0360",
+    "category": "Anatomy & Physiology",
+    "question": "What is the medical term for chewing?",
+    "answer": "Mastication",
+    "acceptable": [],
+    "source": "Abuss HOSA Notebook, p. 43; HOSA_Bowl_3 team notes (2025-26), p. 44",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0361",
+    "category": "Anatomy & Physiology",
+    "question": "What is the hard substance that covers the crown of a tooth?",
+    "answer": "Enamel",
+    "acceptable": [],
+    "source": "Abuss HOSA Notebook, p. 43",
+    "origin": "notes",
+    "choices": [
+      "Dentin",
+      "Cementum",
+      "Pulp",
+      "Enamel"
+    ]
+  },
+  {
+    "id": "nt-0362",
+    "category": "Anatomy & Physiology",
+    "question": "Which tissue makes up the bulk of a tooth?",
+    "answer": "Dentin",
+    "acceptable": [
+      "dentine"
+    ],
+    "source": "Abuss HOSA Notebook, p. 43",
+    "origin": "notes",
+    "choices": [
+      "Enamel",
+      "Cementum",
+      "Dentin",
+      "Pulp"
+    ]
+  },
+  {
+    "id": "nt-0363",
+    "category": "Anatomy & Physiology",
+    "question": "How many deciduous, or primary, teeth does a child have?",
+    "answer": "20",
+    "acceptable": [
+      "twenty"
+    ],
+    "source": "Abuss HOSA Notebook, p. 43",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0364",
+    "category": "Anatomy & Physiology",
+    "question": "What wavelike muscle motion pushes food down the esophagus?",
+    "answer": "Peristalsis",
+    "acceptable": [],
+    "source": "Abuss HOSA Notebook, p. 43",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0365",
+    "category": "Anatomy & Physiology",
+    "question": "What are the folds in the lining of the stomach called?",
+    "answer": "Rugae",
+    "acceptable": [],
+    "source": "Abuss HOSA Notebook, p. 44",
+    "origin": "notes",
+    "choices": [
+      "Villi",
+      "Haustra",
+      "Plicae",
+      "Rugae"
+    ]
+  },
+  {
+    "id": "nt-0366",
+    "category": "Anatomy & Physiology",
+    "question": "What is the semi-liquid mixture of food and gastric juice called?",
+    "answer": "Chyme",
+    "acceptable": [],
+    "source": "Abuss HOSA Notebook, p. 44",
+    "origin": "notes",
+    "choices": [
+      "Bolus",
+      "Bile",
+      "Chyme",
+      "Feces"
+    ]
+  },
+  {
+    "id": "nt-0367",
+    "category": "Anatomy & Physiology",
+    "question": "Which sphincter controls the passage from the stomach into the small intestine?",
+    "answer": "Pyloric sphincter",
+    "acceptable": [
+      "pylorus"
+    ],
+    "source": "Abuss HOSA Notebook, p. 44",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0368",
+    "category": "Anatomy & Physiology",
+    "question": "What is the first section of the small intestine?",
+    "answer": "Duodenum",
+    "acceptable": [],
+    "source": "Abuss HOSA Notebook, p. 44",
+    "origin": "notes",
+    "choices": [
+      "Duodenum",
+      "Jejunum",
+      "Ileum",
+      "Cecum"
+    ]
+  },
+  {
+    "id": "nt-0369",
+    "category": "Anatomy & Physiology",
+    "question": "Which valve sits between the small intestine and the large intestine?",
+    "answer": "Ileocecal valve",
+    "acceptable": [
+      "ileocaecal"
+    ],
+    "source": "Abuss HOSA Notebook, p. 44",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0370",
+    "category": "Anatomy & Physiology",
+    "question": "What is the mass of chewed food mixed with saliva called?",
+    "answer": "Bolus",
+    "acceptable": [],
+    "source": "Abuss HOSA Notebook, p. 45",
+    "origin": "notes",
+    "choices": [
+      "Chyme",
+      "Bile",
+      "Bolus",
+      "Sputum"
+    ]
+  },
+  {
+    "id": "nt-0371",
+    "category": "Anatomy & Physiology",
+    "question": "Which salivary glands are located in front of the ears?",
+    "answer": "Parotid glands",
+    "acceptable": [
+      "parotid"
+    ],
+    "source": "Abuss HOSA Notebook, p. 45",
+    "origin": "notes",
+    "choices": [
+      "Sublingual glands",
+      "Parotid glands",
+      "Submandibular glands",
+      "Lacrimal glands"
+    ]
+  },
+  {
+    "id": "nt-0372",
+    "category": "Anatomy & Physiology",
+    "question": "Which organ produces bile, which emulsifies fats?",
+    "answer": "Liver",
+    "acceptable": [],
+    "source": "Abuss HOSA Notebook, p. 45",
+    "origin": "notes",
+    "choices": [
+      "Liver",
+      "Gallbladder",
+      "Pancreas",
+      "Spleen"
+    ]
+  },
+  {
+    "id": "nt-0373",
+    "category": "Anatomy & Physiology",
+    "question": "What is the functional unit of the kidney?",
+    "answer": "Nephron",
+    "acceptable": [
+      "nephrons"
+    ],
+    "source": "Abuss HOSA Notebook, p. 46",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0374",
+    "category": "Anatomy & Physiology",
+    "question": "What ball of capillaries in the nephron filters the blood?",
+    "answer": "Glomerulus",
+    "acceptable": [],
+    "source": "Abuss HOSA Notebook, p. 46",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0375",
+    "category": "Anatomy & Physiology",
+    "question": "Which arterioles carry blood away from the glomerulus?",
+    "answer": "Efferent arterioles",
+    "acceptable": [
+      "efferent"
+    ],
+    "source": "Abuss HOSA Notebook, p. 46",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0376",
+    "category": "Anatomy & Physiology",
+    "question": "What tubes carry urine from the kidneys to the bladder?",
+    "answer": "Ureters",
+    "acceptable": [
+      "ureter"
+    ],
+    "source": "Abuss HOSA Notebook, p. 46",
+    "origin": "notes",
+    "choices": [
+      "Ureters",
+      "Urethra",
+      "Nephrons",
+      "Renal veins"
+    ]
+  },
+  {
+    "id": "nt-0377",
+    "category": "Anatomy & Physiology",
+    "question": "What is the external opening through which urine leaves the body called?",
+    "answer": "Urinary meatus",
+    "acceptable": [
+      "meatus",
+      "urethral meatus"
+    ],
+    "source": "Abuss HOSA Notebook, p. 46",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0378",
+    "category": "Medical Terminology",
+    "question": "What term means no urine output?",
+    "answer": "Anuria",
+    "acceptable": [],
+    "source": "Abuss HOSA Notebook, p. 47",
+    "origin": "notes",
+    "choices": [
+      "Oliguria",
+      "Polyuria",
+      "Anuria",
+      "Dysuria"
+    ]
+  },
+  {
+    "id": "nt-0379",
+    "category": "Medical Terminology",
+    "question": "What term means painful urination?",
+    "answer": "Dysuria",
+    "acceptable": [],
+    "source": "Abuss HOSA Notebook, p. 47",
+    "origin": "notes",
+    "choices": [
+      "Anuria",
+      "Dysuria",
+      "Nocturia",
+      "Hematuria"
+    ]
+  },
+  {
+    "id": "nt-0380",
+    "category": "Medical Terminology",
+    "question": "What is the term for a buildup of nitrogen waste in the blood?",
+    "answer": "Azotemia",
+    "acceptable": [],
+    "source": "Abuss HOSA Notebook, p. 47",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0381",
+    "category": "Medical Terminology",
+    "question": "What is the medical term for a kidney stone?",
+    "answer": "Nephrolith",
+    "acceptable": [
+      "renal calculus",
+      "nephrolithiasis"
+    ],
+    "source": "Abuss HOSA Notebook, p. 47",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0382",
+    "category": "Medical Terminology",
+    "question": "What is the medical term for bed-wetting at night?",
+    "answer": "Nocturnal enuresis",
+    "acceptable": [
+      "enuresis"
+    ],
+    "source": "Abuss HOSA Notebook, p. 47",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0383",
+    "category": "Medical Terminology",
+    "question": "What term describes a floating or dropped kidney?",
+    "answer": "Nephroptosis",
+    "acceptable": [],
+    "source": "Abuss HOSA Notebook, p. 47",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0384",
+    "category": "Pathophysiology & Disease",
+    "question": "Wilms tumor is a cancer of which organ, mainly in children?",
+    "answer": "Kidney",
+    "acceptable": [
+      "kidneys"
+    ],
+    "source": "Abuss HOSA Notebook, p. 47",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0385",
+    "category": "Medical Terminology",
+    "question": "What term describes an eyelid that turns inward toward the eyeball?",
+    "answer": "Entropion",
+    "acceptable": [],
+    "source": "HOSA_Bowl_3 team notes (2025-26), p. 26",
+    "origin": "notes",
+    "choices": [
+      "Ectropion",
+      "Blepharoptosis",
+      "Diplopia",
+      "Entropion"
+    ]
+  },
+  {
+    "id": "nt-0386",
+    "category": "Medical Terminology",
+    "question": "What term describes an eyelid that turns outward, exposing its inner surface?",
+    "answer": "Ectropion",
+    "acceptable": [],
+    "source": "HOSA_Bowl_3 team notes (2025-26), p. 26",
+    "origin": "notes",
+    "choices": [
+      "Entropion",
+      "Exotropia",
+      "Ectropion",
+      "Ptosis"
+    ]
+  },
+  {
+    "id": "nt-0387",
+    "category": "Medical Terminology",
+    "question": "What is the term for an exaggerated inward curve of the lumbar spine, known as swayback?",
+    "answer": "Lordosis",
+    "acceptable": [],
+    "source": "HOSA_Bowl_3 team notes (2025-26), p. 26",
+    "origin": "notes",
+    "choices": [
+      "Kyphosis",
+      "Lordosis",
+      "Scoliosis",
+      "Spondylosis"
+    ]
+  },
+  {
+    "id": "nt-0388",
+    "category": "Medical Terminology",
+    "question": "What is the term for an excessive outward curve of the thoracic spine, sometimes called roundback?",
+    "answer": "Kyphosis",
+    "acceptable": [],
+    "source": "HOSA_Bowl_3 team notes (2025-26), p. 26",
+    "origin": "notes",
+    "choices": [
+      "Kyphosis",
+      "Lordosis",
+      "Scoliosis",
+      "Spondylosis"
+    ]
+  },
+  {
+    "id": "nt-0389",
+    "category": "Medical Terminology",
+    "question": "The combining form cholecyst/o refers to what organ?",
+    "answer": "Gallbladder",
+    "acceptable": [
+      "gall bladder"
+    ],
+    "source": "Abuss HOSA Notebook, p. 53",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0390",
+    "category": "Medical Terminology",
+    "question": "What term means deficient oxygen reaching the body's tissues?",
+    "answer": "Hypoxia",
+    "acceptable": [],
+    "source": "Abuss HOSA Notebook, p. 53",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0391",
+    "category": "Medical Terminology",
+    "question": "The combining form spondyl/o refers to what structure?",
+    "answer": "Vertebra",
+    "acceptable": [
+      "vertebrae",
+      "backbone"
+    ],
+    "source": "Abuss HOSA Notebook, p. 53",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0392",
+    "category": "Medical Terminology",
+    "question": "The root agglutin/o means what?",
+    "answer": "Clumping",
+    "acceptable": [
+      "to clump",
+      "clump"
+    ],
+    "source": "Abuss HOSA Notebook, p. 53",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0393",
+    "category": "Medical Terminology",
+    "question": "The combining form eosin/o refers to what color?",
+    "answer": "Red",
+    "acceptable": [
+      "rosy red",
+      "rose red"
+    ],
+    "source": "Abuss HOSA Notebook, p. 53",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0394",
+    "category": "Medical Terminology",
+    "question": "The combining form phag/o means what?",
+    "answer": "Eat or swallow",
+    "acceptable": [
+      "eat",
+      "swallow",
+      "to eat",
+      "eating",
+      "swallowing"
+    ],
+    "source": "Abuss HOSA Notebook, p. 53",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0395",
+    "category": "Medical Terminology",
+    "question": "The root sanguin/o refers to what?",
+    "answer": "Blood",
+    "acceptable": [],
+    "source": "Abuss HOSA Notebook, p. 53",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0396",
+    "category": "Medical Terminology",
+    "question": "Which suffix names a cell that breaks down tissue, as in the cell that resorbs bone?",
+    "answer": "-clast",
+    "acceptable": [
+      "clast"
+    ],
+    "source": "HOSA_Bowl_3 team notes (2025-26), p. 32",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0397",
+    "category": "Medical Terminology",
+    "question": "Which suffix names an immature, actively dividing cell, as in a bone-building cell?",
+    "answer": "-blast",
+    "acceptable": [
+      "blast"
+    ],
+    "source": "HOSA_Bowl_3 team notes (2025-26), p. 32",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0398",
+    "category": "Medical Terminology",
+    "question": "The combining form chondr/o refers to what tissue?",
+    "answer": "Cartilage",
+    "acceptable": [],
+    "source": "HOSA_Bowl_3 team notes (2025-26), p. 32",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0399",
+    "category": "Medical Terminology",
+    "question": "A thrombocyte is more commonly known as what?",
+    "answer": "Platelet",
+    "acceptable": [
+      "platelets"
+    ],
+    "source": "HOSA_Bowl_3 team notes (2025-26), p. 32",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0401",
+    "category": "Anatomy & Physiology",
+    "question": "Pepsin, trypsin, and chymotrypsin all belong to what class of enzymes?",
+    "answer": "Proteases",
+    "acceptable": [
+      "protease",
+      "proteolytic enzymes",
+      "peptidases"
+    ],
+    "source": "Abuss HOSA Notebook, p. 54",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0402",
+    "category": "Anatomy & Physiology",
+    "question": "Which enzyme breaks down hydrogen peroxide?",
+    "answer": "Catalase",
+    "acceptable": [],
+    "source": "Abuss HOSA Notebook, p. 54",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0403",
+    "category": "Anatomy & Physiology",
+    "question": "Which enzyme, released by the kidneys, helps regulate blood pressure?",
+    "answer": "Renin",
+    "acceptable": [],
+    "source": "Abuss HOSA Notebook, p. 54",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0404",
+    "category": "Anatomy & Physiology",
+    "question": "What is the study of the microscopic structure of tissues called?",
+    "answer": "Histology",
+    "acceptable": [],
+    "source": "HOSA_Bowl_3 team notes (2025-26), p. 27",
+    "origin": "notes",
+    "choices": [
+      "Histology",
+      "Cytology",
+      "Pathology",
+      "Morphology"
+    ]
+  },
+  {
+    "id": "nt-0405",
+    "category": "Anatomy & Physiology",
+    "question": "Epithelial tissue has no blood vessels of its own, a property described by what term?",
+    "answer": "Avascularity",
+    "acceptable": [
+      "avascular"
+    ],
+    "source": "HOSA_Bowl_3 team notes (2025-26), p. 27",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0406",
+    "category": "Anatomy & Physiology",
+    "question": "Glands that secrete directly into the blood are called what?",
+    "answer": "Endocrine glands",
+    "acceptable": [
+      "endocrine"
+    ],
+    "source": "HOSA_Bowl_3 team notes (2025-26), p. 27",
+    "origin": "notes",
+    "choices": [
+      "Exocrine glands",
+      "Goblet glands",
+      "Endocrine glands",
+      "Sebaceous glands"
+    ]
+  },
+  {
+    "id": "nt-0407",
+    "category": "Anatomy & Physiology",
+    "question": "Which type of epithelium, a single layer of flat cells, lines the air sacs of the lungs?",
+    "answer": "Simple squamous epithelium",
+    "acceptable": [
+      "simple squamous"
+    ],
+    "source": "HOSA_Bowl_3 team notes (2025-26), p. 28",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0408",
+    "category": "Anatomy & Physiology",
+    "question": "Which epithelium of the trachea appears to have many layers but actually has only one?",
+    "answer": "Pseudostratified columnar epithelium",
+    "acceptable": [
+      "pseudostratified",
+      "pseudostratified ciliated columnar"
+    ],
+    "source": "HOSA_Bowl_3 team notes (2025-26), p. 29",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0409",
+    "category": "Anatomy & Physiology",
+    "question": "What is the most widespread tissue type in the body?",
+    "answer": "Connective tissue",
+    "acceptable": [
+      "connective"
+    ],
+    "source": "HOSA_Bowl_3 team notes (2025-26), p. 31",
+    "origin": "notes",
+    "choices": [
+      "Epithelial tissue",
+      "Muscle tissue",
+      "Nervous tissue",
+      "Connective tissue"
+    ]
+  },
+  {
+    "id": "nt-0410",
+    "category": "Anatomy & Physiology",
+    "question": "All connective tissues arise from what common embryonic tissue?",
+    "answer": "Mesenchyme",
+    "acceptable": [],
+    "source": "HOSA_Bowl_3 team notes (2025-26), p. 31",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0411",
+    "category": "Anatomy & Physiology",
+    "question": "Tendons and ligaments are made of which type of connective tissue?",
+    "answer": "Dense regular connective tissue",
+    "acceptable": [
+      "dense regular"
+    ],
+    "source": "HOSA_Bowl_3 team notes (2025-26), p. 34",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0412",
+    "category": "Anatomy & Physiology",
+    "question": "Mature cartilage cells are called what?",
+    "answer": "Chondrocytes",
+    "acceptable": [
+      "chondrocyte"
+    ],
+    "source": "HOSA_Bowl_3 team notes (2025-26), p. 35",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0413",
+    "category": "Anatomy & Physiology",
+    "question": "Which type of cartilage forms the intervertebral discs?",
+    "answer": "Fibrocartilage",
+    "acceptable": [
+      "fibrous cartilage"
+    ],
+    "source": "HOSA_Bowl_3 team notes (2025-26), p. 36",
+    "origin": "notes",
+    "choices": [
+      "Hyaline cartilage",
+      "Elastic cartilage",
+      "Osseous tissue",
+      "Fibrocartilage"
+    ]
+  },
+  {
+    "id": "nt-0414",
+    "category": "Anatomy & Physiology",
+    "question": "Which type of cartilage is found in the external ear and the epiglottis?",
+    "answer": "Elastic cartilage",
+    "acceptable": [
+      "elastic"
+    ],
+    "source": "HOSA_Bowl_3 team notes (2025-26), p. 36",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0415",
+    "category": "Anatomy & Physiology",
+    "question": "What is the liquid extracellular matrix of blood called?",
+    "answer": "Plasma",
+    "acceptable": [],
+    "source": "HOSA_Bowl_3 team notes (2025-26), p. 37",
+    "origin": "notes",
+    "choices": [
+      "Serum",
+      "Plasma",
+      "Lymph",
+      "Cytoplasm"
+    ]
+  },
+  {
+    "id": "nt-0416",
+    "category": "Anatomy & Physiology",
+    "question": "What junctions link cardiac muscle cells physically and electrically?",
+    "answer": "Intercalated discs",
+    "acceptable": [
+      "intercalated disks"
+    ],
+    "source": "HOSA_Bowl_3 team notes (2025-26), p. 39",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0417",
+    "category": "Anatomy & Physiology",
+    "question": "The supporting cells of nervous tissue, which do not conduct impulses, are called what?",
+    "answer": "Neuroglia",
+    "acceptable": [
+      "glia",
+      "glial cells"
+    ],
+    "source": "HOSA_Bowl_3 team notes (2025-26), p. 39",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0418",
+    "category": "HOSA",
+    "question": "In the HOSA emblem, what does the circle represent?",
+    "answer": "Continuity of health care",
+    "acceptable": [
+      "continuity"
+    ],
+    "source": "Abuss HOSA Notebook, p. 52; HOSA_Bowl_3 team notes (2025-26), p. 7",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0419",
+    "category": "HOSA",
+    "question": "In the HOSA emblem, what do the hands represent?",
+    "answer": "Caring of each HOSA member",
+    "acceptable": [
+      "caring",
+      "care"
+    ],
+    "source": "Abuss HOSA Notebook, p. 52; HOSA_Bowl_3 team notes (2025-26), p. 7",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0420",
+    "category": "HOSA",
+    "question": "Which state association designed the HOSA emblem?",
+    "answer": "Tennessee",
+    "acceptable": [],
+    "source": "HOSA: The Basics, p. 2",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0421",
+    "category": "HOSA",
+    "question": "In what month and year did the organization stop being called Health Occupations Students of America?",
+    "answer": "June 2004",
+    "acceptable": [],
+    "source": "HOSA: The Basics, p. 1",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0422",
+    "category": "HOSA",
+    "question": "In what year did the HOSA Board of Directors adopt the current brand?",
+    "answer": "2012",
+    "acceptable": [],
+    "source": "HOSA: The Basics, p. 2",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0423",
+    "category": "HOSA",
+    "question": "What is the official HOSA tagline that follows the organization's name?",
+    "answer": "Future Health Professionals",
+    "acceptable": [],
+    "source": "HOSA: The Basics, p. 2",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0424",
+    "category": "HOSA",
+    "question": "In what year was the HOSA motto retired?",
+    "answer": "2017",
+    "acceptable": [],
+    "source": "HOSA: The Basics, p. 3",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0427",
+    "category": "HOSA",
+    "question": "Who is credited as the author of the HOSA creed?",
+    "answer": "Barbara James",
+    "acceptable": [],
+    "source": "HOSA_Bowl_3 team notes (2025-26), p. 8",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0428",
+    "category": "HOSA",
+    "question": "What was HOSA's theme for 2025-2026?",
+    "answer": "Inspire, Innovate, Impact",
+    "acceptable": [],
+    "source": "HOSA_Bowl_3 team notes (2025-26), p. 8",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0429",
+    "category": "HOSA",
+    "question": "In what Texas city is HOSA headquarters located?",
+    "answer": "Southlake",
+    "acceptable": [],
+    "source": "HOSA_Bowl_3 team notes (2025-26), p. 8; HOSA: The Basics, p. 2",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0430",
+    "category": "HOSA",
+    "question": "HOSA competitive events are split into Middle School, Secondary, and what third division?",
+    "answer": "Postsecondary/Collegiate",
+    "acceptable": [
+      "postsecondary",
+      "collegiate"
+    ],
+    "source": "HOSA_Bowl_3 team notes (2025-26), p. 8",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0431",
+    "category": "HOSA",
+    "question": "According to the 2025-26 team notes, who holds the title of HOSA Executive Director Emeritus?",
+    "answer": "Jim Koeninger",
+    "acceptable": [
+      "Dr. Jim Koeninger",
+      "Koeninger"
+    ],
+    "source": "HOSA_Bowl_3 team notes (2025-26), p. 3",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0432",
+    "category": "HOSA",
+    "question": "Who was HOSA's International President for 2025-2026?",
+    "answer": "Ria Mohan",
+    "acceptable": [
+      "Mohan"
+    ],
+    "source": "HOSA_Bowl_3 team notes (2025-26), p. 4",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0433",
+    "category": "HOSA",
+    "question": "Who was HOSA's International President-Elect for 2025-2026?",
+    "answer": "Jeet Sridhar",
+    "acceptable": [
+      "Sridhar"
+    ],
+    "source": "HOSA_Bowl_3 team notes (2025-26), p. 5",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0434",
+    "category": "HOSA",
+    "question": "Which of these was a new HOSA event for 2026?",
+    "answer": "Surgical Technologist",
+    "acceptable": [],
+    "source": "HOSA_Bowl_3 team notes (2025-26), p. 9, 10",
+    "origin": "notes",
+    "choices": [
+      "Phlebotomy",
+      "Nursing Assisting",
+      "Surgical Technologist",
+      "Medical Math"
+    ]
+  },
+  {
+    "id": "nt-0436",
+    "category": "HOSA",
+    "question": "The Barbara James Service Award falls under which category of events?",
+    "answer": "Recognition events",
+    "acceptable": [
+      "recognition"
+    ],
+    "source": "HOSA_Bowl_3 team notes (2025-26), p. 11",
+    "origin": "notes",
+    "choices": [
+      "Recognition events",
+      "Teamwork events",
+      "Leadership events",
+      "Emergency preparedness events"
+    ]
+  },
+  {
+    "id": "nt-0437",
+    "category": "HOSA",
+    "question": "Medical Spelling and Medical Math belong to which category of HOSA events?",
+    "answer": "Health science events",
+    "acceptable": [
+      "health science"
+    ],
+    "source": "HOSA_Bowl_3 team notes (2025-26), p. 9",
+    "origin": "notes",
+    "choices": [
+      "Health professions events",
+      "Teamwork events",
+      "Recognition events",
+      "Health science events"
+    ]
+  },
+  {
+    "id": "nt-0438",
+    "category": "HOSA",
+    "question": "Epidemiology and CPR/First Aid belong to which category of HOSA events?",
+    "answer": "Emergency preparedness events",
+    "acceptable": [
+      "emergency preparedness"
+    ],
+    "source": "HOSA_Bowl_3 team notes (2025-26), p. 10",
+    "origin": "notes"
+  },
+  {
+    "id": "nt-0439",
+    "category": "HOSA",
+    "question": "HOSA ATC tests given at ILC consist of how many items?",
+    "answer": "50",
+    "acceptable": [
+      "fifty"
+    ],
+    "source": "HOSA_Bowl_3 team notes (2025-26), p. 12",
+    "origin": "notes"
+  }
+]

@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Room — HOSA Bowl Reader</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <nav class="nav">
+    <div class="nav-inner">
+      <a class="brand" href="/"><span class="logo">HB</span> HOSA Bowl Reader</a>
+      <a class="navlink" href="/">Play</a>
+      <a class="navlink" href="/browse" target="_blank" rel="noopener">Question Database</a>
+      <span class="spacer"></span>
+      <span class="small">Room <span class="room-code" id="room-code"></span></span>
+      <button class="btn btn-sm" id="copy-link">Copy invite link</button>
+    </div>
+  </nav>
+
+  <main class="container">
+    <div id="fatal" class="card hidden"></div>
+    <div class="room-grid" id="room-grid">
+      <section class="room-main">
+        <div class="card">
+          <div class="controls">
+            <button class="btn btn-primary" id="next-btn">Start <kbd>N</kbd></button>
+            <button class="btn" id="pause-btn" disabled>Pause <kbd>P</kbd></button>
+            <span class="spacer"></span>
+            <button class="btn btn-maroon btn-lg" id="buzz-btn" disabled>Buzz <kbd>Space</kbd></button>
+          </div>
+        </div>
+
+        <div class="card question-card">
+          <div class="status-line" id="status-line"><span>Press <strong>Start</strong> (or <kbd>N</kbd>) to read the first question.</span></div>
+          <div class="question-text" id="question-text"><span class="placeholder">Questions are revealed one word at a time. Buzz as soon as you know the answer!</span></div>
+          <div class="timer hidden" id="timer"><div></div></div>
+          <div class="timer-label" id="timer-label"></div>
+          <div class="live-answer hidden" id="live-answer"></div>
+          <form class="answer-box hidden" id="answer-form" autocomplete="off">
+            <input type="text" id="answer-input" maxlength="200" placeholder="Type your answer and press Enter" autocomplete="off" spellcheck="false">
+            <button class="btn btn-maroon" type="submit">Submit</button>
+          </form>
+          <div class="prompt-note hidden" id="prompt-note">Prompt — be more specific.</div>
+        </div>
+
+        <div class="card reveal hidden" id="reveal">
+          <div class="answer-line">Answer: <strong id="reveal-answer"></strong></div>
+          <div class="alts small muted" id="reveal-alts"></div>
+          <ul class="verdicts" id="reveal-verdicts"></ul>
+          <div class="row" style="margin-top:0.6rem">
+            <button class="btn btn-sm hidden" id="override-btn">I was right — count it</button>
+          </div>
+          <div class="small muted source" id="reveal-source" style="margin-top:0.5rem"></div>
+        </div>
+
+        <div class="card history">
+          <h3>Previous questions</h3>
+          <div id="history"><p class="muted small">Nothing yet.</p></div>
+        </div>
+      </section>
+
+      <aside class="room-side">
+        <div class="card">
+          <h3>Scoreboard</h3>
+          <table class="scoreboard">
+            <thead><tr><th>Player</th><th class="num" title="Points">Pts</th><th class="num" title="Correct / negs (wrong interrupts) / wrong">C / N / W</th><th></th></tr></thead>
+            <tbody id="scoreboard"></tbody>
+          </table>
+          <div class="row small" style="margin-top:0.5rem">
+            <button class="btn btn-sm btn-ghost" id="rename-btn">Change my name</button>
+            <button class="btn btn-sm btn-ghost hidden" id="reset-btn">Reset scores</button>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3>Settings <span class="badge gray hidden" id="controlled-badge">host only</span></h3>
+          <div class="settings">
+            <fieldset id="settings-fs">
+              <div class="setting">
+                <label for="s-speed">Reading speed</label>
+                <input type="range" id="s-speed" min="40" max="800" step="10">
+              </div>
+              <div class="small muted" id="s-speed-label" style="text-align:right;margin-top:-0.4rem"></div>
+              <div class="setting">
+                <label for="s-answer">Answer time (sec)</label>
+                <input type="number" id="s-answer" min="3" max="60" style="width:70px">
+              </div>
+              <div class="setting">
+                <label for="s-window">Buzz window after question (sec)</label>
+                <input type="number" id="s-window" min="1" max="30" style="width:70px">
+              </div>
+              <div class="setting">
+                <label for="s-type">Question type</label>
+                <select id="s-type">
+                  <option value="all">All</option>
+                  <option value="free">Buzz only (no multiple choice)</option>
+                  <option value="mc">Multiple choice only</option>
+                </select>
+              </div>
+              <div class="setting">
+                <label for="s-negs">Negs (−5 for wrong interrupts)</label>
+                <input type="checkbox" id="s-negs">
+              </div>
+              <div>
+                <div class="setting" style="margin-bottom:0.3rem"><span>Categories</span><span class="small muted" id="cat-summary"></span></div>
+                <div class="cat-quick" id="cat-quick"></div>
+                <div class="cat-list" id="cat-list" style="margin-top:0.4rem"></div>
+              </div>
+            </fieldset>
+            <fieldset id="host-fs">
+              <div class="setting">
+                <label for="s-public">Public room (listed on home page)</label>
+                <input type="checkbox" id="s-public">
+              </div>
+              <div class="setting">
+                <label for="s-controlled">Only host controls game</label>
+                <input type="checkbox" id="s-controlled">
+              </div>
+            </fieldset>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3>Room log</h3>
+          <div class="log" id="log" aria-live="polite"></div>
+          <form class="chat-row" id="chat-form" autocomplete="off">
+            <input type="text" id="chat-input" maxlength="300" placeholder="Chat… (Enter to focus)">
+            <button class="btn btn-sm" type="submit">Send</button>
+          </form>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <script src="/js/io.js"></script>
+  <script src="/js/common.js"></script>
+  <script src="/js/room.js"></script>
+</body>
+</html>

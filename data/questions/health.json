@@ -1,0 +1,4272 @@
+[
+  {
+    "id": "hl-0001",
+    "category": "Medical Terminology",
+    "question": "Found in words such as appendectomy and tonsillectomy, what suffix means surgical removal or excision?",
+    "answer": "-ectomy",
+    "acceptable": [
+      "ectomy"
+    ],
+    "source": "https://medlineplus.gov/appendixa.html",
+    "origin": "generated"
+  },
+  {
+    "id": "hl-0002",
+    "category": "Medical Terminology",
+    "question": "Found in amniocentesis and thoracentesis, what suffix means surgical puncture to remove fluid?",
+    "answer": "-centesis",
+    "acceptable": [
+      "centesis"
+    ],
+    "source": "https://medlineplus.gov/appendixa.html",
+    "origin": "generated"
+  },
+  {
+    "id": "hl-0003",
+    "category": "Medical Terminology",
+    "question": "Found in rhinoplasty and angioplasty, what suffix means surgical repair or reconstruction?",
+    "answer": "-plasty",
+    "acceptable": [
+      "plasty"
+    ],
+    "source": "https://medlineplus.gov/appendixa.html",
+    "origin": "generated"
+  },
+  {
+    "id": "hl-0004",
+    "category": "Medical Terminology",
+    "question": "Found in herniorrhaphy, what suffix means suture or surgical suturing?",
+    "answer": "-rrhaphy",
+    "acceptable": [
+      "rrhaphy",
+      "-orrhaphy",
+      "orrhaphy"
+    ],
+    "source": "https://medlineplus.gov/appendixa.html",
+    "origin": "generated"
+  },
+  {
+    "id": "hl-0005",
+    "category": "Medical Terminology",
+    "question": "Found in nephropexy, what suffix means surgical fixation?",
+    "answer": "-pexy",
+    "acceptable": [
+      "pexy"
+    ],
+    "source": "https://medlineplus.gov/appendixa.html",
+    "origin": "generated"
+  },
+  {
+    "id": "hl-0006",
+    "category": "Medical Terminology",
+    "question": "Found in lithotripsy, a procedure that breaks up kidney stones, what suffix means crushing?",
+    "answer": "-tripsy",
+    "acceptable": [
+      "tripsy"
+    ],
+    "source": "https://medlineplus.gov/appendixa.html",
+    "origin": "generated"
+  },
+  {
+    "id": "hl-0007",
+    "category": "Medical Terminology",
+    "question": "Osteomalacia is a condition in which bone becomes abnormally soft. The suffix -malacia means",
+    "answer": "Softening",
+    "acceptable": [],
+    "source": "https://medlineplus.gov/appendixa.html",
+    "origin": "generated",
+    "choices": [
+      "Softening",
+      "Hardening",
+      "Enlargement",
+      "Deficiency"
+    ]
+  },
+  {
+    "id": "hl-0008",
+    "category": "Medical Terminology",
+    "question": "Found in hemiplegia and quadriplegia, what suffix means paralysis?",
+    "answer": "-plegia",
+    "acceptable": [
+      "plegia"
+    ],
+    "source": "https://medlineplus.gov/appendixa.html",
+    "origin": "generated"
+  },
+  {
+    "id": "hl-0009",
+    "category": "Medical Terminology",
+    "question": "Found in leukopenia and thrombocytopenia, what suffix means deficiency or lack of?",
+    "answer": "-penia",
+    "acceptable": [
+      "penia"
+    ],
+    "source": "https://medlineplus.gov/appendixa.html",
+    "origin": "generated"
+  },
+  {
+    "id": "hl-0010",
+    "category": "Medical Terminology",
+    "question": "Found in hepatomegaly and cardiomegaly, what suffix means enlargement?",
+    "answer": "-megaly",
+    "acceptable": [
+      "megaly"
+    ],
+    "source": "https://medlineplus.gov/appendixa.html",
+    "origin": "generated"
+  },
+  {
+    "id": "hl-0011",
+    "category": "Medical Terminology",
+    "question": "Found in apnea and dyspnea, what suffix refers to breathing?",
+    "answer": "-pnea",
+    "acceptable": [
+      "pnea"
+    ],
+    "source": "https://medlineplus.gov/appendixa.html",
+    "origin": "generated"
+  },
+  {
+    "id": "hl-0012",
+    "category": "Medical Terminology",
+    "question": "Found in hematemesis, what suffix means vomiting?",
+    "answer": "-emesis",
+    "acceptable": [
+      "emesis"
+    ],
+    "source": "https://medlineplus.gov/appendixa.html",
+    "origin": "generated"
+  },
+  {
+    "id": "hl-0013",
+    "category": "Medical Terminology",
+    "question": "Found in arthritis and appendicitis, what suffix means inflammation?",
+    "answer": "-itis",
+    "acceptable": [
+      "itis"
+    ],
+    "source": "https://medlineplus.gov/appendixa.html",
+    "origin": "generated"
+  },
+  {
+    "id": "hl-0014",
+    "category": "Medical Terminology",
+    "question": "Found in lipoma and carcinoma, what suffix means tumor?",
+    "answer": "-oma",
+    "acceptable": [
+      "oma"
+    ],
+    "source": "https://medlineplus.gov/appendixa.html",
+    "origin": "generated"
+  },
+  {
+    "id": "hl-0015",
+    "category": "Medical Terminology",
+    "question": "A heart rate below normal is described with what prefix meaning slow, as in bradycardia?",
+    "answer": "brady-",
+    "acceptable": [
+      "brady"
+    ],
+    "source": "https://medlineplus.gov/appendixa.html",
+    "origin": "generated"
+  },
+  {
+    "id": "hl-0016",
+    "category": "Medical Terminology",
+    "question": "A rapid heart rate is described with what prefix meaning fast, as in tachycardia?",
+    "answer": "tachy-",
+    "acceptable": [
+      "tachy"
+    ],
+    "source": "https://medlineplus.gov/appendixa.html",
+    "origin": "generated"
+  },
+  {
+    "id": "hl-0017",
+    "category": "Medical Terminology",
+    "question": "Paralysis of one side of the body is called hemiplegia, which uses what prefix meaning half?",
+    "answer": "hemi-",
+    "acceptable": [
+      "hemi"
+    ],
+    "source": "https://medlineplus.gov/appendixa.html",
+    "origin": "generated"
+  },
+  {
+    "id": "hl-0018",
+    "category": "Medical Terminology",
+    "question": "Found in nephritis and nephrectomy, what combining form means kidney?",
+    "answer": "nephr/o",
+    "acceptable": [
+      "nephro",
+      "nephr",
+      "nephr-",
+      "nephro-"
+    ],
+    "source": "https://medlineplus.gov/appendixa.html",
+    "origin": "generated"
+  },
+  {
+    "id": "hl-0019",
+    "category": "Medical Terminology",
+    "question": "Found in hepatitis, what combining form means liver?",
+    "answer": "hepat/o",
+    "acceptable": [
+      "hepato",
+      "hepat",
+      "hepat-",
+      "hepato-"
+    ],
+    "source": "https://medlineplus.gov/appendixa.html",
+    "origin": "generated"
+  },
+  {
+    "id": "hl-0020",
+    "category": "Medical Terminology",
+    "question": "Found in hysterectomy, what combining form means uterus?",
+    "answer": "hyster/o",
+    "acceptable": [
+      "hystero",
+      "hyster",
+      "hyster-",
+      "hystero-"
+    ],
+    "source": "https://medlineplus.gov/appendixa.html",
+    "origin": "generated"
+  },
+  {
+    "id": "hl-0021",
+    "category": "Medical Terminology",
+    "question": "Found in blepharoplasty, what combining form means eyelid?",
+    "answer": "blephar/o",
+    "acceptable": [
+      "blepharo",
+      "blephar",
+      "blephar-",
+      "blepharo-"
+    ],
+    "source": "https://medlineplus.gov/appendixa.html",
+    "origin": "generated"
+  },
+  {
+    "id": "hl-0022",
+    "category": "Medical Terminology",
+    "question": "Found in phlebotomy and phlebitis, what combining form means vein?",
+    "answer": "phleb/o",
+    "acceptable": [
+      "phlebo",
+      "phleb",
+      "phleb-",
+      "phlebo-"
+    ],
+    "source": "https://medlineplus.gov/appendixa.html",
+    "origin": "generated"
+  },
+  {
+    "id": "hl-0023",
+    "category": "Medical Terminology",
+    "question": "An oophorectomy is the surgical removal of a(n)",
+    "answer": "Ovary",
+    "acceptable": [],
+    "source": "https://medlineplus.gov/appendixa.html",
+    "origin": "generated",
+    "choices": [
+      "Ovary",
+      "Testis",
+      "Uterus",
+      "Fallopian tube"
+    ]
+  },
+  {
+    "id": "hl-0024",
+    "category": "Medical Terminology",
+    "question": "Found in erythrocyte, what color combining form means red?",
+    "answer": "erythr/o",
+    "acceptable": [
+      "erythro",
+      "erythr",
+      "erythr-",
+      "erythro-"
+    ],
+    "source": "https://medlineplus.gov/appendixa.html",
+    "origin": "generated"
+  },
+  {
+    "id": "hl-0025",
+    "category": "Medical Terminology",
+    "question": "Found in cyanosis, what color combining form means blue?",
+    "answer": "cyan/o",
+    "acceptable": [
+      "cyano",
+      "cyan",
+      "cyan-",
+      "cyano-"
+    ],
+    "source": "https://medlineplus.gov/appendixa.html",
+    "origin": "generated"
+  },
+  {
+    "id": "hl-0026",
+    "category": "Medical Terminology",
+    "question": "Your doctor may write this abbreviation on a prescription to mean 'as needed'. What is it?",
+    "answer": "PRN",
+    "acceptable": [
+      "p.r.n."
+    ],
+    "source": "https://medlineplus.gov/appendixb.html",
+    "origin": "generated"
+  },
+  {
+    "id": "hl-0027",
+    "category": "Medical Terminology",
+    "question": "A medication ordered two times daily would carry what prescription abbreviation?",
+    "answer": "BID",
+    "acceptable": [
+      "b.i.d."
+    ],
+    "source": "https://medlineplus.gov/appendixb.html",
+    "origin": "generated"
+  },
+  {
+    "id": "hl-0028",
+    "category": "Medical Terminology",
+    "question": "From the Latin nil per os, what abbreviation instructs that a patient receive nothing by mouth?",
+    "answer": "NPO",
+    "acceptable": [
+      "n.p.o."
+    ],
+    "source": "https://en.wikipedia.org/wiki/Nothing_by_mouth",
+    "origin": "generated"
+  },
+  {
+    "id": "hl-0029",
+    "category": "Medical Terminology",
+    "question": "Also called a stroke or brain attack, what condition is abbreviated CVA?",
+    "answer": "Cerebrovascular accident",
+    "acceptable": [],
+    "source": "https://medlineplus.gov/appendixb.html",
+    "origin": "generated"
+  },
+  {
+    "id": "hl-0030",
+    "category": "Medical Terminology",
+    "question": "On a patient chart, the abbreviation NKDA means",
+    "answer": "No known drug allergies",
+    "acceptable": [],
+    "source": "https://medlineplus.gov/appendixb.html",
+    "origin": "generated",
+    "choices": [
+      "No known drug allergies",
+      "No known diagnosis available",
+      "Nausea, kidney disease, anemia",
+      "Not known to have diabetes"
+    ]
+  },
+  {
+    "id": "hl-0031",
+    "category": "Medical Terminology",
+    "question": "The suffix -stomy means",
+    "answer": "Surgical opening",
+    "acceptable": [],
+    "source": "https://medlineplus.gov/appendixa.html",
+    "origin": "generated",
+    "choices": [
+      "Surgical opening",
+      "Surgical removal",
+      "Incision",
+      "Surgical fixation"
+    ]
+  },
+  {
+    "id": "hl-0032",
+    "category": "Medical Terminology",
+    "question": "The prefix dys- means",
+    "answer": "Difficult or abnormal",
+    "acceptable": [],
+    "source": "https://medlineplus.gov/appendixa.html",
+    "origin": "generated",
+    "choices": [
+      "Difficult or abnormal",
+      "Without or lacking",
+      "Around",
+      "Below or deficient"
+    ]
+  },
+  {
+    "id": "hl-0033",
+    "category": "Medical Terminology",
+    "question": "Which of the following prefixes means around?",
+    "answer": "peri-",
+    "acceptable": [],
+    "source": "https://medlineplus.gov/appendixa.html",
+    "origin": "generated",
+    "choices": [
+      "peri-",
+      "para-",
+      "epi-",
+      "inter-"
+    ]
+  },
+  {
+    "id": "hl-0034",
+    "category": "Medical Terminology",
+    "question": "Which of the following prefixes means within?",
+    "answer": "intra-",
+    "acceptable": [],
+    "source": "https://medlineplus.gov/appendixa.html",
+    "origin": "generated",
+    "choices": [
+      "intra-",
+      "inter-",
+      "extra-",
+      "supra-"
+    ]
+  },
+  {
+    "id": "hl-0035",
+    "category": "Medical Terminology",
+    "question": "The combining form my/o refers to",
+    "answer": "Muscle",
+    "acceptable": [],
+    "source": "https://medlineplus.gov/appendixa.html",
+    "origin": "generated",
+    "choices": [
+      "Muscle",
+      "Nerve",
+      "Bone",
+      "Fat"
+    ]
+  },
+  {
+    "id": "hl-0036",
+    "category": "Medical Terminology",
+    "question": "All of the following word parts refer to pain EXCEPT",
+    "answer": "-rrhea",
+    "acceptable": [],
+    "source": "https://medlineplus.gov/appendixa.html",
+    "origin": "generated",
+    "choices": [
+      "-rrhea",
+      "-algia",
+      "-dynia",
+      "-odynia"
+    ]
+  },
+  {
+    "id": "hl-0037",
+    "category": "Medical Terminology",
+    "question": "Which combining form means cartilage?",
+    "answer": "chondr/o",
+    "acceptable": [],
+    "source": "https://medlineplus.gov/appendixa.html",
+    "origin": "generated",
+    "choices": [
+      "chondr/o",
+      "cost/o",
+      "oste/o",
+      "my/o"
+    ]
+  },
+  {
+    "id": "hl-0038",
+    "category": "Medical Terminology",
+    "question": "The prefix contra- means",
+    "answer": "Against",
+    "acceptable": [],
+    "source": "https://medlineplus.gov/appendixa.html",
+    "origin": "generated",
+    "choices": [
+      "Against",
+      "With",
+      "Before",
+      "After"
+    ]
+  },
+  {
+    "id": "hl-0039",
+    "category": "Medical Terminology",
+    "question": "A patient with an order for medication QID should receive it",
+    "answer": "Four times a day",
+    "acceptable": [],
+    "source": "https://medlineplus.gov/appendixb.html",
+    "origin": "generated",
+    "choices": [
+      "Four times a day",
+      "Every other day",
+      "Three times a day",
+      "Once a day at bedtime"
+    ]
+  },
+  {
+    "id": "hl-0040",
+    "category": "Medical Terminology",
+    "question": "Which abbreviation refers to a blood test that measures many properties of the cells in your blood?",
+    "answer": "CBC",
+    "acceptable": [],
+    "source": "https://medlineplus.gov/appendixb.html",
+    "origin": "generated",
+    "choices": [
+      "CBC",
+      "BUN",
+      "ESR",
+      "PTT"
+    ]
+  },
+  {
+    "id": "hl-0041",
+    "category": "Anatomy & Physiology",
+    "question": "What directional term means toward or nearest the trunk or the point of origin of a part, as in the end of the femur that joins the pelvic bone?",
+    "answer": "Proximal",
+    "acceptable": [],
+    "source": "https://training.seer.cancer.gov/anatomy/body/terminology.html",
+    "origin": "generated"
+  },
+  {
+    "id": "hl-0042",
+    "category": "Anatomy & Physiology",
+    "question": "What plane runs horizontally and divides the body into upper and lower parts?",
+    "answer": "Transverse plane",
+    "acceptable": [
+      "Transverse",
+      "Axial plane",
+      "Axial",
+      "Horizontal plane"
+    ],
+    "source": "https://training.seer.cancer.gov/anatomy/body/terminology.html",
+    "origin": "generated"
+  },
+  {
+    "id": "hl-0043",
+    "category": "Anatomy & Physiology",
+    "question": "What dome-shaped respiratory muscle divides the ventral body cavity into the thoracic and abdominopelvic cavities?",
+    "answer": "Diaphragm",
+    "acceptable": [],
+    "source": "https://training.seer.cancer.gov/anatomy/body/terminology.html",
+    "origin": "generated"
+  },
+  {
+    "id": "hl-0044",
+    "category": "Anatomy & Physiology",
+    "question": "What term describes the diffusion of water molecules through a selectively permeable membrane?",
+    "answer": "Osmosis",
+    "acceptable": [],
+    "source": "https://training.seer.cancer.gov/anatomy/cells_tissues_membranes/cells/function.html",
+    "origin": "generated"
+  },
+  {
+    "id": "hl-0045",
+    "category": "Anatomy & Physiology",
+    "question": "Egg and sperm cells are produced by what special type of nuclear division in which the number of chromosomes is halved?",
+    "answer": "Meiosis",
+    "acceptable": [],
+    "source": "https://training.seer.cancer.gov/anatomy/cells_tissues_membranes/cells/function.html",
+    "origin": "generated"
+  },
+  {
+    "id": "hl-0046",
+    "category": "Anatomy & Physiology",
+    "question": "The urinary bladder can expand as it fills because its mucosa has rugae and is lined by what stretchable type of epithelium?",
+    "answer": "Transitional epithelium",
+    "acceptable": [
+      "Transitional"
+    ],
+    "source": "https://training.seer.cancer.gov/anatomy/urinary/components/bladder.html",
+    "origin": "generated"
+  },
+  {
+    "id": "hl-0047",
+    "category": "Anatomy & Physiology",
+    "question": "What serous membrane lines the thoracic cavity and covers the lungs?",
+    "answer": "Pleura",
+    "acceptable": [
+      "Pleurae",
+      "Pleural membrane"
+    ],
+    "source": "https://training.seer.cancer.gov/anatomy/cells_tissues_membranes/membranes.html",
+    "origin": "generated"
+  },
+  {
+    "id": "hl-0048",
+    "category": "Anatomy & Physiology",
+    "question": "What bone-forming cells deposit bony matrix and become osteocytes once surrounded by it?",
+    "answer": "Osteoblasts",
+    "acceptable": [
+      "Osteoblast"
+    ],
+    "source": "https://training.seer.cancer.gov/anatomy/skeletal/growth.html",
+    "origin": "generated"
+  },
+  {
+    "id": "hl-0049",
+    "category": "Anatomy & Physiology",
+    "question": "Sutures of the skull are examples of what class of immovable joints?",
+    "answer": "Synarthroses",
+    "acceptable": [
+      "Synarthrosis",
+      "Synarthrotic joints",
+      "Synarthrotic"
+    ],
+    "source": "https://training.seer.cancer.gov/anatomy/skeletal/articulations.html",
+    "origin": "generated"
+  },
+  {
+    "id": "hl-0050",
+    "category": "Anatomy & Physiology",
+    "question": "What thick, ropelike extension of a muscle's connective tissue attaches the muscle to the periosteum of a bone?",
+    "answer": "Tendon",
+    "acceptable": [
+      "Tendons"
+    ],
+    "source": "https://training.seer.cancer.gov/anatomy/muscular/structure.html",
+    "origin": "generated"
+  },
+  {
+    "id": "hl-0051",
+    "category": "Anatomy & Physiology",
+    "question": "Called an efferent process, what single elongated extension carries impulses away from a neuron's cell body?",
+    "answer": "Axon",
+    "acceptable": [],
+    "source": "https://training.seer.cancer.gov/anatomy/nervous/tissue.html",
+    "origin": "generated"
+  },
+  {
+    "id": "hl-0052",
+    "category": "Anatomy & Physiology",
+    "question": "What segmented, white, fatty substance surrounds many axons and makes up the white matter of the central nervous system?",
+    "answer": "Myelin",
+    "acceptable": [
+      "Myelin sheath"
+    ],
+    "source": "https://training.seer.cancer.gov/anatomy/nervous/tissue.html",
+    "origin": "generated"
+  },
+  {
+    "id": "hl-0053",
+    "category": "Anatomy & Physiology",
+    "question": "What arching band of white fibers connects the two cerebral hemispheres and provides a communication pathway between them?",
+    "answer": "Corpus callosum",
+    "acceptable": [],
+    "source": "https://training.seer.cancer.gov/anatomy/nervous/organization/cns.html",
+    "origin": "generated"
+  },
+  {
+    "id": "hl-0054",
+    "category": "Anatomy & Physiology",
+    "question": "How many pairs of spinal nerves emerge from the spinal cord?",
+    "answer": "31",
+    "acceptable": [
+      "Thirty-one",
+      "31 pairs",
+      "thirty one"
+    ],
+    "source": "https://training.seer.cancer.gov/anatomy/nervous/organization/pns.html",
+    "origin": "generated"
+  },
+  {
+    "id": "hl-0055",
+    "category": "Anatomy & Physiology",
+    "question": "The sympathetic division of the autonomic nervous system is associated with the fight-or-flight response. Activity of the parasympathetic division is referred to by what two-word epithet?",
+    "answer": "Rest and digest",
+    "acceptable": [
+      "Rest-and-digest"
+    ],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/15-1-divisions-of-the-autonomic-nervous-system",
+    "origin": "generated"
+  },
+  {
+    "id": "hl-0056",
+    "category": "Anatomy & Physiology",
+    "question": "About the size of a pea, what endocrine gland rests in the sella turcica of the sphenoid bone and is connected to the hypothalamus by the infundibulum?",
+    "answer": "Pituitary gland",
+    "acceptable": [
+      "Pituitary",
+      "Hypophysis"
+    ],
+    "source": "https://training.seer.cancer.gov/anatomy/endocrine/glands/pituitary.html",
+    "origin": "generated"
+  },
+  {
+    "id": "hl-0057",
+    "category": "Anatomy & Physiology",
+    "question": "Usually four small masses on the posterior surface of the thyroid, what glands secrete the most important regulator of blood calcium levels?",
+    "answer": "Parathyroid glands",
+    "acceptable": [
+      "Parathyroid",
+      "Parathyroids",
+      "Parathyroid gland"
+    ],
+    "source": "https://training.seer.cancer.gov/anatomy/endocrine/glands/thyroid.html",
+    "origin": "generated"
+  },
+  {
+    "id": "hl-0058",
+    "category": "Anatomy & Physiology",
+    "question": "What is the other name for the bicuspid valve, the left atrioventricular valve of the heart?",
+    "answer": "Mitral valve",
+    "acceptable": [
+      "Mitral"
+    ],
+    "source": "https://training.seer.cancer.gov/anatomy/cardiovascular/heart/structure.html",
+    "origin": "generated"
+  },
+  {
+    "id": "hl-0059",
+    "category": "Anatomy & Physiology",
+    "question": "Called the pacemaker of the heart, what structure initiates impulses 70 to 80 times per minute without neural stimulation?",
+    "answer": "Sinoatrial node",
+    "acceptable": [
+      "SA node",
+      "Sinoatrial",
+      "Sinus node",
+      "S-A node"
+    ],
+    "source": "https://training.seer.cancer.gov/anatomy/cardiovascular/heart/physiology.html",
+    "origin": "generated"
+  },
+  {
+    "id": "hl-0060",
+    "category": "Anatomy & Physiology",
+    "question": "What is the contraction phase of the cardiac cycle called?",
+    "answer": "Systole",
+    "acceptable": [],
+    "source": "https://training.seer.cancer.gov/anatomy/cardiovascular/heart/physiology.html",
+    "origin": "generated"
+  },
+  {
+    "id": "hl-0061",
+    "category": "Anatomy & Physiology",
+    "question": "Worn-out erythrocytes are removed by macrophages after living up to how many days in circulation?",
+    "answer": "120",
+    "acceptable": [
+      "120 days",
+      "One hundred twenty",
+      "One hundred twenty days"
+    ],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/18-3-erythrocytes",
+    "origin": "generated"
+  },
+  {
+    "id": "hl-0062",
+    "category": "Anatomy & Physiology",
+    "question": "Because their red cells display neither A nor B antigens, people with what blood type are called universal donors?",
+    "answer": "O negative",
+    "acceptable": [
+      "O-",
+      "Type O negative",
+      "O neg",
+      "O",
+      "Type O"
+    ],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/18-6-blood-typing",
+    "origin": "generated"
+  },
+  {
+    "id": "hl-0063",
+    "category": "Anatomy & Physiology",
+    "question": "What structure of the larynx acts like a trap door to keep food and other particles from entering the larynx?",
+    "answer": "Epiglottis",
+    "acceptable": [],
+    "source": "https://training.seer.cancer.gov/anatomy/respiratory/passages/larynx.html",
+    "origin": "generated"
+  },
+  {
+    "id": "hl-0064",
+    "category": "Anatomy & Physiology",
+    "question": "What term describes the rhythmic waves of contraction that propel food particles through the digestive tract?",
+    "answer": "Peristalsis",
+    "acceptable": [],
+    "source": "https://training.seer.cancer.gov/anatomy/digestive/",
+    "origin": "generated"
+  },
+  {
+    "id": "hl-0065",
+    "category": "Anatomy & Physiology",
+    "question": "Located primarily in the right hypochondriac and epigastric regions just beneath the diaphragm, what is the largest gland in the body?",
+    "answer": "Liver",
+    "acceptable": [],
+    "source": "https://training.seer.cancer.gov/anatomy/digestive/regions/accessory.html",
+    "origin": "generated"
+  },
+  {
+    "id": "hl-0066",
+    "category": "Anatomy & Physiology",
+    "question": "Each kidney contains over a million of what functional units, each made up of a renal corpuscle and a renal tubule?",
+    "answer": "Nephron",
+    "acceptable": [
+      "Nephrons"
+    ],
+    "source": "https://training.seer.cancer.gov/anatomy/urinary/components/kidney.html",
+    "origin": "generated"
+  },
+  {
+    "id": "hl-0067",
+    "category": "Anatomy & Physiology",
+    "question": "Large in children but shrinking after puberty, what two-lobed organ located behind the sternum processes and matures T lymphocytes?",
+    "answer": "Thymus",
+    "acceptable": [
+      "Thymus gland"
+    ],
+    "source": "https://training.seer.cancer.gov/anatomy/lymphatic/components/thymus.html",
+    "origin": "generated"
+  },
+  {
+    "id": "hl-0068",
+    "category": "Anatomy & Physiology",
+    "question": "What is the most superficial layer of the epidermis, the layer exposed to the outside environment?",
+    "answer": "Stratum corneum",
+    "acceptable": [],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/5-1-layers-of-the-skin",
+    "origin": "generated"
+  },
+  {
+    "id": "hl-0069",
+    "category": "Anatomy & Physiology",
+    "question": "What type of mechanism reverses a deviation from the set point and is the main way the body maintains homeostasis?",
+    "answer": "Negative feedback",
+    "acceptable": [
+      "Negative feedback loop",
+      "Negative feedback mechanism"
+    ],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/1-5-homeostasis",
+    "origin": "generated"
+  },
+  {
+    "id": "hl-0070",
+    "category": "Anatomy & Physiology",
+    "question": "Which plane divides the body into anterior and posterior portions?",
+    "answer": "Frontal",
+    "acceptable": [
+      "Coronal",
+      "Coronal plane",
+      "Frontal plane"
+    ],
+    "source": "https://training.seer.cancer.gov/anatomy/body/terminology.html",
+    "origin": "generated",
+    "choices": [
+      "Frontal",
+      "Sagittal",
+      "Transverse",
+      "Midsagittal"
+    ]
+  },
+  {
+    "id": "hl-0071",
+    "category": "Anatomy & Physiology",
+    "question": "Moving substances against a concentration gradient, from lower to higher concentration, using a carrier molecule and energy is called",
+    "answer": "Active transport",
+    "acceptable": [],
+    "source": "https://training.seer.cancer.gov/anatomy/cells_tissues_membranes/cells/function.html",
+    "origin": "generated",
+    "choices": [
+      "Active transport",
+      "Simple diffusion",
+      "Osmosis",
+      "Filtration"
+    ]
+  },
+  {
+    "id": "hl-0072",
+    "category": "Anatomy & Physiology",
+    "question": "Which type of epithelium lines the stomach and intestines?",
+    "answer": "Simple columnar",
+    "acceptable": [],
+    "source": "https://training.seer.cancer.gov/anatomy/cells_tissues_membranes/tissues/epithelial.html",
+    "origin": "generated",
+    "choices": [
+      "Simple columnar",
+      "Simple squamous",
+      "Transitional",
+      "Pseudostratified columnar"
+    ]
+  },
+  {
+    "id": "hl-0073",
+    "category": "Anatomy & Physiology",
+    "question": "The axial skeleton contains how many bones?",
+    "answer": "80",
+    "acceptable": [
+      "Eighty"
+    ],
+    "source": "https://training.seer.cancer.gov/anatomy/skeletal/divisions/axial.html",
+    "origin": "generated",
+    "choices": [
+      "80",
+      "126",
+      "206",
+      "64"
+    ]
+  },
+  {
+    "id": "hl-0074",
+    "category": "Anatomy & Physiology",
+    "question": "How many cervical vertebrae are in the vertebral column?",
+    "answer": "7",
+    "acceptable": [
+      "Seven"
+    ],
+    "source": "https://training.seer.cancer.gov/anatomy/skeletal/divisions/axial.html",
+    "origin": "generated",
+    "choices": [
+      "7",
+      "5",
+      "12",
+      "4"
+    ]
+  },
+  {
+    "id": "hl-0075",
+    "category": "Anatomy & Physiology",
+    "question": "Which type of muscle is both striated and under voluntary control?",
+    "answer": "Skeletal",
+    "acceptable": [],
+    "source": "https://training.seer.cancer.gov/anatomy/muscular/types.html",
+    "origin": "generated",
+    "choices": [
+      "Skeletal",
+      "Smooth",
+      "Cardiac",
+      "Visceral"
+    ]
+  },
+  {
+    "id": "hl-0076",
+    "category": "Anatomy & Physiology",
+    "question": "Which is the tough, outermost layer of the meninges?",
+    "answer": "Dura mater",
+    "acceptable": [],
+    "source": "https://training.seer.cancer.gov/anatomy/nervous/organization/cns.html",
+    "origin": "generated",
+    "choices": [
+      "Dura mater",
+      "Arachnoid",
+      "Pia mater",
+      "Periosteum"
+    ]
+  },
+  {
+    "id": "hl-0077",
+    "category": "Anatomy & Physiology",
+    "question": "Which part of the diencephalon serves as a relay station for sensory impulses, except smell, going to the cerebral cortex?",
+    "answer": "Thalamus",
+    "acceptable": [],
+    "source": "https://training.seer.cancer.gov/anatomy/nervous/organization/cns.html",
+    "origin": "generated",
+    "choices": [
+      "Thalamus",
+      "Hypothalamus",
+      "Pons",
+      "Cerebellum"
+    ]
+  },
+  {
+    "id": "hl-0078",
+    "category": "Anatomy & Physiology",
+    "question": "Which posterior pituitary hormone promotes reabsorption of water by the kidney tubules so less water is lost as urine?",
+    "answer": "Antidiuretic hormone",
+    "acceptable": [
+      "ADH",
+      "Vasopressin"
+    ],
+    "source": "https://training.seer.cancer.gov/anatomy/endocrine/glands/pituitary.html",
+    "origin": "generated",
+    "choices": [
+      "Antidiuretic hormone",
+      "Oxytocin",
+      "Prolactin",
+      "Growth hormone"
+    ]
+  },
+  {
+    "id": "hl-0079",
+    "category": "Anatomy & Physiology",
+    "question": "Beta cells in the pancreatic islets secrete which hormone in response to a high concentration of glucose in the blood?",
+    "answer": "Insulin",
+    "acceptable": [],
+    "source": "https://training.seer.cancer.gov/anatomy/endocrine/glands/pancreas.html",
+    "origin": "generated",
+    "choices": [
+      "Insulin",
+      "Glucagon",
+      "Cortisol",
+      "Calcitonin"
+    ]
+  },
+  {
+    "id": "hl-0080",
+    "category": "Anatomy & Physiology",
+    "question": "The middle layer of the heart wall is the",
+    "answer": "Myocardium",
+    "acceptable": [],
+    "source": "https://training.seer.cancer.gov/anatomy/cardiovascular/heart/structure.html",
+    "origin": "generated",
+    "choices": [
+      "Myocardium",
+      "Epicardium",
+      "Endocardium",
+      "Pericardium"
+    ]
+  },
+  {
+    "id": "hl-0081",
+    "category": "Anatomy & Physiology",
+    "question": "Which vessels carry blood with a high oxygen content from the lungs to the left atrium?",
+    "answer": "Pulmonary veins",
+    "acceptable": [],
+    "source": "https://training.seer.cancer.gov/anatomy/cardiovascular/blood/classification.html",
+    "origin": "generated",
+    "choices": [
+      "Pulmonary veins",
+      "Pulmonary arteries",
+      "Venae cavae",
+      "Coronary arteries"
+    ]
+  },
+  {
+    "id": "hl-0082",
+    "category": "Anatomy & Physiology",
+    "question": "The most common of all leukocytes, normally making up 50 to 70 percent of the total leukocyte count, are the",
+    "answer": "Neutrophils",
+    "acceptable": [],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/18-4-leukocytes-and-platelets",
+    "origin": "generated",
+    "choices": [
+      "Neutrophils",
+      "Lymphocytes",
+      "Monocytes",
+      "Eosinophils"
+    ]
+  },
+  {
+    "id": "hl-0083",
+    "category": "Anatomy & Physiology",
+    "question": "How many lobes does the right lung have?",
+    "answer": "Three",
+    "acceptable": [
+      "3"
+    ],
+    "source": "https://training.seer.cancer.gov/anatomy/respiratory/passages/bronchi.html",
+    "origin": "generated",
+    "choices": [
+      "Three",
+      "Two",
+      "Four",
+      "Five"
+    ]
+  },
+  {
+    "id": "hl-0084",
+    "category": "Anatomy & Physiology",
+    "question": "Saliva begins the chemical digestion of starches through the action of which enzyme?",
+    "answer": "Amylase",
+    "acceptable": [
+      "Salivary amylase"
+    ],
+    "source": "https://training.seer.cancer.gov/anatomy/digestive/regions/accessory.html",
+    "origin": "generated",
+    "choices": [
+      "Amylase",
+      "Pepsin",
+      "Lipase",
+      "Trypsin"
+    ]
+  },
+  {
+    "id": "hl-0085",
+    "category": "Anatomy & Physiology",
+    "question": "The three ossicles of the middle ear are the malleus, the incus, and the",
+    "answer": "Stapes",
+    "acceptable": [],
+    "source": "https://openstax.org/books/anatomy-and-physiology-2e/pages/14-1-sensory-perception",
+    "origin": "generated",
+    "choices": [
+      "Stapes",
+      "Cochlea",
+      "Vestibule",
+      "Vomer"
+    ]
+  },
+  {
+    "id": "hl-0086",
+    "category": "History of Medicine",
+    "question": "Traditionally called the Father of Medicine, which ancient Greek physician emphasized prognosis and clinical observation and is the namesake of a famous oath taken by physicians?",
+    "answer": "Hippocrates",
+    "acceptable": [],
+    "source": "https://en.wikipedia.org/wiki/Hippocrates",
+    "origin": "generated"
+  },
+  {
+    "id": "hl-0087",
+    "category": "History of Medicine",
+    "question": "Born in Pergamon around 129 CE, which physician of the Roman Empire based his anatomical reports mainly on dissections of apes, and whose views dominated Western medicine for more than 1,300 years?",
+    "answer": "Galen",
+    "acceptable": [
+      "Claudius Galen",
+      "Aelius Galenus",
+      "Galen of Pergamon"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Galen",
+    "origin": "generated"
+  },
+  {
+    "id": "hl-0088",
+    "category": "History of Medicine",
+    "question": "Often called the founder of modern human anatomy, which professor at the University of Padua published De Humani Corporis Fabrica in 1543?",
+    "answer": "Andreas Vesalius",
+    "acceptable": [
+      "Vesalius"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Andreas_Vesalius",
+    "origin": "generated"
+  },
+  {
+    "id": "hl-0089",
+    "category": "History of Medicine",
+    "question": "Which English physician described the circulation of blood through the body in his 1628 work De Motu Cordis?",
+    "answer": "William Harvey",
+    "acceptable": [
+      "Harvey"
+    ],
+    "source": "https://en.wikipedia.org/wiki/William_Harvey",
+    "origin": "generated"
+  },
+  {
+    "id": "hl-0090",
+    "category": "History of Medicine",
+    "question": "In 1796, which English doctor noticed that milkmaids who had gotten cowpox were protected from smallpox, laying the basis for vaccination?",
+    "answer": "Edward Jenner",
+    "acceptable": [
+      "Jenner"
+    ],
+    "source": "https://www.cdc.gov/smallpox/about/history.html",
+    "origin": "generated"
+  },
+  {
+    "id": "hl-0091",
+    "category": "History of Medicine",
+    "question": "Louis Pasteur patented what process, which heats a liquid such as wine to about 50 to 60 degrees Celsius to kill spoilage microorganisms and is now commonly used for milk?",
+    "answer": "Pasteurization",
+    "acceptable": [
+      "Pasteurisation"
+    ],
+    "source": "https://www.sciencehistory.org/education/scientific-biographies/louis-pasteur/",
+    "origin": "generated"
+  },
+  {
+    "id": "hl-0092",
+    "category": "History of Medicine",
+    "question": "As a surgeon at the Glasgow Royal Infirmary, which British surgeon introduced carbolic acid to sterilize surgical instruments, patients' skin, and surgeons' hands, pioneering antiseptic surgery?",
+    "answer": "Joseph Lister",
+    "acceptable": [
+      "Lister"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Joseph_Lister",
+    "origin": "generated"
+  },
+  {
+    "id": "hl-0093",
+    "category": "History of Medicine",
+    "question": "Which German physician discovered and described the tuberculosis bacterium in 1882 and received the 1905 Nobel Prize in Physiology or Medicine?",
+    "answer": "Robert Koch",
+    "acceptable": [
+      "Koch"
+    ],
+    "source": "https://www.nobelprize.org/prizes/medicine/1905/koch/facts/",
+    "origin": "generated"
+  },
+  {
+    "id": "hl-0094",
+    "category": "History of Medicine",
+    "question": "Called 'The Lady with the Lamp' for her work during the Crimean War, who is considered the founder of modern nursing?",
+    "answer": "Florence Nightingale",
+    "acceptable": [
+      "Nightingale"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Florence_Nightingale",
+    "origin": "generated"
+  },
+  {
+    "id": "hl-0095",
+    "category": "History of Medicine",
+    "question": "Known as the 'Angel of the Battlefield' for her Civil War nursing, who founded the American Red Cross on May 21, 1881?",
+    "answer": "Clara Barton",
+    "acceptable": [
+      "Barton"
+    ],
+    "source": "https://www.redcross.org/about-us/who-we-are/history/clara-barton.html",
+    "origin": "generated"
+  },
+  {
+    "id": "hl-0096",
+    "category": "History of Medicine",
+    "question": "In 1928, which Scottish scientist discovered penicillin, later sharing the 1945 Nobel Prize with Ernst Chain and Howard Florey?",
+    "answer": "Alexander Fleming",
+    "acceptable": [
+      "Fleming",
+      "Sir Alexander Fleming"
+    ],
+    "source": "https://www.sciencehistory.org/education/scientific-biographies/alexander-fleming/",
+    "origin": "generated"
+  },
+  {
+    "id": "hl-0097",
+    "category": "History of Medicine",
+    "question": "Which American researcher developed the first polio vaccine, a killed-virus vaccine approved in 1955?",
+    "answer": "Jonas Salk",
+    "acceptable": [
+      "Salk"
+    ],
+    "source": "https://www.sciencehistory.org/education/scientific-biographies/jonas-salk/",
+    "origin": "generated"
+  },
+  {
+    "id": "hl-0098",
+    "category": "History of Medicine",
+    "question": "Which scientist introduced an oral, live-virus polio vaccine in the United States in the 1960s that replaced the Salk vaccine?",
+    "answer": "Albert Sabin",
+    "acceptable": [
+      "Sabin",
+      "Albert Bruce Sabin"
+    ],
+    "source": "https://www.sciencehistory.org/education/scientific-biographies/jonas-salk/",
+    "origin": "generated"
+  },
+  {
+    "id": "hl-0099",
+    "category": "History of Medicine",
+    "question": "While working at the Hopital Necker in 1816, French physician Rene Laennec invented what diagnostic instrument for listening to the chest?",
+    "answer": "Stethoscope",
+    "acceptable": [],
+    "source": "https://en.wikipedia.org/wiki/Ren%C3%A9_Laennec",
+    "origin": "generated"
+  },
+  {
+    "id": "hl-0100",
+    "category": "History of Medicine",
+    "question": "In 1849, who became the first woman in America to earn the M.D. degree when she graduated from Geneva Medical College?",
+    "answer": "Elizabeth Blackwell",
+    "acceptable": [
+      "Blackwell"
+    ],
+    "source": "https://cfmedicine.nlm.nih.gov/physicians/biography_35.html",
+    "origin": "generated"
+  },
+  {
+    "id": "hl-0101",
+    "category": "History of Medicine",
+    "question": "Which Dutch microscopist reported seeing very little living 'animalcules' moving in material from his own mouth?",
+    "answer": "Antonie van Leeuwenhoek",
+    "acceptable": [
+      "Leeuwenhoek",
+      "Anton van Leeuwenhoek",
+      "van Leeuwenhoek",
+      "Antoni van Leeuwenhoek"
+    ],
+    "source": "https://ucmp.berkeley.edu/history/leeuwenhoek.html",
+    "origin": "generated"
+  },
+  {
+    "id": "hl-0102",
+    "category": "History of Medicine",
+    "question": "Called 'the Father of the Blood Bank,' which African American surgeon organized America's first large-scale blood bank and trained physicians at Howard University?",
+    "answer": "Charles Drew",
+    "acceptable": [
+      "Charles R. Drew",
+      "Charles Richard Drew",
+      "Drew"
+    ],
+    "source": "https://profiles.nlm.nih.gov/spotlight/bg/feature/biographical-overview",
+    "origin": "generated"
+  },
+  {
+    "id": "hl-0103",
+    "category": "History of Medicine",
+    "question": "Which English physician used a spot map to link a London cholera outbreak to the Broad Street pump?",
+    "answer": "John Snow",
+    "acceptable": [
+      "Snow"
+    ],
+    "source": "https://archive.cdc.gov/www_cdc_gov/csels/dsepd/ss1978/lesson1/section2.html",
+    "origin": "generated"
+  },
+  {
+    "id": "hl-0104",
+    "category": "History of Medicine",
+    "question": "On December 3, 1967, which South African surgeon performed the first human-to-human heart transplant, on patient Louis Washkansky?",
+    "answer": "Christiaan Barnard",
+    "acceptable": [
+      "Barnard",
+      "Christiaan Neethling Barnard",
+      "Christian Barnard"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Christiaan_Barnard",
+    "origin": "generated"
+  },
+  {
+    "id": "hl-0105",
+    "category": "History of Medicine",
+    "question": "Who was the first African American to study and work as a professionally trained nurse in the United States?",
+    "answer": "Mary Eliza Mahoney",
+    "acceptable": [
+      "Mary Mahoney",
+      "Mahoney"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Mary_Eliza_Mahoney",
+    "origin": "generated"
+  },
+  {
+    "id": "hl-0106",
+    "category": "History of Medicine",
+    "question": "In 1847, Ignaz Semmelweis, the 'saviour of mothers,' reduced deaths from puerperal (childbed) fever by requiring hand washing with",
+    "answer": "Chlorinated lime solution",
+    "acceptable": [
+      "Chlorinated lime"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Ignaz_Semmelweis",
+    "origin": "generated",
+    "choices": [
+      "Chlorinated lime solution",
+      "Carbolic acid",
+      "Alcohol-based hand rub",
+      "Tincture of iodine"
+    ]
+  },
+  {
+    "id": "hl-0107",
+    "category": "History of Medicine",
+    "question": "Robert Hooke, author of Micrographia (1665), coined which term after observing the boxlike structures in cork?",
+    "answer": "Cell",
+    "acceptable": [
+      "Cells"
+    ],
+    "source": "https://ucmp.berkeley.edu/history/hooke.html",
+    "origin": "generated",
+    "choices": [
+      "Cell",
+      "Tissue",
+      "Microbe",
+      "Bacterium"
+    ]
+  },
+  {
+    "id": "hl-0108",
+    "category": "History of Medicine",
+    "question": "In 1846, dentist William T. G. Morton publicly demonstrated the use of which inhaled surgical anesthetic?",
+    "answer": "Ether",
+    "acceptable": [],
+    "source": "https://en.wikipedia.org/wiki/William_T._G._Morton",
+    "origin": "generated",
+    "choices": [
+      "Ether",
+      "Chloroform",
+      "Nitrous oxide",
+      "Cocaine"
+    ]
+  },
+  {
+    "id": "hl-0109",
+    "category": "History of Medicine",
+    "question": "Wilhelm Roentgen received the first Nobel Prize in Physics, in 1901, for his 1895 discovery of",
+    "answer": "X-rays",
+    "acceptable": [
+      "Roentgen rays"
+    ],
+    "source": "https://www.nobelprize.org/prizes/physics/1901/rontgen/facts/",
+    "origin": "generated",
+    "choices": [
+      "X-rays",
+      "Radium",
+      "Penicillin",
+      "The electrocardiograph"
+    ]
+  },
+  {
+    "id": "hl-0110",
+    "category": "History of Medicine",
+    "question": "The 1923 Nobel Prize in Physiology or Medicine was awarded to Frederick Banting and John Macleod for the discovery of",
+    "answer": "Insulin",
+    "acceptable": [],
+    "source": "https://www.nobelprize.org/prizes/medicine/1923/summary/",
+    "origin": "generated",
+    "choices": [
+      "Insulin",
+      "Penicillin",
+      "Vitamin C",
+      "The tuberculosis bacterium"
+    ]
+  },
+  {
+    "id": "hl-0111",
+    "category": "History of Medicine",
+    "question": "The 1962 Nobel Prize in Physiology or Medicine was awarded to Crick, Watson, and Wilkins for discoveries concerning the molecular structure of",
+    "answer": "Nucleic acids",
+    "acceptable": [
+      "DNA"
+    ],
+    "source": "https://www.nobelprize.org/prizes/medicine/1962/summary/",
+    "origin": "generated",
+    "choices": [
+      "Nucleic acids",
+      "Proteins",
+      "Hormones",
+      "Antibodies"
+    ]
+  },
+  {
+    "id": "hl-0112",
+    "category": "History of Medicine",
+    "question": "Marie Curie, the first woman to win a Nobel Prize, discovered which two elements?",
+    "answer": "Radium and polonium",
+    "acceptable": [
+      "Polonium and radium"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Marie_Curie",
+    "origin": "generated",
+    "choices": [
+      "Radium and polonium",
+      "Uranium and thorium",
+      "Helium and neon",
+      "Iodine and bromine"
+    ]
+  },
+  {
+    "id": "hl-0113",
+    "category": "History of Medicine",
+    "question": "In 1952, anesthesiologist Virginia Apgar developed a 10-point score used to assess",
+    "answer": "The status of newborns right after birth",
+    "acceptable": [
+      "Newborns"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Virginia_Apgar",
+    "origin": "generated",
+    "choices": [
+      "The status of newborns right after birth",
+      "Level of consciousness after head injury",
+      "Pain intensity in adults",
+      "Severity of burns"
+    ]
+  },
+  {
+    "id": "hl-0114",
+    "category": "History of Medicine",
+    "question": "Lillian Wald, founder of the Henry Street Settlement in New York, coined which term?",
+    "answer": "Public health nurse",
+    "acceptable": [],
+    "source": "https://en.wikipedia.org/wiki/Lillian_Wald",
+    "origin": "generated",
+    "choices": [
+      "Public health nurse",
+      "Nurse practitioner",
+      "Registered nurse",
+      "Nurse anesthetist"
+    ]
+  },
+  {
+    "id": "hl-0115",
+    "category": "History of Medicine",
+    "question": "French barber surgeon Ambroise Pare promoted which technique in place of cauterization during amputations?",
+    "answer": "Ligature of arteries",
+    "acceptable": [
+      "Ligature",
+      "Tying off arteries"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Ambroise_Par%C3%A9",
+    "origin": "generated",
+    "choices": [
+      "Ligature of arteries",
+      "Boiling oil",
+      "Bloodletting",
+      "Trephination"
+    ]
+  },
+  {
+    "id": "hl-0116",
+    "category": "Health Care Systems",
+    "question": "Which federal health insurance program covers people 65 and older, certain younger people with disabilities, and people with End-Stage Renal Disease?",
+    "answer": "Medicare",
+    "acceptable": [],
+    "source": "https://www.healthcare.gov/glossary/medicare/",
+    "origin": "generated"
+  },
+  {
+    "id": "hl-0117",
+    "category": "Health Care Systems",
+    "question": "With benefits and program names that vary somewhat between states, which insurance program provides free or low-cost coverage to some low-income people, families and children, pregnant women, the elderly, and people with disabilities?",
+    "answer": "Medicaid",
+    "acceptable": [],
+    "source": "https://www.healthcare.gov/glossary/medicaid/",
+    "origin": "generated"
+  },
+  {
+    "id": "hl-0118",
+    "category": "Health Care Systems",
+    "question": "Which part of Medicare helps cover the cost of prescription drugs?",
+    "answer": "Part D",
+    "acceptable": [
+      "Medicare Part D",
+      "D"
+    ],
+    "source": "https://www.medicare.gov/basics/get-started-with-medicare/medicare-basics/parts-of-medicare",
+    "origin": "generated"
+  },
+  {
+    "id": "hl-0119",
+    "category": "Health Care Systems",
+    "question": "On July 30, 1965, which U.S. president signed into law the bill that led to Medicare and Medicaid?",
+    "answer": "Lyndon B. Johnson",
+    "acceptable": [
+      "Lyndon Johnson",
+      "LBJ",
+      "Johnson"
+    ],
+    "source": "https://www.cms.gov/about-cms/who-we-are/history",
+    "origin": "generated"
+  },
+  {
+    "id": "hl-0120",
+    "category": "Health Care Systems",
+    "question": "What insurance program provides low-cost coverage to children in families that earn too much to qualify for Medicaid but not enough to buy private insurance?",
+    "answer": "Children's Health Insurance Program",
+    "acceptable": [
+      "CHIP",
+      "Childrens Health Insurance Program"
+    ],
+    "source": "https://www.healthcare.gov/glossary/childrens-health-insurance-program-chip/",
+    "origin": "generated"
+  },
+  {
+    "id": "hl-0121",
+    "category": "Health Care Systems",
+    "question": "What type of health insurance plan usually limits coverage to doctors who work for or contract with it, generally won't cover out-of-network care except in an emergency, and often focuses on prevention and wellness?",
+    "answer": "Health Maintenance Organization",
+    "acceptable": [
+      "HMO"
+    ],
+    "source": "https://www.healthcare.gov/glossary/health-maintenance-organization-hmo/",
+    "origin": "generated"
+  },
+  {
+    "id": "hl-0122",
+    "category": "Health Care Systems",
+    "question": "What is the term for the amount you pay for covered health care services before your insurance plan starts to pay?",
+    "answer": "Deductible",
+    "acceptable": [],
+    "source": "https://www.healthcare.gov/glossary/deductible/",
+    "origin": "generated"
+  },
+  {
+    "id": "hl-0123",
+    "category": "Health Care Systems",
+    "question": "What is the term for the amount you pay for your health insurance every month?",
+    "answer": "Premium",
+    "acceptable": [],
+    "source": "https://www.healthcare.gov/glossary/premium/",
+    "origin": "generated"
+  },
+  {
+    "id": "hl-0124",
+    "category": "Health Care Systems",
+    "question": "What term describes the percentage of the cost of a covered health care service, such as 20 percent, that you pay after you've paid your deductible?",
+    "answer": "Coinsurance",
+    "acceptable": [
+      "Co-insurance"
+    ],
+    "source": "https://www.healthcare.gov/glossary/co-insurance/",
+    "origin": "generated"
+  },
+  {
+    "id": "hl-0125",
+    "category": "Health Care Systems",
+    "question": "Headquartered in Atlanta, Georgia, which HHS agency was founded in 1946 as the Communicable Disease Center?",
+    "answer": "Centers for Disease Control and Prevention",
+    "acceptable": [
+      "CDC",
+      "Centers for Disease Control"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Centers_for_Disease_Control_and_Prevention",
+    "origin": "generated"
+  },
+  {
+    "id": "hl-0126",
+    "category": "Health Care Systems",
+    "question": "Founded in 1887 and based in Bethesda, Maryland, which agency is the primary agency of the U.S. federal government responsible for biomedical and public health research?",
+    "answer": "National Institutes of Health",
+    "acceptable": [
+      "NIH"
+    ],
+    "source": "https://en.wikipedia.org/wiki/National_Institutes_of_Health",
+    "origin": "generated"
+  },
+  {
+    "id": "hl-0127",
+    "category": "Health Care Systems",
+    "question": "Created under the Occupational Safety and Health Act of 1970, which agency's mission is to ensure America's workers have safe and healthful working conditions?",
+    "answer": "Occupational Safety and Health Administration",
+    "acceptable": [
+      "OSHA"
+    ],
+    "source": "https://www.osha.gov/aboutosha",
+    "origin": "generated"
+  },
+  {
+    "id": "hl-0128",
+    "category": "Health Care Systems",
+    "question": "Headquartered in Geneva, Switzerland, which United Nations agency's constitution came into force on April 7, 1948?",
+    "answer": "World Health Organization",
+    "acceptable": [
+      "WHO"
+    ],
+    "source": "https://www.who.int/about/history",
+    "origin": "generated"
+  },
+  {
+    "id": "hl-0129",
+    "category": "Health Care Systems",
+    "question": "Which U.S.-based nonprofit organization accredits more than 22,000 U.S. health care organizations and programs, and is recognized by most state governments as a condition of licensure?",
+    "answer": "The Joint Commission",
+    "acceptable": [
+      "Joint Commission",
+      "TJC"
+    ],
+    "source": "https://en.wikipedia.org/wiki/The_Joint_Commission",
+    "origin": "generated"
+  },
+  {
+    "id": "hl-0130",
+    "category": "Health Care Systems",
+    "question": "Usually given to patients expected to live 6 months or less, what type of end-of-life care aims to help people who are dying have peace, comfort, and dignity?",
+    "answer": "Hospice care",
+    "acceptable": [
+      "Hospice"
+    ],
+    "source": "https://medlineplus.gov/hospicecare.html",
+    "origin": "generated"
+  },
+  {
+    "id": "hl-0131",
+    "category": "Health Care Systems",
+    "question": "Which 1986 federal law requires hospital emergency departments that accept Medicare to provide a medical screening exam to anyone seeking treatment regardless of ability to pay?",
+    "answer": "Emergency Medical Treatment and Active Labor Act",
+    "acceptable": [
+      "EMTALA"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Emergency_Medical_Treatment_and_Active_Labor_Act",
+    "origin": "generated"
+  },
+  {
+    "id": "hl-0132",
+    "category": "Health Care Systems",
+    "question": "What is the term for a physician, either an M.D. or D.O., who directly provides or coordinates a range of health care services for a patient?",
+    "answer": "Primary care physician",
+    "acceptable": [
+      "PCP",
+      "Primary care provider",
+      "Primary care doctor"
+    ],
+    "source": "https://www.healthcare.gov/glossary/primary-care-physician/",
+    "origin": "generated"
+  },
+  {
+    "id": "hl-0133",
+    "category": "Health Care Systems",
+    "question": "Medicare Part A is also known as",
+    "answer": "Hospital insurance",
+    "acceptable": [],
+    "source": "https://www.medicare.gov/basics/get-started-with-medicare/medicare-basics/parts-of-medicare",
+    "origin": "generated",
+    "choices": [
+      "Hospital insurance",
+      "Medical insurance",
+      "Drug coverage",
+      "Medicare Advantage"
+    ]
+  },
+  {
+    "id": "hl-0134",
+    "category": "Health Care Systems",
+    "question": "Medicare Advantage, which provides benefits through a private health plan that Medicare approved, is also known as",
+    "answer": "Part C",
+    "acceptable": [
+      "Medicare Part C"
+    ],
+    "source": "https://www.medicare.gov/basics/get-started-with-medicare/medicare-basics/parts-of-medicare",
+    "origin": "generated",
+    "choices": [
+      "Part C",
+      "Part A",
+      "Part B",
+      "Part D"
+    ]
+  },
+  {
+    "id": "hl-0135",
+    "category": "Health Care Systems",
+    "question": "A plan that contracts with providers to create a network, so you pay less for in-network providers but can still use out-of-network providers at additional cost, is a(n)",
+    "answer": "PPO",
+    "acceptable": [
+      "Preferred Provider Organization"
+    ],
+    "source": "https://www.healthcare.gov/glossary/preferred-provider-organization-ppo/",
+    "origin": "generated",
+    "choices": [
+      "PPO",
+      "HMO",
+      "EPO",
+      "CHIP"
+    ]
+  },
+  {
+    "id": "hl-0136",
+    "category": "Health Care Systems",
+    "question": "A fixed amount, such as $20, that you pay for a covered health care service after you've paid your deductible is called a",
+    "answer": "Copayment",
+    "acceptable": [
+      "Copay",
+      "Co-payment"
+    ],
+    "source": "https://www.healthcare.gov/glossary/co-payment/",
+    "origin": "generated",
+    "choices": [
+      "Copayment",
+      "Coinsurance",
+      "Premium",
+      "Deductible"
+    ]
+  },
+  {
+    "id": "hl-0137",
+    "category": "Health Care Systems",
+    "question": "The health care reform law known as the Affordable Care Act was enacted in",
+    "answer": "2010",
+    "acceptable": [
+      "March 2010"
+    ],
+    "source": "https://www.healthcare.gov/glossary/affordable-care-act/",
+    "origin": "generated",
+    "choices": [
+      "2010",
+      "1965",
+      "1996",
+      "2003"
+    ]
+  },
+  {
+    "id": "hl-0138",
+    "category": "Health Care Systems",
+    "question": "Which federal agency is responsible for ensuring the safety, efficacy, and security of human and veterinary drugs, biological products, and medical devices?",
+    "answer": "FDA",
+    "acceptable": [
+      "Food and Drug Administration"
+    ],
+    "source": "https://www.fda.gov/about-fda/what-we-do",
+    "origin": "generated",
+    "choices": [
+      "FDA",
+      "CDC",
+      "NIH",
+      "OSHA"
+    ]
+  },
+  {
+    "id": "hl-0139",
+    "category": "Health Care Systems",
+    "question": "Which federal agency provides health coverage to more than 160 million people through Medicare, Medicaid, CHIP, and the Health Insurance Marketplace?",
+    "answer": "CMS",
+    "acceptable": [
+      "Centers for Medicare & Medicaid Services",
+      "Centers for Medicare and Medicaid Services"
+    ],
+    "source": "https://www.cms.gov/about-cms",
+    "origin": "generated",
+    "choices": [
+      "CMS",
+      "CDC",
+      "FDA",
+      "NIH"
+    ]
+  },
+  {
+    "id": "hl-0140",
+    "category": "Health Care Systems",
+    "question": "Treatment of the discomfort, symptoms, and stress of serious illness that may be received at any stage of an illness is called",
+    "answer": "Palliative care",
+    "acceptable": [],
+    "source": "https://medlineplus.gov/palliativecare.html",
+    "origin": "generated",
+    "choices": [
+      "Palliative care",
+      "Hospice care",
+      "Respite care",
+      "Custodial care"
+    ]
+  },
+  {
+    "id": "hl-0141",
+    "category": "Health Careers",
+    "question": "Which health care workers draw blood for tests, transfusions, research, or blood donations?",
+    "answer": "Phlebotomists",
+    "acceptable": [
+      "Phlebotomist",
+      "Phlebotomy technician"
+    ],
+    "source": "https://www.bls.gov/ooh/healthcare/phlebotomists.htm",
+    "origin": "generated"
+  },
+  {
+    "id": "hl-0142",
+    "category": "Health Careers",
+    "question": "Which professionals, who typically need an Au.D. degree, diagnose, manage, and treat patients who have hearing, balance, or related problems?",
+    "answer": "Audiologists",
+    "acceptable": [
+      "Audiologist"
+    ],
+    "source": "https://www.bls.gov/ooh/healthcare/audiologists.htm",
+    "origin": "generated"
+  },
+  {
+    "id": "hl-0143",
+    "category": "Health Careers",
+    "question": "Which doctors, who earn a DPM degree and complete a 3-year residency, provide medical and surgical care for people with foot, ankle, and lower leg problems?",
+    "answer": "Podiatrists",
+    "acceptable": [
+      "Podiatrist"
+    ],
+    "source": "https://www.bls.gov/ooh/healthcare/podiatrists.htm",
+    "origin": "generated"
+  },
+  {
+    "id": "hl-0144",
+    "category": "Health Careers",
+    "question": "Which health professionals care for patients who have trouble breathing, for example because of a chronic condition such as asthma?",
+    "answer": "Respiratory therapists",
+    "acceptable": [
+      "Respiratory therapist",
+      "RT"
+    ],
+    "source": "https://www.bls.gov/ooh/healthcare/respiratory-therapists.htm",
+    "origin": "generated"
+  },
+  {
+    "id": "hl-0145",
+    "category": "Health Careers",
+    "question": "Which professionals evaluate and treat people with injuries, illnesses, or disabilities to help them with vocational, daily living, and other skills that promote independence?",
+    "answer": "Occupational therapists",
+    "acceptable": [
+      "Occupational therapist",
+      "OT"
+    ],
+    "source": "https://www.bls.gov/ooh/healthcare/occupational-therapists.htm",
+    "origin": "generated"
+  },
+  {
+    "id": "hl-0146",
+    "category": "Health Careers",
+    "question": "Which professionals, who need a Doctor of Physical Therapy degree, help injured or ill people improve movement and manage pain?",
+    "answer": "Physical therapists",
+    "acceptable": [
+      "Physical therapist",
+      "PT"
+    ],
+    "source": "https://www.bls.gov/ooh/healthcare/physical-therapists.htm",
+    "origin": "generated"
+  },
+  {
+    "id": "hl-0147",
+    "category": "Health Careers",
+    "question": "Which professionals operate ultrasound equipment to create images of the inside of the body?",
+    "answer": "Diagnostic medical sonographers",
+    "acceptable": [
+      "Sonographers",
+      "Sonographer",
+      "Diagnostic medical sonographer",
+      "Ultrasound technician",
+      "Ultrasound technologist"
+    ],
+    "source": "https://www.bls.gov/ooh/healthcare/diagnostic-medical-sonographers.htm",
+    "origin": "generated"
+  },
+  {
+    "id": "hl-0148",
+    "category": "Health Careers",
+    "question": "Which health professionals measure, design, fit, and adapt artificial limbs for patients who have disabling conditions?",
+    "answer": "Prosthetists",
+    "acceptable": [
+      "Prosthetist",
+      "Orthotists and prosthetists"
+    ],
+    "source": "https://www.bls.gov/ooh/healthcare/orthotists-and-prosthetists.htm",
+    "origin": "generated"
+  },
+  {
+    "id": "hl-0149",
+    "category": "Health Careers",
+    "question": "Which professionals assess clients' risk for a variety of inherited conditions, such as birth defects?",
+    "answer": "Genetic counselors",
+    "acceptable": [
+      "Genetic counselor"
+    ],
+    "source": "https://www.bls.gov/ooh/healthcare/genetic-counselors.htm",
+    "origin": "generated"
+  },
+  {
+    "id": "hl-0150",
+    "category": "Health Careers",
+    "question": "Which public health workers investigate patterns and causes of disease and injury?",
+    "answer": "Epidemiologists",
+    "acceptable": [
+      "Epidemiologist"
+    ],
+    "source": "https://www.bls.gov/ooh/life-physical-and-social-science/epidemiologists.htm",
+    "origin": "generated"
+  },
+  {
+    "id": "hl-0151",
+    "category": "Health Careers",
+    "question": "Which professionals assess and treat people who have communication disorders?",
+    "answer": "Speech-language pathologists",
+    "acceptable": [
+      "Speech-language pathologist",
+      "Speech language pathologists",
+      "Speech therapists",
+      "SLP"
+    ],
+    "source": "https://www.bls.gov/ooh/healthcare/speech-language-pathologists.htm",
+    "origin": "generated"
+  },
+  {
+    "id": "hl-0152",
+    "category": "Health Careers",
+    "question": "Which technologists prepare and administer radioactive drugs for imaging or treatment?",
+    "answer": "Nuclear medicine technologists",
+    "acceptable": [
+      "Nuclear medicine technologist"
+    ],
+    "source": "https://www.bls.gov/ooh/healthcare/nuclear-medicine-technologists.htm",
+    "origin": "generated"
+  },
+  {
+    "id": "hl-0153",
+    "category": "Health Careers",
+    "question": "Which health workers fit customers for eyeglasses and contact lenses and help them select frames and lenses?",
+    "answer": "Opticians",
+    "acceptable": [
+      "Optician",
+      "Dispensing opticians"
+    ],
+    "source": "https://www.bls.gov/ooh/healthcare/opticians-dispensing.htm",
+    "origin": "generated"
+  },
+  {
+    "id": "hl-0154",
+    "category": "Health Careers",
+    "question": "Which professionals examine patients for signs of oral diseases such as gingivitis and provide preventive care, including oral hygiene?",
+    "answer": "Dental hygienists",
+    "acceptable": [
+      "Dental hygienist",
+      "RDH"
+    ],
+    "source": "https://www.bls.gov/ooh/healthcare/dental-hygienists.htm",
+    "origin": "generated"
+  },
+  {
+    "id": "hl-0155",
+    "category": "Health Careers",
+    "question": "Which professionals plan, direct, and coordinate recreation-based medical treatment programs for people with disabilities, injuries, or illnesses?",
+    "answer": "Recreational therapists",
+    "acceptable": [
+      "Recreational therapist",
+      "Recreation therapists"
+    ],
+    "source": "https://www.bls.gov/ooh/healthcare/recreational-therapists.htm",
+    "origin": "generated"
+  },
+  {
+    "id": "hl-0156",
+    "category": "Health Careers",
+    "question": "Physicians may hold an M.D. degree or a D.O. degree. What does D.O. stand for?",
+    "answer": "Doctor of Osteopathic Medicine",
+    "acceptable": [
+      "Doctor of Osteopathy"
+    ],
+    "source": "https://www.bls.gov/ooh/healthcare/physicians-and-surgeons.htm",
+    "origin": "generated"
+  },
+  {
+    "id": "hl-0157",
+    "category": "Health Careers",
+    "question": "Pharmacists typically need which degree?",
+    "answer": "Pharm.D.",
+    "acceptable": [
+      "Doctor of Pharmacy",
+      "PharmD"
+    ],
+    "source": "https://www.bls.gov/ooh/healthcare/pharmacists.htm",
+    "origin": "generated",
+    "choices": [
+      "Pharm.D.",
+      "D.P.M.",
+      "O.D.",
+      "Au.D."
+    ]
+  },
+  {
+    "id": "hl-0158",
+    "category": "Health Careers",
+    "question": "Chiropractors assess, treat, and care for patients primarily by",
+    "answer": "Manipulating the spine and musculoskeletal system",
+    "acceptable": [],
+    "source": "https://www.bls.gov/ooh/healthcare/chiropractors.htm",
+    "origin": "generated",
+    "choices": [
+      "Manipulating the spine and musculoskeletal system",
+      "Prescribing corrective lenses",
+      "Administering radiation doses",
+      "Performing dental cleanings"
+    ]
+  },
+  {
+    "id": "hl-0159",
+    "category": "Health Careers",
+    "question": "Licensed practical nurses must complete a state-approved educational program that typically takes about",
+    "answer": "1 year",
+    "acceptable": [
+      "One year"
+    ],
+    "source": "https://www.bls.gov/ooh/healthcare/licensed-practical-and-licensed-vocational-nurses.htm",
+    "origin": "generated",
+    "choices": [
+      "1 year",
+      "4 years",
+      "6 months",
+      "2 years"
+    ]
+  },
+  {
+    "id": "hl-0160",
+    "category": "Health Careers",
+    "question": "Which professionals examine, diagnose, and treat patients under the supervision of a physician?",
+    "answer": "Physician assistants",
+    "acceptable": [
+      "PA",
+      "Physician assistant"
+    ],
+    "source": "https://www.bls.gov/ooh/healthcare/physician-assistants.htm",
+    "origin": "generated",
+    "choices": [
+      "Physician assistants",
+      "Medical assistants",
+      "Nursing assistants",
+      "Pharmacy technicians"
+    ]
+  },
+  {
+    "id": "hl-0161",
+    "category": "Health Careers",
+    "question": "Which professionals diagnose, manage, and treat conditions of the eye and visual system, including examining eyes and prescribing corrective lenses, and typically hold an O.D. degree?",
+    "answer": "Optometrists",
+    "acceptable": [
+      "Optometrist"
+    ],
+    "source": "https://www.bls.gov/ooh/healthcare/optometrists.htm",
+    "origin": "generated",
+    "choices": [
+      "Optometrists",
+      "Opticians",
+      "Ophthalmic technicians",
+      "Audiologists"
+    ]
+  },
+  {
+    "id": "hl-0162",
+    "category": "Health Careers",
+    "question": "Which workers administer doses of radiation to patients who have cancer or other serious diseases?",
+    "answer": "Radiation therapists",
+    "acceptable": [
+      "Radiation therapist"
+    ],
+    "source": "https://www.bls.gov/ooh/healthcare/radiation-therapists.htm",
+    "origin": "generated",
+    "choices": [
+      "Radiation therapists",
+      "Radiologic technologists",
+      "Diagnostic medical sonographers",
+      "Cardiovascular technologists"
+    ]
+  },
+  {
+    "id": "hl-0163",
+    "category": "Health Careers",
+    "question": "Which workers complete both administrative and clinical tasks, such as scheduling appointments and taking patients' vital signs?",
+    "answer": "Medical assistants",
+    "acceptable": [
+      "Medical assistant"
+    ],
+    "source": "https://www.bls.gov/ooh/healthcare/medical-assistants.htm",
+    "origin": "generated",
+    "choices": [
+      "Medical assistants",
+      "Medical records specialists",
+      "Physician assistants",
+      "Phlebotomists"
+    ]
+  },
+  {
+    "id": "hl-0164",
+    "category": "Health Careers",
+    "question": "Medical records specialists are primarily responsible for",
+    "answer": "Compiling, processing, and maintaining patient files",
+    "acceptable": [],
+    "source": "https://www.bls.gov/ooh/healthcare/medical-records-and-health-information-technicians.htm",
+    "origin": "generated",
+    "choices": [
+      "Compiling, processing, and maintaining patient files",
+      "Drawing blood for laboratory tests",
+      "Dispensing prescription medications",
+      "Operating MRI scanners"
+    ]
+  },
+  {
+    "id": "hl-0165",
+    "category": "Health Careers",
+    "question": "Athletic trainers specialize in preventing, diagnosing, and treating",
+    "answer": "Muscle and bone injuries and illnesses",
+    "acceptable": [],
+    "source": "https://www.bls.gov/ooh/healthcare/athletic-trainers.htm",
+    "origin": "generated",
+    "choices": [
+      "Muscle and bone injuries and illnesses",
+      "Communication disorders",
+      "Hearing and balance problems",
+      "Diseases of the eye"
+    ]
+  },
+  {
+    "id": "hl-0166",
+    "category": "Legal & Ethical",
+    "question": "What legal term describes the failure to behave with the level of care that a reasonable person would have exercised under the same circumstances?",
+    "answer": "Negligence",
+    "acceptable": [],
+    "source": "https://www.law.cornell.edu/wex/negligence",
+    "origin": "generated"
+  },
+  {
+    "id": "hl-0167",
+    "category": "Legal & Ethical",
+    "question": "Also called professional negligence, what tort is committed when a professional, such as a doctor, breaches their duty to follow generally accepted professional standards?",
+    "answer": "Malpractice",
+    "acceptable": [
+      "Medical malpractice"
+    ],
+    "source": "https://www.law.cornell.edu/wex/malpractice",
+    "origin": "generated"
+  },
+  {
+    "id": "hl-0168",
+    "category": "Legal & Ethical",
+    "question": "What is the term for the intentional infliction of harmful or offensive physical contact with another person without consent, such as performing a procedure a patient has refused?",
+    "answer": "Battery",
+    "acceptable": [],
+    "source": "https://www.law.cornell.edu/wex/battery",
+    "origin": "generated"
+  },
+  {
+    "id": "hl-0169",
+    "category": "Legal & Ethical",
+    "question": "What term describes an intentional act that puts another person in reasonable apprehension of imminent harmful or offensive contact, even though no physical injury is required?",
+    "answer": "Assault",
+    "acceptable": [],
+    "source": "https://www.law.cornell.edu/wex/assault",
+    "origin": "generated"
+  },
+  {
+    "id": "hl-0170",
+    "category": "Legal & Ethical",
+    "question": "What type of defamation is a false statement, usually made orally, that damages another person's reputation?",
+    "answer": "Slander",
+    "acceptable": [],
+    "source": "https://www.law.cornell.edu/wex/slander",
+    "origin": "generated"
+  },
+  {
+    "id": "hl-0171",
+    "category": "Legal & Ethical",
+    "question": "What tort or crime occurs when one person intentionally restrains another within a bounded area without consent or legal authority, such as restraining a patient without a valid order?",
+    "answer": "False imprisonment",
+    "acceptable": [],
+    "source": "https://www.law.cornell.edu/wex/false_imprisonment",
+    "origin": "generated"
+  },
+  {
+    "id": "hl-0172",
+    "category": "Legal & Ethical",
+    "question": "What Latin phrase meaning 'the thing speaks for itself' allows a plaintiff to create a presumption of negligence when harm would not ordinarily occur without negligence?",
+    "answer": "Res ipsa loquitur",
+    "acceptable": [],
+    "source": "https://www.law.cornell.edu/wex/res_ipsa_loquitur",
+    "origin": "generated"
+  },
+  {
+    "id": "hl-0173",
+    "category": "Legal & Ethical",
+    "question": "What legal doctrine holds an employer legally responsible for the wrongful acts of an employee if those acts occur within the scope of employment?",
+    "answer": "Respondeat superior",
+    "acceptable": [],
+    "source": "https://www.law.cornell.edu/wex/respondeat_superior",
+    "origin": "generated"
+  },
+  {
+    "id": "hl-0174",
+    "category": "Legal & Ethical",
+    "question": "Latin for 'you shall bring with you,' what type of subpoena requires a witness to produce documents, books, or records, such as medical records, for a legal proceeding?",
+    "answer": "Subpoena duces tecum",
+    "acceptable": [
+      "Duces tecum"
+    ],
+    "source": "https://www.law.cornell.edu/wex/subpoena_duces_tecum",
+    "origin": "generated"
+  },
+  {
+    "id": "hl-0175",
+    "category": "Legal & Ethical",
+    "question": "What type of advance directive lists a person's wishes about medical treatment, such as which life-sustaining measures may be used, in the event the person cannot give informed consent?",
+    "answer": "Living will",
+    "acceptable": [],
+    "source": "https://www.law.cornell.edu/wex/living_will",
+    "origin": "generated"
+  },
+  {
+    "id": "hl-0176",
+    "category": "Legal & Ethical",
+    "question": "What medical order written by a health care provider instructs other providers not to perform CPR if a patient's breathing or heartbeat stops?",
+    "answer": "Do-not-resuscitate order",
+    "acceptable": [
+      "DNR",
+      "DNR order",
+      "Do not resuscitate",
+      "Do-not-resuscitate"
+    ],
+    "source": "https://medlineplus.gov/ency/patientinstructions/000473.htm",
+    "origin": "generated"
+  },
+  {
+    "id": "hl-0177",
+    "category": "Legal & Ethical",
+    "question": "Enacted in 1996, which federal law establishes standards protecting sensitive health information from disclosure without the patient's consent?",
+    "answer": "HIPAA",
+    "acceptable": [
+      "Health Insurance Portability and Accountability Act",
+      "Health Insurance Portability and Accountability Act of 1996"
+    ],
+    "source": "https://www.cdc.gov/phlp/php/resources/health-insurance-portability-and-accountability-act-of-1996-hipaa.html",
+    "origin": "generated"
+  },
+  {
+    "id": "hl-0178",
+    "category": "Legal & Ethical",
+    "question": "Under the HIPAA Privacy Rule, health plans, health care clearinghouses, and health care providers who transmit health information electronically are collectively called what?",
+    "answer": "Covered entities",
+    "acceptable": [
+      "Covered entity"
+    ],
+    "source": "https://www.cdc.gov/phlp/php/resources/health-insurance-portability-and-accountability-act-of-1996-hipaa.html",
+    "origin": "generated"
+  },
+  {
+    "id": "hl-0179",
+    "category": "Legal & Ethical",
+    "question": "Effective December 1, 1991, which federal law requires hospitals, nursing homes, hospices, and HMOs to give adult patients information about advance directives upon admission?",
+    "answer": "Patient Self-Determination Act",
+    "acceptable": [
+      "PSDA"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Patient_Self-Determination_Act",
+    "origin": "generated"
+  },
+  {
+    "id": "hl-0180",
+    "category": "Legal & Ethical",
+    "question": "What laws offer legal protection to people who give reasonable assistance to those who are injured, ill, or in peril, to reduce bystanders' fear of being sued?",
+    "answer": "Good Samaritan laws",
+    "acceptable": [
+      "Good Samaritan law",
+      "Good Samaritan"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Good_Samaritan_law",
+    "origin": "generated"
+  },
+  {
+    "id": "hl-0181",
+    "category": "Legal & Ethical",
+    "question": "Which principle of medical ethics, embodied by the phrase 'first, do no harm,' means not being the cause of harm?",
+    "answer": "Non-maleficence",
+    "acceptable": [
+      "Nonmaleficence",
+      "Primum non nocere"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Medical_ethics",
+    "origin": "generated"
+  },
+  {
+    "id": "hl-0182",
+    "category": "Legal & Ethical",
+    "question": "From Greek words meaning 'self' and 'rule,' which principle of medical ethics recognizes an individual's right to self-determination in making decisions about their own care?",
+    "answer": "Autonomy",
+    "acceptable": [
+      "Patient autonomy",
+      "Respect for autonomy"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Medical_ethics",
+    "origin": "generated"
+  },
+  {
+    "id": "hl-0183",
+    "category": "Legal & Ethical",
+    "question": "The American Hospital Association replaced its Patients' Bill of Rights with what plain-language brochure that informs patients what to expect during a hospital stay?",
+    "answer": "The Patient Care Partnership",
+    "acceptable": [
+      "Patient Care Partnership"
+    ],
+    "source": "https://www.aha.org/other-resources/patient-care-partnership",
+    "origin": "generated"
+  },
+  {
+    "id": "hl-0184",
+    "category": "Legal & Ethical",
+    "question": "By law, health care providers must explain your health condition and treatment choices to you so you can help decide what care you receive. What is this called?",
+    "answer": "Informed consent",
+    "acceptable": [],
+    "source": "https://medlineplus.gov/ency/patientinstructions/000445.htm",
+    "origin": "generated"
+  },
+  {
+    "id": "hl-0185",
+    "category": "Legal & Ethical",
+    "question": "A health care worker who posts false, damaging written statements about a coworker on social media could be accused of",
+    "answer": "Libel",
+    "acceptable": [],
+    "source": "https://www.law.cornell.edu/wex/libel",
+    "origin": "generated",
+    "choices": [
+      "Libel",
+      "Slander",
+      "Assault",
+      "Battery"
+    ]
+  },
+  {
+    "id": "hl-0186",
+    "category": "Legal & Ethical",
+    "question": "Which document lets you name a person to make medical decisions for you when you are unable to make them yourself?",
+    "answer": "Durable power of attorney for health care",
+    "acceptable": [
+      "Health care power of attorney",
+      "Health care proxy"
+    ],
+    "source": "https://medlineplus.gov/advancedirectives.html",
+    "origin": "generated",
+    "choices": [
+      "Durable power of attorney for health care",
+      "Living will",
+      "Do-not-resuscitate order",
+      "Informed consent form"
+    ]
+  },
+  {
+    "id": "hl-0187",
+    "category": "Legal & Ethical",
+    "question": "A law that bars legal claims after a certain period of time has passed following an injury is called a",
+    "answer": "Statute of limitations",
+    "acceptable": [],
+    "source": "https://www.law.cornell.edu/wex/statute_of_limitations",
+    "origin": "generated",
+    "choices": [
+      "Statute of limitations",
+      "Res ipsa loquitur",
+      "Respondeat superior",
+      "Subpoena duces tecum"
+    ]
+  },
+  {
+    "id": "hl-0188",
+    "category": "Legal & Ethical",
+    "question": "All of the following are basic ethical principles identified in the Belmont Report EXCEPT",
+    "answer": "Fidelity",
+    "acceptable": [],
+    "source": "https://en.wikipedia.org/wiki/Belmont_Report",
+    "origin": "generated",
+    "choices": [
+      "Fidelity",
+      "Respect for persons",
+      "Beneficence",
+      "Justice"
+    ]
+  },
+  {
+    "id": "hl-0189",
+    "category": "Legal & Ethical",
+    "question": "In medical ethics, beneficence refers to",
+    "answer": "Actions that promote the well-being of others",
+    "acceptable": [],
+    "source": "https://en.wikipedia.org/wiki/Medical_ethics",
+    "origin": "generated",
+    "choices": [
+      "Actions that promote the well-being of others",
+      "Avoiding being the cause of harm",
+      "Fair distribution of scarce health resources",
+      "A patient's right to self-determination"
+    ]
+  },
+  {
+    "id": "hl-0190",
+    "category": "Legal & Ethical",
+    "question": "The U.S. Public Health Service Untreated Syphilis Study at Tuskegee, conducted between 1932 and 1972, is infamous because researchers",
+    "answer": "Did not collect informed consent from participants",
+    "acceptable": [],
+    "source": "https://www.cdc.gov/tuskegee/about/index.html",
+    "origin": "generated",
+    "choices": [
+      "Did not collect informed consent from participants",
+      "Tested the first polio vaccine on children",
+      "Performed the first human heart transplant",
+      "Released patient records to newspapers"
+    ]
+  },
+  {
+    "id": "hl-0191",
+    "category": "Legal & Ethical",
+    "question": "Which HIPAA rule protects all individually identifiable health information that a covered entity creates, receives, maintains, or transmits in electronic form?",
+    "answer": "Security Rule",
+    "acceptable": [
+      "HIPAA Security Rule"
+    ],
+    "source": "https://www.cdc.gov/phlp/php/resources/health-insurance-portability-and-accountability-act-of-1996-hipaa.html",
+    "origin": "generated",
+    "choices": [
+      "Security Rule",
+      "Privacy Rule",
+      "Breach Notification Rule",
+      "Enforcement Rule"
+    ]
+  },
+  {
+    "id": "hl-0192",
+    "category": "Legal & Ethical",
+    "question": "Euthanasia differs from assisted suicide because in euthanasia",
+    "answer": "The physician administers the lethal drug",
+    "acceptable": [],
+    "source": "https://www.law.cornell.edu/wex/euthanasia",
+    "origin": "generated",
+    "choices": [
+      "The physician administers the lethal drug",
+      "The patient self-administers the medication",
+      "No physician is involved",
+      "Only comfort care is provided"
+    ]
+  },
+  {
+    "id": "hl-0193",
+    "category": "Legal & Ethical",
+    "question": "Which 2008 federal law protects individuals from genetic discrimination in employment and health insurance?",
+    "answer": "GINA",
+    "acceptable": [
+      "Genetic Information Nondiscrimination Act"
+    ],
+    "source": "https://www.law.cornell.edu/wex/genetic_information_nondiscrimination_act_%28gina%29",
+    "origin": "generated",
+    "choices": [
+      "GINA",
+      "HIPAA",
+      "PSDA",
+      "EMTALA"
+    ]
+  },
+  {
+    "id": "hl-0194",
+    "category": "Legal & Ethical",
+    "question": "Confidential exchanges between a patient and doctor that legally cannot be made public without the communicator's consent, except in rare circumstances, are called",
+    "answer": "Privileged communications",
+    "acceptable": [
+      "Privileged communication"
+    ],
+    "source": "https://www.law.cornell.edu/wex/privileged_communication",
+    "origin": "generated",
+    "choices": [
+      "Privileged communications",
+      "Implied contracts",
+      "Invasions of privacy",
+      "Expressed contracts"
+    ]
+  },
+  {
+    "id": "hl-0195",
+    "category": "Legal & Ethical",
+    "question": "A contract that has no explicitly stated terms but is found to exist based on the conduct of the parties, such as a patient holding out an arm for an injection, is a(n)",
+    "answer": "Implied contract",
+    "acceptable": [],
+    "source": "https://www.law.cornell.edu/wex/implied_contract",
+    "origin": "generated",
+    "choices": [
+      "Implied contract",
+      "Express contract",
+      "Void contract",
+      "Written contract"
+    ]
+  },
+  {
+    "id": "hl-0196",
+    "category": "Nutrition",
+    "question": "Causing general weakness, anemia, gum disease, poor wound healing, and skin hemorrhages, scurvy results from a severe lack of which vitamin?",
+    "answer": "Vitamin C",
+    "acceptable": [
+      "Ascorbic acid",
+      "C"
+    ],
+    "source": "https://medlineplus.gov/ency/article/000355.htm",
+    "origin": "generated"
+  },
+  {
+    "id": "hl-0197",
+    "category": "Nutrition",
+    "question": "Beriberi, which has wet and dry forms, occurs when the body does not have enough of which vitamin?",
+    "answer": "Thiamine",
+    "acceptable": [
+      "Vitamin B1",
+      "B1",
+      "Thiamin"
+    ],
+    "source": "https://medlineplus.gov/ency/article/000339.htm",
+    "origin": "generated"
+  },
+  {
+    "id": "hl-0198",
+    "category": "Nutrition",
+    "question": "Pellagra occurs when a person does not get enough of the amino acid tryptophan or which B complex vitamin?",
+    "answer": "Niacin",
+    "acceptable": [
+      "Vitamin B3",
+      "B3",
+      "Nicotinic acid"
+    ],
+    "source": "https://medlineplus.gov/ency/article/000342.htm",
+    "origin": "generated"
+  },
+  {
+    "id": "hl-0199",
+    "category": "Nutrition",
+    "question": "Occurring in children before bone growth is complete, what disorder causes softening and weakening of the bones due to a lack of vitamin D, calcium, or phosphate?",
+    "answer": "Rickets",
+    "acceptable": [],
+    "source": "https://medlineplus.gov/ency/article/000344.htm",
+    "origin": "generated"
+  },
+  {
+    "id": "hl-0200",
+    "category": "Nutrition",
+    "question": "Kwashiorkor is a form of malnutrition that occurs when there is not enough of which nutrient in the diet?",
+    "answer": "Protein",
+    "acceptable": [],
+    "source": "https://medlineplus.gov/ency/article/001604.htm",
+    "origin": "generated"
+  },
+  {
+    "id": "hl-0201",
+    "category": "Nutrition",
+    "question": "Iodine deficiency is the most common cause of what enlargement of the thyroid gland?",
+    "answer": "Goiter",
+    "acceptable": [
+      "Goitre"
+    ],
+    "source": "https://medlineplus.gov/ency/article/001178.htm",
+    "origin": "generated"
+  },
+  {
+    "id": "hl-0202",
+    "category": "Nutrition",
+    "question": "Known as the clotting vitamin, which fat-soluble vitamin does the body need to make clotting factors in the liver?",
+    "answer": "Vitamin K",
+    "acceptable": [
+      "K"
+    ],
+    "source": "https://medlineplus.gov/ency/article/002407.htm",
+    "origin": "generated"
+  },
+  {
+    "id": "hl-0203",
+    "category": "Nutrition",
+    "question": "Often called the 'sunshine' vitamin, which vitamin does the body make when the skin is directly exposed to the sun?",
+    "answer": "Vitamin D",
+    "acceptable": [
+      "D"
+    ],
+    "source": "https://medlineplus.gov/ency/article/002405.htm",
+    "origin": "generated"
+  },
+  {
+    "id": "hl-0204",
+    "category": "Nutrition",
+    "question": "Taking the right amount of which B vitamin before and during pregnancy helps prevent neural tube defects such as spina bifida?",
+    "answer": "Folic acid",
+    "acceptable": [
+      "Folate",
+      "Vitamin B9",
+      "B9"
+    ],
+    "source": "https://medlineplus.gov/ency/article/002408.htm",
+    "origin": "generated"
+  },
+  {
+    "id": "hl-0205",
+    "category": "Nutrition",
+    "question": "Naturally found in animal foods such as fish, meat, eggs, and milk but not in plant foods unless fortified, which vitamin cannot be absorbed by people with pernicious anemia?",
+    "answer": "Vitamin B12",
+    "acceptable": [
+      "B12",
+      "Cobalamin",
+      "Cyanocobalamin"
+    ],
+    "source": "https://medlineplus.gov/ency/article/002403.htm",
+    "origin": "generated"
+  },
+  {
+    "id": "hl-0206",
+    "category": "Nutrition",
+    "question": "Which essential mineral, found in every cell of the body, is needed to make hemoglobin?",
+    "answer": "Iron",
+    "acceptable": [
+      "Fe"
+    ],
+    "source": "https://medlineplus.gov/ency/article/002422.htm",
+    "origin": "generated"
+  },
+  {
+    "id": "hl-0207",
+    "category": "Nutrition",
+    "question": "How many calories does one gram of fat supply?",
+    "answer": "9",
+    "acceptable": [
+      "Nine",
+      "9 calories",
+      "9 kcal"
+    ],
+    "source": "https://medlineplus.gov/ency/patientinstructions/000104.htm",
+    "origin": "generated"
+  },
+  {
+    "id": "hl-0208",
+    "category": "Nutrition",
+    "question": "How many calories does one gram of protein supply?",
+    "answer": "4",
+    "acceptable": [
+      "Four",
+      "4 calories",
+      "4 kcal"
+    ],
+    "source": "https://medlineplus.gov/ency/article/002467.htm",
+    "origin": "generated"
+  },
+  {
+    "id": "hl-0209",
+    "category": "Nutrition",
+    "question": "Recommended by the National Heart, Lung, and Blood Institute, what does the acronym DASH stand for in the DASH diet?",
+    "answer": "Dietary Approaches to Stop Hypertension",
+    "acceptable": [],
+    "source": "https://medlineplus.gov/ency/patientinstructions/000770.htm",
+    "origin": "generated"
+  },
+  {
+    "id": "hl-0210",
+    "category": "Nutrition",
+    "question": "Often ordered right before a medical test, procedure, or certain surgeries, what diet allows only foods and fluids you can see through, such as broth, gelatin, and juices without pulp?",
+    "answer": "Clear liquid diet",
+    "acceptable": [
+      "Clear liquid",
+      "Clear liquids",
+      "Clear fluid diet"
+    ],
+    "source": "https://medlineplus.gov/ency/patientinstructions/000205.htm",
+    "origin": "generated"
+  },
+  {
+    "id": "hl-0211",
+    "category": "Nutrition",
+    "question": "Reversible night blindness and the corneal damage called xerophthalmia can result from a deficiency of which vitamin?",
+    "answer": "Vitamin A",
+    "acceptable": [
+      "A",
+      "Retinol"
+    ],
+    "source": "https://medlineplus.gov/ency/article/002400.htm",
+    "origin": "generated"
+  },
+  {
+    "id": "hl-0212",
+    "category": "Nutrition",
+    "question": "Needed for blood clotting and nerve signaling, which mineral, when maintained at a proper level over a lifetime, helps prevent osteoporosis?",
+    "answer": "Calcium",
+    "acceptable": [
+      "Ca"
+    ],
+    "source": "https://medlineplus.gov/ency/article/002412.htm",
+    "origin": "generated"
+  },
+  {
+    "id": "hl-0213",
+    "category": "Nutrition",
+    "question": "Found in oat bran, barley, beans, and lentils, what type of fiber attracts water and turns to gel during digestion, slowing digestion?",
+    "answer": "Soluble fiber",
+    "acceptable": [
+      "Soluble"
+    ],
+    "source": "https://medlineplus.gov/ency/article/002136.htm",
+    "origin": "generated"
+  },
+  {
+    "id": "hl-0214",
+    "category": "Nutrition",
+    "question": "On June 2, 2011, the USDA's MyPlate food guide replaced what earlier food guide?",
+    "answer": "MyPyramid",
+    "acceptable": [
+      "My Pyramid"
+    ],
+    "source": "https://en.wikipedia.org/wiki/MyPlate",
+    "origin": "generated"
+  },
+  {
+    "id": "hl-0215",
+    "category": "Nutrition",
+    "question": "Which of the following is NOT a fat-soluble vitamin?",
+    "answer": "Vitamin C",
+    "acceptable": [
+      "C"
+    ],
+    "source": "https://medlineplus.gov/ency/article/002399.htm",
+    "origin": "generated",
+    "choices": [
+      "Vitamin A",
+      "Vitamin D",
+      "Vitamin C",
+      "Vitamin K"
+    ]
+  },
+  {
+    "id": "hl-0216",
+    "category": "Nutrition",
+    "question": "Which nutrient supplies the most calories per gram?",
+    "answer": "Fat",
+    "acceptable": [],
+    "source": "https://medlineplus.gov/ency/patientinstructions/000104.htm",
+    "origin": "generated",
+    "choices": [
+      "Fat",
+      "Protein",
+      "Carbohydrate",
+      "Fiber"
+    ]
+  },
+  {
+    "id": "hl-0217",
+    "category": "Nutrition",
+    "question": "Wet beriberi primarily affects which body system?",
+    "answer": "Cardiovascular",
+    "acceptable": [
+      "Cardiovascular system"
+    ],
+    "source": "https://medlineplus.gov/ency/article/000339.htm",
+    "origin": "generated",
+    "choices": [
+      "Cardiovascular",
+      "Integumentary",
+      "Skeletal",
+      "Urinary"
+    ]
+  },
+  {
+    "id": "hl-0218",
+    "category": "Nutrition",
+    "question": "The USDA MyPlate graphic, used from 2011 until 2026, showed a plate divided into four food groups with a smaller circle beside it representing",
+    "answer": "Dairy",
+    "acceptable": [],
+    "source": "https://en.wikipedia.org/wiki/MyPlate",
+    "origin": "generated",
+    "choices": [
+      "Dairy",
+      "Oils",
+      "Water",
+      "Sweets"
+    ]
+  },
+  {
+    "id": "hl-0219",
+    "category": "Nutrition",
+    "question": "Which of the following is allowed on a clear liquid diet?",
+    "answer": "Cranberry juice",
+    "acceptable": [],
+    "source": "https://medlineplus.gov/ency/patientinstructions/000205.htm",
+    "origin": "generated",
+    "choices": [
+      "Cranberry juice",
+      "Milk",
+      "Yogurt",
+      "Prune juice"
+    ]
+  },
+  {
+    "id": "hl-0220",
+    "category": "Nutrition",
+    "question": "The nine water-soluble vitamins are vitamin C and",
+    "answer": "All the B vitamins",
+    "acceptable": [
+      "B vitamins"
+    ],
+    "source": "https://medlineplus.gov/ency/article/002399.htm",
+    "origin": "generated",
+    "choices": [
+      "All the B vitamins",
+      "Vitamins A and E",
+      "Vitamins D and K",
+      "Vitamin A only"
+    ]
+  },
+  {
+    "id": "hl-0221",
+    "category": "Nutrition",
+    "question": "Pernicious anemia is an autoimmune condition in which the body destroys stomach cells that make which substance needed to absorb vitamin B12?",
+    "answer": "Intrinsic factor",
+    "acceptable": [],
+    "source": "https://medlineplus.gov/ency/article/002403.htm",
+    "origin": "generated",
+    "choices": [
+      "Intrinsic factor",
+      "Bile",
+      "Insulin",
+      "Lactase"
+    ]
+  },
+  {
+    "id": "hl-0222",
+    "category": "Nutrition",
+    "question": "Which mineral, found in table salt, does the body use to control blood pressure and blood volume?",
+    "answer": "Sodium",
+    "acceptable": [
+      "Na"
+    ],
+    "source": "https://medlineplus.gov/ency/article/002415.htm",
+    "origin": "generated",
+    "choices": [
+      "Sodium",
+      "Iron",
+      "Iodine",
+      "Zinc"
+    ]
+  },
+  {
+    "id": "hl-0223",
+    "category": "Nutrition",
+    "question": "In adults, a problem that leads to vitamin D deficiency most often causes softening of the bones called",
+    "answer": "Osteomalacia",
+    "acceptable": [],
+    "source": "https://medlineplus.gov/ency/article/000376.htm",
+    "origin": "generated",
+    "choices": [
+      "Osteomalacia",
+      "Scurvy",
+      "Pellagra",
+      "Kwashiorkor"
+    ]
+  },
+  {
+    "id": "hl-0224",
+    "category": "Nutrition",
+    "question": "Symptoms of pellagra include all of the following EXCEPT",
+    "answer": "Night blindness",
+    "acceptable": [],
+    "source": "https://medlineplus.gov/ency/article/000342.htm",
+    "origin": "generated",
+    "choices": [
+      "Night blindness",
+      "Diarrhea",
+      "Mental confusion",
+      "Scaly skin sores in sun-exposed areas"
+    ]
+  },
+  {
+    "id": "hl-0225",
+    "category": "Nutrition",
+    "question": "Fat-soluble vitamins are stored in all of the following body tissues EXCEPT",
+    "answer": "Blood plasma",
+    "acceptable": [],
+    "source": "https://medlineplus.gov/ency/article/002399.htm",
+    "origin": "generated",
+    "choices": [
+      "Blood plasma",
+      "Liver",
+      "Fatty tissue",
+      "Muscles"
+    ]
+  },
+  {
+    "id": "hl-0226",
+    "category": "Safety",
+    "question": "In the fire-response mnemonic RACE, what does the letter R stand for?",
+    "answer": "Rescue",
+    "acceptable": [
+      "Rescue and remove",
+      "Remove"
+    ],
+    "source": "https://www.emergency.msstate.edu/guidelines/smoke-fire",
+    "origin": "generated"
+  },
+  {
+    "id": "hl-0227",
+    "category": "Safety",
+    "question": "When operating a fire extinguisher, what four-letter acronym reminds you to pull the pin, aim low, squeeze the lever, and sweep side to side?",
+    "answer": "PASS",
+    "acceptable": [],
+    "source": "https://www.usfa.fema.gov/prevention/home-fires/prepare-for-fire/fire-extinguishers/",
+    "origin": "generated"
+  },
+  {
+    "id": "hl-0228",
+    "category": "Safety",
+    "question": "When using the PASS technique, you should point the fire extinguisher at what part of the fire?",
+    "answer": "The base",
+    "acceptable": [
+      "Base",
+      "Base of the fire"
+    ],
+    "source": "https://www.usfa.fema.gov/prevention/home-fires/prepare-for-fire/fire-extinguishers/",
+    "origin": "generated"
+  },
+  {
+    "id": "hl-0229",
+    "category": "Safety",
+    "question": "In the U.S. system, fires involving ordinary combustibles such as wood, paper, fabric, and rubber fall under which fire class?",
+    "answer": "Class A",
+    "acceptable": [
+      "A"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Fire_class",
+    "origin": "generated"
+  },
+  {
+    "id": "hl-0230",
+    "category": "Safety",
+    "question": "In the U.S. system, fires involving energized electrical equipment fall under which fire class?",
+    "answer": "Class C",
+    "acceptable": [
+      "C"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Fire_class",
+    "origin": "generated"
+  },
+  {
+    "id": "hl-0231",
+    "category": "Safety",
+    "question": "What simple model illustrates the three elements a fire needs to ignite: heat, fuel, and an oxidizing agent such as oxygen?",
+    "answer": "Fire triangle",
+    "acceptable": [
+      "Combustion triangle"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Fire_triangle",
+    "origin": "generated"
+  },
+  {
+    "id": "hl-0232",
+    "category": "Safety",
+    "question": "Formerly called the MSDS, what document now presents chemical hazard information in a consistent, user-friendly 16-section format?",
+    "answer": "Safety Data Sheet",
+    "acceptable": [
+      "SDS",
+      "Safety data sheets"
+    ],
+    "source": "https://www.osha.gov/sites/default/files/publications/OSHA3514.pdf",
+    "origin": "generated"
+  },
+  {
+    "id": "hl-0233",
+    "category": "Safety",
+    "question": "On an NFPA 704 hazard diamond, what color is the top section indicating flammability?",
+    "answer": "Red",
+    "acceptable": [],
+    "source": "https://en.wikipedia.org/wiki/NFPA_704",
+    "origin": "generated"
+  },
+  {
+    "id": "hl-0234",
+    "category": "Safety",
+    "question": "Found at 29 CFR 1910.1030, which OSHA standard requires employers to make hepatitis B vaccinations available to workers with occupational exposure to blood?",
+    "answer": "Bloodborne Pathogens Standard",
+    "acceptable": [
+      "Bloodborne pathogens",
+      "BBP Standard"
+    ],
+    "source": "https://www.osha.gov/bloodborne-pathogens",
+    "origin": "generated"
+  },
+  {
+    "id": "hl-0235",
+    "category": "Safety",
+    "question": "Because oxygen makes things burn much faster, home oxygen should be kept at least how many feet away from heat sources such as space heaters, candles, and fireplaces?",
+    "answer": "6",
+    "acceptable": [
+      "Six",
+      "6 feet",
+      "Six feet",
+      "2 meters"
+    ],
+    "source": "https://medlineplus.gov/ency/patientinstructions/000049.htm",
+    "origin": "generated"
+  },
+  {
+    "id": "hl-0236",
+    "category": "Safety",
+    "question": "Devices such as belts, vests, and hand mitts that limit a patient's movement are called what, and are usually used only as a last resort?",
+    "answer": "Restraints",
+    "acceptable": [
+      "Restraint",
+      "Physical restraints"
+    ],
+    "source": "https://medlineplus.gov/ency/patientinstructions/000450.htm",
+    "origin": "generated"
+  },
+  {
+    "id": "hl-0237",
+    "category": "Safety",
+    "question": "Under OSHA's Bloodborne Pathogens Standard, what type of controls, such as needleless devices and shielded needle devices, are the primary means of eliminating or minimizing employee exposure?",
+    "answer": "Engineering controls",
+    "acceptable": [
+      "Engineering control"
+    ],
+    "source": "https://www.osha.gov/bloodborne-pathogens",
+    "origin": "generated"
+  },
+  {
+    "id": "hl-0238",
+    "category": "Safety",
+    "question": "In the RACE fire-response mnemonic, the letter C stands for",
+    "answer": "Contain",
+    "acceptable": [
+      "Confine"
+    ],
+    "source": "https://www.emergency.msstate.edu/guidelines/smoke-fire",
+    "origin": "generated",
+    "choices": [
+      "Contain",
+      "Call",
+      "Cover",
+      "Clear"
+    ]
+  },
+  {
+    "id": "hl-0239",
+    "category": "Safety",
+    "question": "In the U.S. system, fires involving cooking oils and fats (greases) are classified as",
+    "answer": "Class K",
+    "acceptable": [
+      "K"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Fire_class",
+    "origin": "generated",
+    "choices": [
+      "Class K",
+      "Class A",
+      "Class C",
+      "Class D"
+    ]
+  },
+  {
+    "id": "hl-0240",
+    "category": "Safety",
+    "question": "Fires involving combustible metals such as magnesium, sodium, and titanium fall under which U.S. fire class?",
+    "answer": "Class D",
+    "acceptable": [
+      "D"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Fire_class",
+    "origin": "generated",
+    "choices": [
+      "Class A",
+      "Class B",
+      "Class C",
+      "Class D"
+    ]
+  },
+  {
+    "id": "hl-0241",
+    "category": "Safety",
+    "question": "On an NFPA 704 hazard diamond, the blue section on the left indicates the level of",
+    "answer": "Health hazard",
+    "acceptable": [],
+    "source": "https://en.wikipedia.org/wiki/NFPA_704",
+    "origin": "generated",
+    "choices": [
+      "Health hazard",
+      "Flammability",
+      "Chemical reactivity",
+      "Special hazards"
+    ]
+  },
+  {
+    "id": "hl-0242",
+    "category": "Safety",
+    "question": "Which section of a Safety Data Sheet describes the initial care that should be given by untrained responders to someone exposed to the chemical?",
+    "answer": "Section 4: First-aid measures",
+    "acceptable": [
+      "Section 4",
+      "First-aid measures"
+    ],
+    "source": "https://www.osha.gov/sites/default/files/publications/OSHA3514.pdf",
+    "origin": "generated",
+    "choices": [
+      "Section 4: First-aid measures",
+      "Section 1: Identification",
+      "Section 8: Exposure controls/personal protection",
+      "Section 2: Hazard identification"
+    ]
+  },
+  {
+    "id": "hl-0243",
+    "category": "Safety",
+    "question": "Under the OSHA Hazard Communication Standard, the skull and crossbones pictogram indicates",
+    "answer": "Acute toxicity (fatal or toxic)",
+    "acceptable": [
+      "Acute toxicity"
+    ],
+    "source": "https://www.osha.gov/sites/default/files/publications/OSHA3491QuickCardPictogram.pdf",
+    "origin": "generated",
+    "choices": [
+      "Acute toxicity (fatal or toxic)",
+      "Flammables",
+      "Gases under pressure",
+      "Corrosive to metals"
+    ]
+  },
+  {
+    "id": "hl-0244",
+    "category": "Safety",
+    "question": "When pulling a patient up in bed, all of the following are recommended EXCEPT",
+    "answer": "Grabbing the person under the arms and pulling",
+    "acceptable": [],
+    "source": "https://medlineplus.gov/ency/patientinstructions/000429.htm",
+    "origin": "generated",
+    "choices": [
+      "Grabbing the person under the arms and pulling",
+      "Using a slide sheet or draw sheet",
+      "Having at least 2 people move the person",
+      "Raising the bed to reduce strain on your back"
+    ]
+  },
+  {
+    "id": "hl-0245",
+    "category": "Safety",
+    "question": "Which statement about the use of restraints in a medical setting is correct?",
+    "answer": "Providers should first try other methods to control a patient and ensure safety",
+    "acceptable": [],
+    "source": "https://medlineplus.gov/ency/patientinstructions/000450.htm",
+    "origin": "generated",
+    "choices": [
+      "Providers should first try other methods to control a patient and ensure safety",
+      "Restraints may be used as punishment for disruptive behavior",
+      "Restraints are the first choice for any confused patient",
+      "Restraints may be used for staff convenience"
+    ]
+  },
+  {
+    "id": "hl-0246",
+    "category": "Infection Control",
+    "question": "In the chain of infection, what term describes the habitat in which an infectious agent normally lives, grows, and multiplies, such as humans, animals, or the environment?",
+    "answer": "Reservoir",
+    "acceptable": [],
+    "source": "https://archive.cdc.gov/www_cdc_gov/csels/dsepd/ss1978/lesson1/section10.html",
+    "origin": "generated"
+  },
+  {
+    "id": "hl-0247",
+    "category": "Infection Control",
+    "question": "In the chain of infection, an agent leaves its reservoir through a portal of exit, is conveyed by a mode of transmission, and enters through a portal of entry to infect what final link?",
+    "answer": "Susceptible host",
+    "acceptable": [
+      "Host"
+    ],
+    "source": "https://archive.cdc.gov/www_cdc_gov/csels/dsepd/ss1978/lesson1/section10.html",
+    "origin": "generated"
+  },
+  {
+    "id": "hl-0248",
+    "category": "Infection Control",
+    "question": "What term describes a person with an inapparent infection who is capable of transmitting the pathogen to others?",
+    "answer": "Carrier",
+    "acceptable": [],
+    "source": "https://archive.cdc.gov/www_cdc_gov/csels/dsepd/ss1978/lesson1/section10.html",
+    "origin": "generated"
+  },
+  {
+    "id": "hl-0249",
+    "category": "Infection Control",
+    "question": "What term refers to an infectious disease that is transmissible under natural conditions from vertebrate animals to humans?",
+    "answer": "Zoonosis",
+    "acceptable": [
+      "Zoonoses",
+      "Zoonotic disease"
+    ],
+    "source": "https://archive.cdc.gov/www_cdc_gov/csels/dsepd/ss1978/lesson1/section10.html",
+    "origin": "generated"
+  },
+  {
+    "id": "hl-0250",
+    "category": "Infection Control",
+    "question": "In indirect transmission, infectious agents may be carried by inanimate objects called vehicles or by animate intermediaries called what?",
+    "answer": "Vectors",
+    "acceptable": [
+      "Vector"
+    ],
+    "source": "https://archive.cdc.gov/www_cdc_gov/csels/dsepd/ss1978/lesson1/section10.html",
+    "origin": "generated"
+  },
+  {
+    "id": "hl-0251",
+    "category": "Infection Control",
+    "question": "Based on a risk assessment, what set of precautions is used for all patient care and includes hand hygiene and PPE use whenever exposure to infectious material is expected?",
+    "answer": "Standard precautions",
+    "acceptable": [
+      "Standard precaution"
+    ],
+    "source": "https://www.cdc.gov/infection-control/hcp/basics/standard-precautions.html",
+    "origin": "generated"
+  },
+  {
+    "id": "hl-0252",
+    "category": "Infection Control",
+    "question": "What second tier of basic infection control is used in addition to standard precautions for patients infected or colonized with certain infectious agents?",
+    "answer": "Transmission-based precautions",
+    "acceptable": [
+      "Transmission based precautions"
+    ],
+    "source": "https://www.cdc.gov/infection-control/hcp/basics/transmission-based-precautions.html",
+    "origin": "generated"
+  },
+  {
+    "id": "hl-0253",
+    "category": "Infection Control",
+    "question": "Formerly called a negative pressure isolation room, what single-occupancy room is used to isolate persons with a suspected or confirmed airborne infectious disease?",
+    "answer": "Airborne infection isolation room",
+    "acceptable": [
+      "AIIR"
+    ],
+    "source": "https://www.cdc.gov/infection-control/hcp/isolation-precautions/glossary.html",
+    "origin": "generated"
+  },
+  {
+    "id": "hl-0254",
+    "category": "Infection Control",
+    "question": "Under airborne precautions, health care personnel should wear a fit-tested, NIOSH-approved respirator of what type or higher?",
+    "answer": "N95",
+    "acceptable": [
+      "N95 respirator",
+      "N-95"
+    ],
+    "source": "https://www.cdc.gov/infection-control/hcp/basics/transmission-based-precautions.html",
+    "origin": "generated"
+  },
+  {
+    "id": "hl-0255",
+    "category": "Infection Control",
+    "question": "According to the CDC, when washing your hands with soap and water you should scrub for at least how many seconds?",
+    "answer": "20",
+    "acceptable": [
+      "Twenty",
+      "20 seconds",
+      "Twenty seconds"
+    ],
+    "source": "https://www.cdc.gov/clean-hands/about/index.html",
+    "origin": "generated"
+  },
+  {
+    "id": "hl-0256",
+    "category": "Infection Control",
+    "question": "If soap and water are not readily available, CDC recommends a hand sanitizer containing at least what percentage of alcohol?",
+    "answer": "60%",
+    "acceptable": [
+      "60",
+      "60 percent",
+      "Sixty percent"
+    ],
+    "source": "https://www.cdc.gov/clean-hands/about/index.html",
+    "origin": "generated"
+  },
+  {
+    "id": "hl-0257",
+    "category": "Infection Control",
+    "question": "In the CDC sequence for putting on personal protective equipment, which item is put on first?",
+    "answer": "Gown",
+    "acceptable": [
+      "Isolation gown"
+    ],
+    "source": "https://www.cdc.gov/infection-control/media/pdfs/Toolkits-PPE-Sequence-P.pdf",
+    "origin": "generated"
+  },
+  {
+    "id": "hl-0258",
+    "category": "Infection Control",
+    "question": "In the CDC example sequence for removing personal protective equipment, which item is removed first?",
+    "answer": "Gloves",
+    "acceptable": [
+      "Glove"
+    ],
+    "source": "https://www.cdc.gov/infection-control/media/pdfs/Toolkits-PPE-Sequence-P.pdf",
+    "origin": "generated"
+  },
+  {
+    "id": "hl-0259",
+    "category": "Infection Control",
+    "question": "What term describes the complete removal or killing of all vegetative cells, endospores, and viruses from an item or environment?",
+    "answer": "Sterilization",
+    "acceptable": [
+      "Sterilisation"
+    ],
+    "source": "https://openstax.org/books/microbiology/pages/13-1-controlling-microbial-growth",
+    "origin": "generated"
+  },
+  {
+    "id": "hl-0260",
+    "category": "Infection Control",
+    "question": "Unlike disinfectants, what antimicrobial chemicals, such as hydrogen peroxide and isopropyl alcohol, are safe for use on living skin or tissues?",
+    "answer": "Antiseptics",
+    "acceptable": [
+      "Antiseptic"
+    ],
+    "source": "https://openstax.org/books/microbiology/pages/13-1-controlling-microbial-growth",
+    "origin": "generated"
+  },
+  {
+    "id": "hl-0261",
+    "category": "Infection Control",
+    "question": "What device accomplishes steam sterilization by exposing each item to direct steam contact at the required temperature and pressure for a specified time?",
+    "answer": "Autoclave",
+    "acceptable": [
+      "Steam sterilizer"
+    ],
+    "source": "https://www.cdc.gov/infection-control/hcp/disinfection-sterilization/steam-sterilization.html",
+    "origin": "generated"
+  },
+  {
+    "id": "hl-0262",
+    "category": "Infection Control",
+    "question": "What term is given to bacteria that are rod-shaped?",
+    "answer": "Bacilli",
+    "acceptable": [
+      "Bacillus"
+    ],
+    "source": "https://openstax.org/books/microbiology/pages/3-3-unique-characteristics-of-prokaryotic-cells",
+    "origin": "generated"
+  },
+  {
+    "id": "hl-0263",
+    "category": "Infection Control",
+    "question": "In the Gram stain, bacterial cells that retain the crystal violet stain and appear purple are described as what?",
+    "answer": "Gram-positive",
+    "acceptable": [
+      "Gram positive"
+    ],
+    "source": "https://openstax.org/books/microbiology/pages/2-4-staining-microscopic-specimens",
+    "origin": "generated"
+  },
+  {
+    "id": "hl-0264",
+    "category": "Infection Control",
+    "question": "Which type of infectious agent is described as an obligate intracellular parasite because it cannot reproduce outside a host cell?",
+    "answer": "Virus",
+    "acceptable": [
+      "Viruses"
+    ],
+    "source": "https://openstax.org/books/microbiology/pages/6-1-viruses",
+    "origin": "generated"
+  },
+  {
+    "id": "hl-0265",
+    "category": "Infection Control",
+    "question": "Which of the following is a form of direct transmission?",
+    "answer": "Droplet spread",
+    "acceptable": [
+      "Droplet"
+    ],
+    "source": "https://archive.cdc.gov/www_cdc_gov/csels/dsepd/ss1978/lesson1/section10.html",
+    "origin": "generated",
+    "choices": [
+      "Droplet spread",
+      "Airborne transmission",
+      "Vehicleborne transmission",
+      "Vectorborne transmission"
+    ]
+  },
+  {
+    "id": "hl-0266",
+    "category": "Infection Control",
+    "question": "Under contact precautions, health care personnel should wear which PPE for all interactions that may involve contact with the patient or the patient's environment?",
+    "answer": "Gown and gloves",
+    "acceptable": [],
+    "source": "https://www.cdc.gov/infection-control/hcp/basics/transmission-based-precautions.html",
+    "origin": "generated",
+    "choices": [
+      "Gown and gloves",
+      "N95 respirator only",
+      "Surgical mask only",
+      "Goggles only"
+    ]
+  },
+  {
+    "id": "hl-0267",
+    "category": "Infection Control",
+    "question": "Under droplet precautions, source control means",
+    "answer": "Putting a mask on the patient",
+    "acceptable": [],
+    "source": "https://www.cdc.gov/infection-control/hcp/basics/transmission-based-precautions.html",
+    "origin": "generated",
+    "choices": [
+      "Putting a mask on the patient",
+      "Placing the patient in a negative pressure room",
+      "Disinfecting the patient's skin",
+      "Wearing a gown and gloves"
+    ]
+  },
+  {
+    "id": "hl-0268",
+    "category": "Infection Control",
+    "question": "If immune personnel are available, susceptible health care personnel should be restricted from entering the room of a patient known or suspected to have",
+    "answer": "Measles",
+    "acceptable": [
+      "Rubeola"
+    ],
+    "source": "https://www.cdc.gov/infection-control/hcp/basics/transmission-based-precautions.html",
+    "origin": "generated",
+    "choices": [
+      "Measles",
+      "MRSA",
+      "Clostridioides difficile",
+      "Norovirus"
+    ]
+  },
+  {
+    "id": "hl-0269",
+    "category": "Infection Control",
+    "question": "Hands should be washed with soap and water rather than alcohol-based hand sanitizer during outbreaks of",
+    "answer": "Clostridioides difficile",
+    "acceptable": [
+      "C. difficile",
+      "C diff",
+      "C. diff"
+    ],
+    "source": "https://www.cdc.gov/clean-hands/hcp/clinical-safety/index.html",
+    "origin": "generated",
+    "choices": [
+      "Clostridioides difficile",
+      "Influenza",
+      "MRSA",
+      "RSV"
+    ]
+  },
+  {
+    "id": "hl-0270",
+    "category": "Infection Control",
+    "question": "Unless hands are visibly soiled, which hand hygiene method does the CDC prefer in most clinical situations?",
+    "answer": "Alcohol-based hand sanitizer",
+    "acceptable": [
+      "ABHS",
+      "Hand sanitizer"
+    ],
+    "source": "https://www.cdc.gov/clean-hands/hcp/clinical-safety/index.html",
+    "origin": "generated",
+    "choices": [
+      "Alcohol-based hand sanitizer",
+      "Soap and water",
+      "Antiseptic wipes",
+      "Rinsing with water only"
+    ]
+  },
+  {
+    "id": "hl-0271",
+    "category": "Infection Control",
+    "question": "Under the Spaulding classification, items that contact intact skin but not mucous membranes, such as blood pressure cuffs, are",
+    "answer": "Noncritical",
+    "acceptable": [
+      "Non-critical"
+    ],
+    "source": "https://www.cdc.gov/infection-control/hcp/disinfection-sterilization/rational-approach.html",
+    "origin": "generated",
+    "choices": [
+      "Noncritical",
+      "Semicritical",
+      "Critical",
+      "Sterile"
+    ]
+  },
+  {
+    "id": "hl-0272",
+    "category": "Infection Control",
+    "question": "Under the Spaulding classification, objects that enter sterile tissue or the vascular system must be sterile and are classified as",
+    "answer": "Critical",
+    "acceptable": [],
+    "source": "https://www.cdc.gov/infection-control/hcp/disinfection-sterilization/rational-approach.html",
+    "origin": "generated",
+    "choices": [
+      "Critical",
+      "Semicritical",
+      "Noncritical",
+      "Disposable"
+    ]
+  },
+  {
+    "id": "hl-0273",
+    "category": "Infection Control",
+    "question": "One of the two common steam-sterilizing temperatures is",
+    "answer": "121 degrees C (250 degrees F)",
+    "acceptable": [
+      "121 degrees C",
+      "250 degrees F"
+    ],
+    "source": "https://www.cdc.gov/infection-control/hcp/disinfection-sterilization/steam-sterilization.html",
+    "origin": "generated",
+    "choices": [
+      "121 degrees C (250 degrees F)",
+      "100 degrees C (212 degrees F)",
+      "60 degrees C (140 degrees F)",
+      "37 degrees C (98.6 degrees F)"
+    ]
+  },
+  {
+    "id": "hl-0274",
+    "category": "Infection Control",
+    "question": "In the CDC example sequence for removing PPE, which item is removed last, after leaving the patient room if it is a respirator?",
+    "answer": "Mask or respirator",
+    "acceptable": [
+      "Mask",
+      "Respirator"
+    ],
+    "source": "https://www.cdc.gov/infection-control/media/pdfs/Toolkits-PPE-Sequence-P.pdf",
+    "origin": "generated",
+    "choices": [
+      "Mask or respirator",
+      "Gloves",
+      "Gown",
+      "Goggles or face shield"
+    ]
+  },
+  {
+    "id": "hl-0275",
+    "category": "Infection Control",
+    "question": "Round, spherical bacteria are called",
+    "answer": "Cocci",
+    "acceptable": [
+      "Coccus"
+    ],
+    "source": "https://openstax.org/books/microbiology/pages/3-3-unique-characteristics-of-prokaryotic-cells",
+    "origin": "generated",
+    "choices": [
+      "Cocci",
+      "Bacilli",
+      "Vibrios",
+      "Spirochetes"
+    ]
+  },
+  {
+    "id": "hl-0276",
+    "category": "Math Conversions",
+    "question": "Using the standard household equivalent of 1 teaspoon = 5 mL, how many milliliters are in 3 teaspoons?",
+    "answer": "15 mL",
+    "acceptable": [
+      "15",
+      "15 milliliters",
+      "1 tablespoon"
+    ],
+    "source": "https://www.law.cornell.edu/cfr/text/21/101.9",
+    "origin": "generated"
+  },
+  {
+    "id": "hl-0277",
+    "category": "Math Conversions",
+    "question": "Using the equivalent 1 fluid ounce = 30 mL, how many milliliters are in 8 fluid ounces?",
+    "answer": "240 mL",
+    "acceptable": [
+      "240",
+      "240 milliliters",
+      "1 cup"
+    ],
+    "source": "https://www.law.cornell.edu/cfr/text/21/101.9",
+    "origin": "generated"
+  },
+  {
+    "id": "hl-0278",
+    "category": "Math Conversions",
+    "question": "When converting length, 1 inch equals how many centimeters?",
+    "answer": "2.54 cm",
+    "acceptable": [
+      "2.54",
+      "2.54 centimeters"
+    ],
+    "source": "https://www.nist.gov/pml/owm/approximate-conversions-us-customary-measures-metric",
+    "origin": "generated"
+  },
+  {
+    "id": "hl-0279",
+    "category": "Math Conversions",
+    "question": "A patient is 5 feet 6 inches tall. Using 1 inch = 2.54 cm, what is the patient's height in centimeters?",
+    "answer": "167.64 cm",
+    "acceptable": [
+      "167.64",
+      "167.64 centimeters",
+      "167.6 cm",
+      "167.6"
+    ],
+    "source": "https://www.nist.gov/pml/owm/approximate-conversions-us-customary-measures-metric",
+    "origin": "generated"
+  },
+  {
+    "id": "hl-0280",
+    "category": "Math Conversions",
+    "question": "Using the conversion 1 kg = 2.2 lb, a patient who weighs 154 pounds weighs how many kilograms?",
+    "answer": "70 kg",
+    "acceptable": [
+      "70",
+      "70 kilograms",
+      "seventy kilograms"
+    ],
+    "source": "https://www.nist.gov/pml/owm/approximate-conversions-us-customary-measures-metric",
+    "origin": "generated"
+  },
+  {
+    "id": "hl-0281",
+    "category": "Math Conversions",
+    "question": "Using the formula F = (C x 1.8) + 32, convert a temperature of 38 degrees Celsius to degrees Fahrenheit.",
+    "answer": "100.4 degrees F",
+    "acceptable": [
+      "100.4",
+      "100.4 F",
+      "100.4 degrees Fahrenheit"
+    ],
+    "source": "https://www.nist.gov/pml/weights-and-measures/si-units-temperature",
+    "origin": "generated"
+  },
+  {
+    "id": "hl-0282",
+    "category": "Math Conversions",
+    "question": "Using the formula C = (F - 32) / 1.8, convert 212 degrees Fahrenheit to degrees Celsius.",
+    "answer": "100 degrees C",
+    "acceptable": [
+      "100",
+      "100 C",
+      "100 degrees Celsius"
+    ],
+    "source": "https://www.nist.gov/pml/weights-and-measures/si-units-temperature",
+    "origin": "generated"
+  },
+  {
+    "id": "hl-0283",
+    "category": "Math Conversions",
+    "question": "In 24-hour (military) time, what is 3:45 PM?",
+    "answer": "1545",
+    "acceptable": [
+      "15:45",
+      "1545 hours",
+      "15 45"
+    ],
+    "source": "https://en.wikipedia.org/wiki/24-hour_clock",
+    "origin": "generated"
+  },
+  {
+    "id": "hl-0284",
+    "category": "Math Conversions",
+    "question": "A medication was given at 0030 in 24-hour time. What is this in standard 12-hour time?",
+    "answer": "12:30 AM",
+    "acceptable": [
+      "12:30 a.m.",
+      "1230 AM"
+    ],
+    "source": "https://en.wikipedia.org/wiki/24-hour_clock",
+    "origin": "generated"
+  },
+  {
+    "id": "hl-0285",
+    "category": "Math Conversions",
+    "question": "What number does the Roman numeral XIV represent?",
+    "answer": "14",
+    "acceptable": [
+      "Fourteen"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Roman_numerals",
+    "origin": "generated"
+  },
+  {
+    "id": "hl-0286",
+    "category": "Math Conversions",
+    "question": "How is the number 19 written in Roman numerals?",
+    "answer": "XIX",
+    "acceptable": [],
+    "source": "https://en.wikipedia.org/wiki/Roman_numerals",
+    "origin": "generated"
+  },
+  {
+    "id": "hl-0287",
+    "category": "Math Conversions",
+    "question": "The prefix milli- means one-thousandth. How many milligrams are in 1 gram?",
+    "answer": "1000",
+    "acceptable": [
+      "1,000",
+      "1000 mg",
+      "1000 milligrams",
+      "One thousand"
+    ],
+    "source": "https://www.nist.gov/pml/owm/metric-si-prefixes",
+    "origin": "generated"
+  },
+  {
+    "id": "hl-0288",
+    "category": "Math Conversions",
+    "question": "A physician orders 0.5 g of a medication. How many milligrams is this?",
+    "answer": "500 mg",
+    "acceptable": [
+      "500",
+      "500 milligrams"
+    ],
+    "source": "https://www.nist.gov/pml/owm/metric-si-prefixes",
+    "origin": "generated"
+  },
+  {
+    "id": "hl-0289",
+    "category": "Math Conversions",
+    "question": "How many micrograms are in 1 milligram?",
+    "answer": "1000",
+    "acceptable": [
+      "1,000"
+    ],
+    "source": "https://www.nist.gov/pml/owm/metric-si-prefixes",
+    "origin": "generated",
+    "choices": [
+      "1000",
+      "10",
+      "100",
+      "1,000,000"
+    ]
+  },
+  {
+    "id": "hl-0290",
+    "category": "Math Conversions",
+    "question": "A patient's 24-hour fluid intake is 2.5 liters. How many milliliters is this?",
+    "answer": "2500 mL",
+    "acceptable": [
+      "2500",
+      "2,500 mL"
+    ],
+    "source": "https://www.nist.gov/pml/owm/metric-si-prefixes",
+    "origin": "generated",
+    "choices": [
+      "2500 mL",
+      "25 mL",
+      "250 mL",
+      "25,000 mL"
+    ]
+  },
+  {
+    "id": "hl-0291",
+    "category": "Math Conversions",
+    "question": "Using 1 cup = 240 mL, a patient who drinks 1.5 cups of water has an intake of",
+    "answer": "360 mL",
+    "acceptable": [
+      "360"
+    ],
+    "source": "https://www.law.cornell.edu/cfr/text/21/101.9",
+    "origin": "generated",
+    "choices": [
+      "360 mL",
+      "240 mL",
+      "300 mL",
+      "480 mL"
+    ]
+  },
+  {
+    "id": "hl-0292",
+    "category": "Math Conversions",
+    "question": "In 24-hour time, 2300 corresponds to",
+    "answer": "11:00 PM",
+    "acceptable": [
+      "11 PM",
+      "11:00 p.m."
+    ],
+    "source": "https://en.wikipedia.org/wiki/24-hour_clock",
+    "origin": "generated",
+    "choices": [
+      "11:00 PM",
+      "11:00 AM",
+      "9:00 PM",
+      "2:30 AM"
+    ]
+  },
+  {
+    "id": "hl-0293",
+    "category": "Math Conversions",
+    "question": "The Roman numeral XL represents",
+    "answer": "40",
+    "acceptable": [
+      "Forty"
+    ],
+    "source": "https://en.wikipedia.org/wiki/Roman_numerals",
+    "origin": "generated",
+    "choices": [
+      "40",
+      "60",
+      "90",
+      "110"
+    ]
+  },
+  {
+    "id": "hl-0294",
+    "category": "Math Conversions",
+    "question": "A temperature of 40 degrees Celsius is equal to",
+    "answer": "104 degrees F",
+    "acceptable": [
+      "104"
+    ],
+    "source": "https://www.nist.gov/pml/weights-and-measures/si-units-temperature",
+    "origin": "generated",
+    "choices": [
+      "104 degrees F",
+      "72 degrees F",
+      "98.6 degrees F",
+      "112 degrees F"
+    ]
+  },
+  {
+    "id": "hl-0295",
+    "category": "Math Conversions",
+    "question": "Using 1 kg = 2.2 lb, a child who weighs 22 kg weighs",
+    "answer": "48.4 lb",
+    "acceptable": [
+      "48.4"
+    ],
+    "source": "https://www.nist.gov/pml/owm/approximate-conversions-us-customary-measures-metric",
+    "origin": "generated",
+    "choices": [
+      "48.4 lb",
+      "10 lb",
+      "24.2 lb",
+      "44 lb"
+    ]
+  },
+  {
+    "id": "hl-0296",
+    "category": "Current Health Topics",
+    "question": "In October 2025, the Nobel Prize in Physiology or Medicine was awarded to Mary Brunkow, Fred Ramsdell and Shimon Sakaguchi for discoveries concerning peripheral immune tolerance. The laureates identified the immune system's 'security guards,' which stop other immune cells from attacking the body's own tissues. What type of immune cell is this?",
+    "answer": "Regulatory T cells",
+    "acceptable": [
+      "Tregs",
+      "Treg cells",
+      "T regulatory cells",
+      "regulatory T lymphocytes",
+      "suppressor T cells"
+    ],
+    "source": "https://www.nobelprize.org/prizes/medicine/2025/press-release/",
+    "origin": "generated"
+  },
+  {
+    "id": "hl-0297",
+    "category": "Current Health Topics",
+    "question": "According to the Nobel Assembly's October 2025 announcement, 2025 Nobel laureates Mary Brunkow and Fred Ramsdell discovered in 2001 that a mouse strain especially vulnerable to autoimmune disease carried a mutation in a gene they named:",
+    "answer": "Foxp3",
+    "acceptable": [],
+    "source": "https://www.nobelprize.org/prizes/medicine/2025/press-release/",
+    "origin": "generated",
+    "choices": [
+      "Foxp3",
+      "BRCA1",
+      "CFTR",
+      "TP53"
+    ]
+  },
+  {
+    "id": "hl-0298",
+    "category": "Current Health Topics",
+    "question": "The 2026 Nobel Prize in Physiology or Medicine, announced in October 2026, went to Karl Deisseroth, Peter Hegemann and Georg Nagel for discoveries concerning light-gated ion channels. Their work produced a method that uses light to switch nerve cells on and off, letting researchers map the circuits behind memories, feelings and behaviors in the living brain. Name this method.",
+    "answer": "Optogenetics",
+    "acceptable": [
+      "optogenetic",
+      "optogenetic stimulation"
+    ],
+    "source": "https://www.nobelprize.org/prizes/medicine/2026/press-release/",
+    "origin": "generated"
+  },
+  {
+    "id": "hl-0299",
+    "category": "Current Health Topics",
+    "question": "Honored with the 2026 Nobel Prize in Physiology or Medicine, Peter Hegemann and Georg Nagel studied how the single-celled alga Chlamydomonas swims toward light. In the early 2000s they discovered a protein on the alga's surface that opens an ion channel when illuminated by blue light. Name this protein.",
+    "answer": "Channelrhodopsin",
+    "acceptable": [
+      "channelrhodopsin-2",
+      "ChR2",
+      "channelrhodopsins"
+    ],
+    "source": "https://www.nobelprize.org/prizes/medicine/2026/press-release/",
+    "origin": "generated"
+  },
+  {
+    "id": "hl-0300",
+    "category": "Current Health Topics",
+    "question": "In November 2025, a Washington State resident with underlying medical conditions who kept backyard poultry was hospitalized and later died of avian influenza. CDC sequencing showed this was the first human case ever reported worldwide of which influenza A subtype?",
+    "answer": "H5N5",
+    "acceptable": [
+      "A(H5N5)",
+      "influenza A(H5N5)",
+      "H5N5 avian influenza",
+      "H5N5 bird flu"
+    ],
+    "source": "https://www.who.int/emergencies/disease-outbreak-news/item/2025-DON590",
+    "origin": "generated"
+  },
+  {
+    "id": "hl-0301",
+    "category": "Current Health Topics",
+    "question": "In November 2025, Ethiopia confirmed its first-ever outbreak of this severe hemorrhagic fever, which is clinically similar to Ebola and has a case fatality ratio of up to 88%. Cases began in Jinka town in the South Ethiopia Region, and the virus's natural host, fruit bats, were found in the area. Name the disease.",
+    "answer": "Marburg virus disease",
+    "acceptable": [
+      "Marburg",
+      "Marburg virus",
+      "MVD",
+      "Marburg hemorrhagic fever"
+    ],
+    "source": "https://www.who.int/emergencies/disease-outbreak-news/item/2025-DON585",
+    "origin": "generated"
+  },
+  {
+    "id": "hl-0302",
+    "category": "Current Health Topics",
+    "question": "In September 2025, the Democratic Republic of the Congo declared its 16th Ebola virus disease outbreak. The first known case was a pregnant woman admitted to the Bulape General Reference Hospital. In which DRC province is the Bulape Health Zone located?",
+    "answer": "Kasai",
+    "acceptable": [
+      "Kasai Province",
+      "Kasaï",
+      "Kasaï Province"
+    ],
+    "source": "https://www.who.int/emergencies/disease-outbreak-news/item/2025-DON580",
+    "origin": "generated"
+  },
+  {
+    "id": "hl-0303",
+    "category": "Current Health Topics",
+    "question": "In May 2026, the WHO Director-General declared a public health emergency of international concern over an Ebola disease outbreak in the Democratic Republic of the Congo and Uganda. Unlike the Zaire ebolavirus, the species of orthoebolavirus causing this outbreak has no licensed vaccine or specific treatment. Name this virus.",
+    "answer": "Bundibugyo virus",
+    "acceptable": [
+      "Bundibugyo",
+      "Bundibugyo ebolavirus",
+      "BDBV",
+      "Bundibugyo virus disease",
+      "BVD"
+    ],
+    "source": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON602",
+    "origin": "generated"
+  },
+  {
+    "id": "hl-0304",
+    "category": "Current Health Topics",
+    "question": "In May 2026, CDC mobilized its response to the Democratic Republic of the Congo's 17th Ebola outbreak, caused by Bundibugyo virus, which was confirmed in which eastern DRC province?",
+    "answer": "Ituri",
+    "acceptable": [
+      "Ituri Province"
+    ],
+    "source": "https://www.cdc.gov/media/releases/2026/cdc-mobilizes-international-ebola-response.html",
+    "origin": "generated",
+    "choices": [
+      "Ituri",
+      "Kasai",
+      "Equateur",
+      "Kinshasa"
+    ]
+  },
+  {
+    "id": "hl-0305",
+    "category": "Current Health Topics",
+    "question": "In May 2026, WHO was notified of severe respiratory illness among travelers on the cruise ship M/V Hondius. As of July 2, 2026, 13 cases including three deaths had been reported, 12 of them laboratory-confirmed with a hantavirus species that is endemic in South America and is the only hantavirus for which limited human-to-human transmission has been reported. Name this virus.",
+    "answer": "Andes virus",
+    "acceptable": [
+      "Andes hantavirus",
+      "ANDV",
+      "Andes orthohantavirus"
+    ],
+    "source": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON611",
+    "origin": "generated"
+  },
+  {
+    "id": "hl-0306",
+    "category": "Current Health Topics",
+    "question": "In early 2026, WHO reported multi-country recalls of infant formula contaminated with cereulide, a heat-stable toxin that causes sudden vomiting, traced to arachidonic acid (ARA) oil. Cereulide is produced by certain strains of which Gram-positive, spore-forming bacterium?",
+    "answer": "Bacillus cereus",
+    "acceptable": [
+      "B. cereus"
+    ],
+    "source": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON596",
+    "origin": "generated"
+  },
+  {
+    "id": "hl-0307",
+    "category": "Current Health Topics",
+    "question": "In late 2025, CDC investigated the first-ever outbreak of infant botulism linked to infant formula, after sick infants who had consumed ByHeart Whole Nutrition formula were treated with BabyBIG. Infant botulism occurs when a baby swallows spores of which bacterium?",
+    "answer": "Clostridium botulinum",
+    "acceptable": [
+      "C. botulinum"
+    ],
+    "source": "https://www.cdc.gov/media/releases/2025/2025-cdcs-rapid-response-helps-solve-first-infant-botulism-outbreak-linked-to-formula.html",
+    "origin": "generated"
+  },
+  {
+    "id": "hl-0308",
+    "category": "Current Health Topics",
+    "question": "In October 2025, California health officials identified three unrelated mpox cases in Southern California residents with no recent international travel. This was the first U.S. evidence of community spread of which mpox clade, which had previously been seen in the U.S. only in travelers?",
+    "answer": "Clade I",
+    "acceptable": [
+      "clade 1",
+      "clade one",
+      "clade I mpox",
+      "clade I monkeypox virus"
+    ],
+    "source": "https://www.cdph.ca.gov/Programs/OPA/Pages/NR25-015.aspx",
+    "origin": "generated"
+  },
+  {
+    "id": "hl-0309",
+    "category": "Current Health Topics",
+    "question": "In February 2026, WHO reported cases in the United Kingdom and India of a recombinant monkeypox virus (MPXV) strain. This new strain contains genetic elements from which two clades?",
+    "answer": "Clade Ib and clade IIb",
+    "acceptable": [
+      "Ib and IIb"
+    ],
+    "source": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON595",
+    "origin": "generated",
+    "choices": [
+      "Clade Ib and clade IIb",
+      "Clade Ia and clade IIa",
+      "Clade I and clade III",
+      "Clade IIa and clade IIb"
+    ]
+  },
+  {
+    "id": "hl-0310",
+    "category": "Current Health Topics",
+    "question": "In 2025, China's Guangdong Province, especially the city of Foshan, had more than 16,000 locally transmitted cases of an Aedes mosquito-borne viral disease that causes fever and joint pain. WHO called it the largest documented outbreak of this disease in China to date. Name the disease.",
+    "answer": "Chikungunya",
+    "acceptable": [
+      "chikungunya virus disease",
+      "CHIKV",
+      "chikungunya fever"
+    ],
+    "source": "https://www.who.int/emergencies/disease-outbreak-news/item/2025-DON581",
+    "origin": "generated"
+  },
+  {
+    "id": "hl-0311",
+    "category": "Current Health Topics",
+    "question": "In November 2025, the Region of the Americas lost its measles elimination status after the Pan American Health Organization (PAHO) found that one country had sustained measles transmission for more than a year. Name this country, which by November 2026 had interrupted the chain of transmission and was working to regain its status.",
+    "answer": "Canada",
+    "acceptable": [],
+    "source": "https://www.paho.org/en/news/17-11-2026-paho-urges-countries-step-efforts-stop-measles-outbreaks-and-move-towards",
+    "origin": "generated"
+  },
+  {
+    "id": "hl-0312",
+    "category": "Current Health Topics",
+    "question": "In November 2026, after PAHO's Regional Monitoring and Re-Verification Commission found that the same measles virus lineage had circulated for 12 months or more, three countries lost their measles elimination status. Which of the following countries was NOT one of them?",
+    "answer": "Brazil",
+    "acceptable": [],
+    "source": "https://www.paho.org/en/news/17-11-2026-paho-urges-countries-step-efforts-stop-measles-outbreaks-and-move-towards",
+    "origin": "generated",
+    "choices": [
+      "Brazil",
+      "Bolivia",
+      "Mexico",
+      "United States"
+    ]
+  },
+  {
+    "id": "hl-0313",
+    "category": "Current Health Topics",
+    "question": "Since New World screwworm re-emerged in Central America and Mexico, CDC has confirmed one travel-associated human case in the United States, in August 2025. That patient had returned from travel to which country?",
+    "answer": "El Salvador",
+    "acceptable": [],
+    "source": "https://www.cdc.gov/new-world-screwworm/situation-summary/index.html",
+    "origin": "generated",
+    "choices": [
+      "El Salvador",
+      "Brazil",
+      "Peru",
+      "Colombia"
+    ]
+  },
+  {
+    "id": "hl-0314",
+    "category": "Current Health Topics",
+    "question": "On June 3, 2026, USDA confirmed the first U.S. animal case in the current New World screwworm outbreak. The USDA-led response to this flesh-eating fly larva includes animal movement controls, surveillance, and the release of what kind of flies?",
+    "answer": "Sterile flies",
+    "acceptable": [
+      "sterile male flies",
+      "sterile screwworm flies",
+      "sterilized flies",
+      "sterile insects"
+    ],
+    "source": "https://www.cdc.gov/new-world-screwworm/situation-summary/index.html",
+    "origin": "generated"
+  },
+  {
+    "id": "hl-0315",
+    "category": "Current Health Topics",
+    "question": "On January 22, 2026, the U.S. Department of Health and Human Services and the U.S. Department of State announced that the United States had completed its withdrawal from which global health agency, a year after the plan to leave was announced?",
+    "answer": "World Health Organization",
+    "acceptable": [
+      "WHO"
+    ],
+    "source": "https://www.cdc.gov/media/releases/2026/united-states-completes-who-withdrawal.html",
+    "origin": "generated"
+  },
+  {
+    "id": "hl-0316",
+    "category": "Current Health Topics",
+    "question": "The Dietary Guidelines for Americans, 2025-2030, released in January 2026, recommend more protein than earlier editions. Their daily protein target, based on body weight, is:",
+    "answer": "1.2 to 1.6 grams per kilogram",
+    "acceptable": [
+      "1.2-1.6 g/kg"
+    ],
+    "source": "https://www.cnn.com/2026/01/07/health/dietary-guidelines-rfk-maha",
+    "origin": "generated",
+    "choices": [
+      "1.2 to 1.6 grams per kilogram",
+      "0.5 to 0.8 grams per kilogram",
+      "2.0 to 2.5 grams per kilogram",
+      "3.0 to 3.5 grams per kilogram"
+    ]
+  },
+  {
+    "id": "hl-0317",
+    "category": "Current Health Topics",
+    "question": "The Dietary Guidelines for Americans, 2025-2030, released in January 2026, replaced the circular MyPlate graphic with a new visual that places meats, cheese and vegetables in its widest section at the top. What is this new graphic called?",
+    "answer": "Inverted pyramid",
+    "acceptable": [
+      "inverted food pyramid",
+      "upside-down pyramid",
+      "upside-down food pyramid",
+      "the New Pyramid"
+    ],
+    "source": "https://www.cnn.com/2026/01/07/health/dietary-guidelines-rfk-maha",
+    "origin": "generated"
+  },
+  {
+    "id": "hl-0318",
+    "category": "Current Health Topics",
+    "question": "In December 2025, CDC adopted its vaccine advisers' recommendation for individual-based (shared) decision-making on the hepatitis B birth dose for infants whose mothers test negative for the virus. If these infants do not get the vaccine at birth, how old should they be, at the earliest, for the first dose?",
+    "answer": "2 months",
+    "acceptable": [
+      "two months",
+      "2 months old",
+      "2 months of age",
+      "two months of age"
+    ],
+    "source": "https://www.cnn.com/2025/12/16/health/cdc-hepatitis-b-vaccines",
+    "origin": "generated"
+  },
+  {
+    "id": "hl-0319",
+    "category": "Current Health Topics",
+    "question": "In December 2025, the FDA approved a once-daily pill version of Novo Nordisk's weight-loss drug Wegovy, which must be taken on an empty stomach. Name the GLP-1 drug that is the active ingredient in both the Wegovy pill and the Wegovy injection.",
+    "answer": "Semaglutide",
+    "acceptable": [
+      "oral semaglutide"
+    ],
+    "source": "https://www.cnn.com/2025/12/22/health/wegovy-pill-glp1-weight-loss-drugs",
+    "origin": "generated"
+  },
+  {
+    "id": "hl-0320",
+    "category": "Current Health Topics",
+    "question": "In December 2025, the FDA approved Nuzolvence (zoliflodacin) and Blujepa (gepotidacin), two new oral medicines for which sexually transmitted infection, citing the global rise in drug resistance?",
+    "answer": "Gonorrhea",
+    "acceptable": [
+      "uncomplicated urogenital gonorrhea"
+    ],
+    "source": "https://www.fda.gov/news-events/press-announcements/fda-approves-two-oral-therapies-treat-gonorrhea",
+    "origin": "generated",
+    "choices": [
+      "Gonorrhea",
+      "Syphilis",
+      "Chlamydia",
+      "Trichomoniasis"
+    ]
+  },
+  {
+    "id": "hl-0321",
+    "category": "Current Health Topics",
+    "question": "In September 2025, the FDA authorized Essilor Stellest eyeglass lenses, which use rings of tiny raised dots around a clear center, to slow the progression of which eye condition in children ages 6 to 12?",
+    "answer": "Myopia",
+    "acceptable": [
+      "nearsightedness",
+      "near-sightedness",
+      "pediatric myopia"
+    ],
+    "source": "https://www.fda.gov/news-events/press-announcements/fda-authorizes-marketing-first-eyeglass-lenses-slow-progression-pediatric-myopia",
+    "origin": "generated"
+  },
+  {
+    "id": "hl-0322",
+    "category": "Current Health Topics",
+    "question": "In July 2026, the FDA approved Lipfendra (enlicitide), a once-daily tablet to lower LDL ('bad') cholesterol. It is the first oral drug that inhibits which protein, previously targeted only by injectable drugs?",
+    "answer": "PCSK9",
+    "acceptable": [
+      "proprotein convertase subtilisin/kexin type 9"
+    ],
+    "source": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-oral-pcsk9-inhibitor-lower-ldl-cholesterol-adults-high-cholesterol",
+    "origin": "generated",
+    "choices": [
+      "PCSK9",
+      "HMG-CoA reductase",
+      "Angiotensin-converting enzyme",
+      "SGLT2"
+    ]
+  },
+  {
+    "id": "hl-0323",
+    "category": "Current Health Topics",
+    "question": "In July 2026, the FDA expanded approval of the gene therapy Casgevy (exagamglogene autotemcel) to patients as young as 2 years old. This made it the first gene therapy approved for children that young with which inherited red blood cell disorder marked by painful vaso-occlusive crises?",
+    "answer": "Sickle cell disease",
+    "acceptable": [
+      "SCD",
+      "sickle cell anemia",
+      "sickle cell"
+    ],
+    "source": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-gene-therapy-young-children-sickle-cell-disease",
+    "origin": "generated"
+  },
+  {
+    "id": "hl-0324",
+    "category": "Current Health Topics",
+    "question": "A CDC report released in September 2025 found a sharp rise in NDM-producing carbapenem-resistant Enterobacterales (NDM-CRE), bacteria resistant to nearly all available antibiotics. Between 2019 and 2023, U.S. NDM-CRE infections increased by more than:",
+    "answer": "460%",
+    "acceptable": [
+      "460 percent"
+    ],
+    "source": "https://www.cdc.gov/media/releases/2025/2025-cdc-report-finds-sharp-rise-in-dangerous-drug-resistant-bacteria.html",
+    "origin": "generated",
+    "choices": [
+      "460%",
+      "46%",
+      "160%",
+      "1,000%"
+    ]
+  },
+  {
+    "id": "hl-0325",
+    "category": "Current Health Topics",
+    "question": "In January 2026, India notified WHO of two laboratory-confirmed Nipah virus infections in health care workers at the same private hospital in Barasat. This was the third Nipah outbreak reported in which Indian state?",
+    "answer": "West Bengal",
+    "acceptable": [],
+    "source": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON593",
+    "origin": "generated",
+    "choices": [
+      "West Bengal",
+      "Kerala",
+      "Tamil Nadu",
+      "Punjab"
+    ]
+  }
+]
