@@ -1,6 +1,7 @@
 import { DurableObject } from 'cloudflare:workers';
 import crypto from 'node:crypto';
 import questions from './questions.js';
+import dynamic from './dynamic.js';
 import roomModule from './room.js';
 import health from '../data/questions/health.json';
 import parli from '../data/questions/hosa_parli.json';
@@ -8,7 +9,8 @@ import notes from '../data/questions/notes.json';
 
 const { QuestionBank, CATEGORY_GROUPS } = questions;
 const { Room } = roomModule;
-const bank = new QuestionBank([...health, ...parli, ...notes]);
+const bank = new QuestionBank([...health, ...parli, ...notes].filter((q) => !dynamic.REPLACES.has(q.id)));
+bank.addDynamic(dynamic.DYNAMIC);
 
 const ROOM_CODE_RE = /^[a-z0-9][a-z0-9-]{0,31}$/;
 const MAX_ROOMS = 2000;

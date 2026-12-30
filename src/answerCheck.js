@@ -216,6 +216,25 @@ function judge(userText, q, opts = {}) {
   const text = typeof userText === 'string' ? userText.trim().slice(0, 300) : '';
   if (!text) return { verdict: 'incorrect', reason: 'blank' };
 
+  // Generated math questions are strict: the value must match, not just the digits.
+  if (typeof q.numeric === 'number') {
+    const spaced = (s) => tokenize(s.replace(/(\d)(?=[a-z])/gi, '$1 '));
+    const tokens = spaced(text);
+    const numbers = tokens.filter(hasDigit);
+    const units = new Set(spaced(q.answer));
+    const value = numbers.length === 1 ? Number(numbers[0]) : NaN;
+    // Two-decimal answers may be rounded to one decimal.
+    const rounded = Math.round(q.numeric * 10) / 10;
+    const ok = (Math.abs(value - q.numeric) < 1e-9 || Math.abs(value - rounded) < 1e-9)
+      && tokens.every((t) => hasDigit(t) || units.has(t));
+    return { verdict: ok ? 'correct' : 'incorrect', reason: 'number' };
+  }
+  if (q.exact) {
+    const said = compact(tokenize(text));
+    const ok = [q.answer, ...(q.acceptable || [])].some((a) => compact(tokenize(a)) === said);
+    return { verdict: ok ? 'correct' : 'incorrect', reason: 'exact' };
+  }
+
   const choices = Array.isArray(q.choices) && q.choices.length ? q.choices : null;
   if (choices) {
     const correctIdx = choices.findIndex((c) => c === q.answer);

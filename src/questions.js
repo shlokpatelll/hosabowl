@@ -106,6 +106,11 @@ class QuestionBank {
     return added;
   }
 
+  /** Add already-valid questions that carry a `make()` generator. */
+  addDynamic(list) {
+    for (const q of list) { this.questions.push(q); this.byId.set(q.id, q); }
+  }
+
   get size() { return this.questions.length; }
 
   categoryCounts() {
@@ -138,7 +143,8 @@ class QuestionBank {
       for (const q of pool) seen.delete(q.id);
       fresh = pool;
     }
-    return fresh[Math.floor(rng() * fresh.length)];
+    const picked = fresh[Math.floor(rng() * fresh.length)];
+    return picked.make ? picked.make(rng) : picked;
   }
 
   search({ query = '', category = '', type = 'all', limit = 25, offset = 0 } = {}) {
