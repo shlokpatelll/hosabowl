@@ -10848,5 +10848,1545 @@
 "source": "https://www.cnn.com/health",
 "origin": "generated",
 "id": "sx-0914"
+},
+{
+"category": "Medical Terminology",
+"question": "What medical term means loss of hair?",
+"answer": "alopecia",
+"acceptable": [],
+"source": "General medical terms (study set)",
+"origin": "generated",
+"id": "sx-0915"
+},
+{
+"category": "Medical Terminology",
+"question": "What medical term means loss of memory?",
+"answer": "amnesia",
+"acceptable": [],
+"source": "General medical terms (study set)",
+"origin": "generated",
+"id": "sx-0916"
+},
+{
+"category": "Medical Terminology",
+"question": "What medical term means a drug that relieves pain without loss of consciousness?",
+"answer": "analgesic",
+"acceptable": [],
+"source": "General medical terms (study set)",
+"origin": "generated",
+"id": "sx-0917"
+},
+{
+"category": "Medical Terminology",
+"question": "What medical term means a weakened, ballooning section of a blood vessel wall?",
+"answer": "aneurysm",
+"acceptable": [],
+"source": "General medical terms (study set)",
+"origin": "generated",
+"id": "sx-0918"
+},
+{
+"category": "Medical Terminology",
+"question": "What medical term means loss of appetite?",
+"answer": "anorexia",
+"acceptable": [],
+"source": "General medical terms (study set)",
+"origin": "generated",
+"id": "sx-0919"
+},
+{
+"category": "Medical Terminology",
+"question": "What medical term means absence of oxygen in the tissues?",
+"answer": "anoxia",
+"acceptable": [],
+"source": "General medical terms (study set)",
+"origin": "generated",
+"id": "sx-0920"
+},
+{
+"category": "Medical Terminology",
+"question": "What medical term means failure of the kidneys to produce urine?",
+"answer": "anuria",
+"acceptable": [],
+"source": "General medical terms (study set)",
+"origin": "generated",
+"id": "sx-0921"
+},
+{
+"category": "Medical Terminology",
+"question": "What medical term means a temporary stop in breathing?",
+"answer": "apnea",
+"acceptable": [],
+"source": "General medical terms (study set)",
+"origin": "generated",
+"id": "sx-0922"
+},
+{
+"category": "Medical Terminology",
+"question": "What medical term means an irregular heart rhythm?",
+"answer": "arrhythmia",
+"acceptable": [],
+"source": "General medical terms (study set)",
+"origin": "generated",
+"id": "sx-0923"
+},
+{
+"category": "Medical Terminology",
+"question": "What medical term means a buildup of fluid in the abdominal cavity?",
+"answer": "ascites",
+"acceptable": [],
+"source": "General medical terms (study set)",
+"origin": "generated",
+"id": "sx-0924"
+},
+{
+"category": "Medical Terminology",
+"question": "What medical term means suffocation from lack of oxygen?",
+"answer": "asphyxia",
+"acceptable": [],
+"source": "General medical terms (study set)",
+"origin": "generated",
+"id": "sx-0925"
+},
+{
+"category": "Medical Terminology",
+"question": "What medical term means drawing foreign material into the airway?",
+"answer": "aspiration",
+"acceptable": [],
+"source": "General medical terms (study set)",
+"origin": "generated",
+"id": "sx-0926"
+},
+{
+"category": "Medical Terminology",
+"question": "What medical term means collapse of part or all of a lung?",
+"answer": "atelectasis",
+"acceptable": [],
+"source": "General medical terms (study set)",
+"origin": "generated",
+"id": "sx-0927"
+},
+{
+"category": "Medical Terminology",
+"question": "What medical term means wasting away or shrinking of tissue?",
+"answer": "atrophy",
+"acceptable": [],
+"source": "General medical terms (study set)",
+"origin": "generated",
+"id": "sx-0928"
+},
+{
+"category": "Medical Terminology",
+"question": "What medical term means listening to body sounds, usually with a stethoscope?",
+"answer": "auscultation",
+"acceptable": [],
+"source": "General medical terms (study set)",
+"origin": "generated",
+"id": "sx-0929"
+},
+{
+"category": "Medical Terminology",
+"question": "What medical term means not cancerous?",
+"answer": "benign",
+"acceptable": [],
+"source": "General medical terms (study set)",
+"origin": "generated",
+"id": "sx-0930"
+},
+{
+"category": "Medical Terminology",
+"question": "What medical term means removal of living tissue for examination?",
+"answer": "biopsy",
+"acceptable": [],
+"source": "General medical terms (study set)",
+"origin": "generated",
+"id": "sx-0931"
+},
+{
+"category": "Medical Terminology",
+"question": "What medical term means an abnormally slow heart rate?",
+"answer": "bradycardia",
+"acceptable": [],
+"source": "General medical terms (study set)",
+"origin": "generated",
+"id": "sx-0932"
+},
+{
+"category": "Medical Terminology",
+"question": "What medical term means an abnormal swishing sound heard over a blood vessel?",
+"answer": "bruit",
+"acceptable": [],
+"source": "General medical terms (study set)",
+"origin": "generated",
+"id": "sx-0933"
+},
+{
+"category": "Medical Terminology",
+"question": "What medical term means grinding or clenching the teeth?",
+"answer": "bruxism",
+"acceptable": [],
+"source": "General medical terms (study set)",
+"origin": "generated",
+"id": "sx-0934"
+},
+{
+"category": "Medical Terminology",
+"question": "What medical term means severe weight loss and wasting from chronic illness?",
+"answer": "cachexia",
+"acceptable": [],
+"source": "General medical terms (study set)",
+"origin": "generated",
+"id": "sx-0935"
+},
+{
+"category": "Medical Terminology",
+"question": "What medical term means a spreading bacterial infection of the skin and deeper tissue?",
+"answer": "cellulitis",
+"acceptable": [],
+"source": "General medical terms (study set)",
+"origin": "generated",
+"id": "sx-0936"
+},
+{
+"category": "Medical Terminology",
+"question": "What medical term means scarring of the liver that replaces healthy tissue?",
+"answer": "cirrhosis",
+"acceptable": [],
+"source": "General medical terms (study set)",
+"origin": "generated",
+"id": "sx-0937"
+},
+{
+"category": "Medical Terminology",
+"question": "What medical term means sharp, cramping abdominal pain that comes in waves?",
+"answer": "colic",
+"acceptable": [],
+"source": "General medical terms (study set)",
+"origin": "generated",
+"id": "sx-0938"
+},
+{
+"category": "Medical Terminology",
+"question": "What medical term means a deep state of unconsciousness from which a person cannot be roused?",
+"answer": "coma",
+"acceptable": [],
+"source": "General medical terms (study set)",
+"origin": "generated",
+"id": "sx-0939"
+},
+{
+"category": "Medical Terminology",
+"question": "What medical term means present at birth?",
+"answer": "congenital",
+"acceptable": [],
+"source": "General medical terms (study set)",
+"origin": "generated",
+"id": "sx-0940"
+},
+{
+"category": "Medical Terminology",
+"question": "What medical term means permanent shortening of a muscle or tendon that limits movement?",
+"answer": "contracture",
+"acceptable": [],
+"source": "General medical terms (study set)",
+"origin": "generated",
+"id": "sx-0941"
+},
+{
+"category": "Medical Terminology",
+"question": "What medical term means a bruise?",
+"answer": "contusion",
+"acceptable": [],
+"source": "General medical terms (study set)",
+"origin": "generated",
+"id": "sx-0942"
+},
+{
+"category": "Medical Terminology",
+"question": "What medical term means a grating or crackling sensation, as between broken bone ends?",
+"answer": "crepitus",
+"acceptable": [],
+"source": "General medical terms (study set)",
+"origin": "generated",
+"id": "sx-0943"
+},
+{
+"category": "Medical Terminology",
+"question": "What medical term means bluish discoloration of the skin from low oxygen?",
+"answer": "cyanosis",
+"acceptable": [],
+"source": "General medical terms (study set)",
+"origin": "generated",
+"id": "sx-0944"
+},
+{
+"category": "Medical Terminology",
+"question": "What medical term means removal of dead or damaged tissue from a wound?",
+"answer": "debridement",
+"acceptable": [],
+"source": "General medical terms (study set)",
+"origin": "generated",
+"id": "sx-0945"
+},
+{
+"category": "Medical Terminology",
+"question": "What medical term means a bedsore caused by prolonged pressure?",
+"answer": "decubitus ulcer",
+"acceptable": [
+"pressure ulcer",
+"pressure injury",
+"bedsore"
+],
+"source": "General medical terms (study set)",
+"origin": "generated",
+"id": "sx-0946"
+},
+{
+"category": "Medical Terminology",
+"question": "What medical term means the splitting open of a surgical wound?",
+"answer": "dehiscence",
+"acceptable": [],
+"source": "General medical terms (study set)",
+"origin": "generated",
+"id": "sx-0947"
+},
+{
+"category": "Medical Terminology",
+"question": "What medical term means heavy sweating?",
+"answer": "diaphoresis",
+"acceptable": [],
+"source": "General medical terms (study set)",
+"origin": "generated",
+"id": "sx-0948"
+},
+{
+"category": "Medical Terminology",
+"question": "What medical term means the relaxation phase of the heartbeat?",
+"answer": "diastole",
+"acceptable": [],
+"source": "General medical terms (study set)",
+"origin": "generated",
+"id": "sx-0949"
+},
+{
+"category": "Medical Terminology",
+"question": "What medical term means double vision?",
+"answer": "diplopia",
+"acceptable": [],
+"source": "General medical terms (study set)",
+"origin": "generated",
+"id": "sx-0950"
+},
+{
+"category": "Medical Terminology",
+"question": "What medical term means a substance that increases urine output?",
+"answer": "diuretic",
+"acceptable": [],
+"source": "General medical terms (study set)",
+"origin": "generated",
+"id": "sx-0951"
+},
+{
+"category": "Medical Terminology",
+"question": "What medical term means difficulty forming words because of weak speech muscles?",
+"answer": "dysarthria",
+"acceptable": [],
+"source": "General medical terms (study set)",
+"origin": "generated",
+"id": "sx-0952"
+},
+{
+"category": "Medical Terminology",
+"question": "What medical term means difficulty swallowing?",
+"answer": "dysphagia",
+"acceptable": [],
+"source": "General medical terms (study set)",
+"origin": "generated",
+"id": "sx-0953"
+},
+{
+"category": "Medical Terminology",
+"question": "What medical term means difficult or labored breathing?",
+"answer": "dyspnea",
+"acceptable": [],
+"source": "General medical terms (study set)",
+"origin": "generated",
+"id": "sx-0954"
+},
+{
+"category": "Medical Terminology",
+"question": "What medical term means a large bruise-like patch of bleeding under the skin?",
+"answer": "ecchymosis",
+"acceptable": [],
+"source": "General medical terms (study set)",
+"origin": "generated",
+"id": "sx-0955"
+},
+{
+"category": "Medical Terminology",
+"question": "What medical term means swelling from excess fluid in the tissues?",
+"answer": "edema",
+"acceptable": [],
+"source": "General medical terms (study set)",
+"origin": "generated",
+"id": "sx-0956"
+},
+{
+"category": "Medical Terminology",
+"question": "What medical term means blockage of a vessel by a traveling clot or other material?",
+"answer": "embolism",
+"acceptable": [],
+"source": "General medical terms (study set)",
+"origin": "generated",
+"id": "sx-0957"
+},
+{
+"category": "Medical Terminology",
+"question": "What medical term means a lung disease that destroys the air sacs?",
+"answer": "emphysema",
+"acceptable": [],
+"source": "General medical terms (study set)",
+"origin": "generated",
+"id": "sx-0958"
+},
+{
+"category": "Medical Terminology",
+"question": "What medical term means vomit?",
+"answer": "emesis",
+"acceptable": [],
+"source": "General medical terms (study set)",
+"origin": "generated",
+"id": "sx-0959"
+},
+{
+"category": "Medical Terminology",
+"question": "What medical term means bed-wetting or involuntary urination?",
+"answer": "enuresis",
+"acceptable": [],
+"source": "General medical terms (study set)",
+"origin": "generated",
+"id": "sx-0960"
+},
+{
+"category": "Medical Terminology",
+"question": "What medical term means a nosebleed?",
+"answer": "epistaxis",
+"acceptable": [],
+"source": "General medical terms (study set)",
+"origin": "generated",
+"id": "sx-0961"
+},
+{
+"category": "Medical Terminology",
+"question": "What medical term means belching?",
+"answer": "eructation",
+"acceptable": [],
+"source": "General medical terms (study set)",
+"origin": "generated",
+"id": "sx-0962"
+},
+{
+"category": "Medical Terminology",
+"question": "What medical term means dry, dead tissue covering a burn or wound?",
+"answer": "eschar",
+"acceptable": [],
+"source": "General medical terms (study set)",
+"origin": "generated",
+"id": "sx-0963"
+},
+{
+"category": "Medical Terminology",
+"question": "What medical term means the cause of a disease?",
+"answer": "etiology",
+"acceptable": [],
+"source": "General medical terms (study set)",
+"origin": "generated",
+"id": "sx-0964"
+},
+{
+"category": "Medical Terminology",
+"question": "What medical term means a worsening of symptoms?",
+"answer": "exacerbation",
+"acceptable": [],
+"source": "General medical terms (study set)",
+"origin": "generated",
+"id": "sx-0965"
+},
+{
+"category": "Medical Terminology",
+"question": "What medical term means having a fever?",
+"answer": "febrile",
+"acceptable": [],
+"source": "General medical terms (study set)",
+"origin": "generated",
+"id": "sx-0966"
+},
+{
+"category": "Medical Terminology",
+"question": "What medical term means a crack or groove in tissue?",
+"answer": "fissure",
+"acceptable": [],
+"source": "General medical terms (study set)",
+"origin": "generated",
+"id": "sx-0967"
+},
+{
+"category": "Medical Terminology",
+"question": "What medical term means an abnormal passage between two organs or to the body surface?",
+"answer": "fistula",
+"acceptable": [],
+"source": "General medical terms (study set)",
+"origin": "generated",
+"id": "sx-0968"
+},
+{
+"category": "Medical Terminology",
+"question": "What medical term means gas passed from the digestive tract?",
+"answer": "flatus",
+"acceptable": [],
+"source": "General medical terms (study set)",
+"origin": "generated",
+"id": "sx-0969"
+},
+{
+"category": "Medical Terminology",
+"question": "What medical term means death of tissue from loss of blood supply?",
+"answer": "gangrene",
+"acceptable": [],
+"source": "General medical terms (study set)",
+"origin": "generated",
+"id": "sx-0970"
+},
+{
+"category": "Medical Terminology",
+"question": "What medical term means inflammation of the gums?",
+"answer": "gingivitis",
+"acceptable": [],
+"source": "General medical terms (study set)",
+"origin": "generated",
+"id": "sx-0971"
+},
+{
+"category": "Medical Terminology",
+"question": "What medical term means bad breath?",
+"answer": "halitosis",
+"acceptable": [],
+"source": "General medical terms (study set)",
+"origin": "generated",
+"id": "sx-0972"
+},
+{
+"category": "Medical Terminology",
+"question": "What medical term means vomiting blood?",
+"answer": "hematemesis",
+"acceptable": [],
+"source": "General medical terms (study set)",
+"origin": "generated",
+"id": "sx-0973"
+},
+{
+"category": "Medical Terminology",
+"question": "What medical term means a collection of clotted blood outside a vessel?",
+"answer": "hematoma",
+"acceptable": [],
+"source": "General medical terms (study set)",
+"origin": "generated",
+"id": "sx-0974"
+},
+{
+"category": "Medical Terminology",
+"question": "What medical term means blood in the urine?",
+"answer": "hematuria",
+"acceptable": [],
+"source": "General medical terms (study set)",
+"origin": "generated",
+"id": "sx-0975"
+},
+{
+"category": "Medical Terminology",
+"question": "What medical term means paralysis of one side of the body?",
+"answer": "hemiplegia",
+"acceptable": [],
+"source": "General medical terms (study set)",
+"origin": "generated",
+"id": "sx-0976"
+},
+{
+"category": "Medical Terminology",
+"question": "What medical term means protrusion of an organ through a weak spot in the surrounding wall?",
+"answer": "hernia",
+"acceptable": [],
+"source": "General medical terms (study set)",
+"origin": "generated",
+"id": "sx-0977"
+},
+{
+"category": "Medical Terminology",
+"question": "What medical term means excessive male-pattern hair growth?",
+"answer": "hirsutism",
+"acceptable": [],
+"source": "General medical terms (study set)",
+"origin": "generated",
+"id": "sx-0978"
+},
+{
+"category": "Medical Terminology",
+"question": "What medical term means high blood sugar?",
+"answer": "hyperglycemia",
+"acceptable": [],
+"source": "General medical terms (study set)",
+"origin": "generated",
+"id": "sx-0979"
+},
+{
+"category": "Medical Terminology",
+"question": "What medical term means an extremely high fever?",
+"answer": "hyperpyrexia",
+"acceptable": [],
+"source": "General medical terms (study set)",
+"origin": "generated",
+"id": "sx-0980"
+},
+{
+"category": "Medical Terminology",
+"question": "What medical term means enlargement of an organ because its cells grow larger?",
+"answer": "hypertrophy",
+"acceptable": [],
+"source": "General medical terms (study set)",
+"origin": "generated",
+"id": "sx-0981"
+},
+{
+"category": "Medical Terminology",
+"question": "What medical term means enlargement of tissue because the number of cells increases?",
+"answer": "hyperplasia",
+"acceptable": [],
+"source": "General medical terms (study set)",
+"origin": "generated",
+"id": "sx-0982"
+},
+{
+"category": "Medical Terminology",
+"question": "What medical term means caused by medical treatment?",
+"answer": "iatrogenic",
+"acceptable": [],
+"source": "General medical terms (study set)",
+"origin": "generated",
+"id": "sx-0983"
+},
+{
+"category": "Medical Terminology",
+"question": "What medical term means having no known cause?",
+"answer": "idiopathic",
+"acceptable": [],
+"source": "General medical terms (study set)",
+"origin": "generated",
+"id": "sx-0984"
+},
+{
+"category": "Medical Terminology",
+"question": "What medical term means inability to control the bladder or bowels?",
+"answer": "incontinence",
+"acceptable": [],
+"source": "General medical terms (study set)",
+"origin": "generated",
+"id": "sx-0985"
+},
+{
+"category": "Medical Terminology",
+"question": "What medical term means abnormal hardening of tissue?",
+"answer": "induration",
+"acceptable": [],
+"source": "General medical terms (study set)",
+"origin": "generated",
+"id": "sx-0986"
+},
+{
+"category": "Medical Terminology",
+"question": "What medical term means tissue death caused by loss of blood supply?",
+"answer": "infarction",
+"acceptable": [],
+"source": "General medical terms (study set)",
+"origin": "generated",
+"id": "sx-0987"
+},
+{
+"category": "Medical Terminology",
+"question": "What medical term means reduced blood flow to a tissue?",
+"answer": "ischemia",
+"acceptable": [],
+"source": "General medical terms (study set)",
+"origin": "generated",
+"id": "sx-0988"
+},
+{
+"category": "Medical Terminology",
+"question": "What medical term means yellowing of the skin and eyes from excess bilirubin?",
+"answer": "jaundice",
+"acceptable": [],
+"source": "General medical terms (study set)",
+"origin": "generated",
+"id": "sx-0989"
+},
+{
+"category": "Medical Terminology",
+"question": "What medical term means an overgrown, raised scar?",
+"answer": "keloid",
+"acceptable": [],
+"source": "General medical terms (study set)",
+"origin": "generated",
+"id": "sx-0990"
+},
+{
+"category": "Medical Terminology",
+"question": "What medical term means a state of sluggishness and drowsiness?",
+"answer": "lethargy",
+"acceptable": [],
+"source": "General medical terms (study set)",
+"origin": "generated",
+"id": "sx-0991"
+},
+{
+"category": "Medical Terminology",
+"question": "What medical term means a general feeling of being unwell?",
+"answer": "malaise",
+"acceptable": [],
+"source": "General medical terms (study set)",
+"origin": "generated",
+"id": "sx-0992"
+},
+{
+"category": "Medical Terminology",
+"question": "What medical term means cancerous and able to spread?",
+"answer": "malignant",
+"acceptable": [],
+"source": "General medical terms (study set)",
+"origin": "generated",
+"id": "sx-0993"
+},
+{
+"category": "Medical Terminology",
+"question": "What medical term means black, tarry stool from digested blood?",
+"answer": "melena",
+"acceptable": [],
+"source": "General medical terms (study set)",
+"origin": "generated",
+"id": "sx-0994"
+},
+{
+"category": "Medical Terminology",
+"question": "What medical term means the first menstrual period?",
+"answer": "menarche",
+"acceptable": [],
+"source": "General medical terms (study set)",
+"origin": "generated",
+"id": "sx-0995"
+},
+{
+"category": "Medical Terminology",
+"question": "What medical term means the permanent end of menstruation?",
+"answer": "menopause",
+"acceptable": [],
+"source": "General medical terms (study set)",
+"origin": "generated",
+"id": "sx-0996"
+},
+{
+"category": "Medical Terminology",
+"question": "What medical term means the spread of cancer to distant parts of the body?",
+"answer": "metastasis",
+"acceptable": [],
+"source": "General medical terms (study set)",
+"origin": "generated",
+"id": "sx-0997"
+},
+{
+"category": "Medical Terminology",
+"question": "What medical term means urination?",
+"answer": "micturition",
+"acceptable": [],
+"source": "General medical terms (study set)",
+"origin": "generated",
+"id": "sx-0998"
+},
+{
+"category": "Medical Terminology",
+"question": "What medical term means constriction of the pupil?",
+"answer": "miosis",
+"acceptable": [],
+"source": "General medical terms (study set)",
+"origin": "generated",
+"id": "sx-0999"
+},
+{
+"category": "Medical Terminology",
+"question": "What medical term means dilation of the pupil?",
+"answer": "mydriasis",
+"acceptable": [],
+"source": "General medical terms (study set)",
+"origin": "generated",
+"id": "sx-1000"
+},
+{
+"category": "Medical Terminology",
+"question": "What medical term means nearsightedness?",
+"answer": "myopia",
+"acceptable": [],
+"source": "General medical terms (study set)",
+"origin": "generated",
+"id": "sx-1001"
+},
+{
+"category": "Medical Terminology",
+"question": "What medical term means farsightedness?",
+"answer": "hyperopia",
+"acceptable": [],
+"source": "General medical terms (study set)",
+"origin": "generated",
+"id": "sx-1002"
+},
+{
+"category": "Medical Terminology",
+"question": "What medical term means blurred vision from an irregularly curved cornea or lens?",
+"answer": "astigmatism",
+"acceptable": [],
+"source": "General medical terms (study set)",
+"origin": "generated",
+"id": "sx-1003"
+},
+{
+"category": "Medical Terminology",
+"question": "What medical term means misalignment of the eyes, sometimes called crossed eyes?",
+"answer": "strabismus",
+"acceptable": [],
+"source": "General medical terms (study set)",
+"origin": "generated",
+"id": "sx-1004"
+},
+{
+"category": "Medical Terminology",
+"question": "What medical term means rapid involuntary eye movements?",
+"answer": "nystagmus",
+"acceptable": [],
+"source": "General medical terms (study set)",
+"origin": "generated",
+"id": "sx-1005"
+},
+{
+"category": "Medical Terminology",
+"question": "What medical term means ringing in the ears?",
+"answer": "tinnitus",
+"acceptable": [],
+"source": "General medical terms (study set)",
+"origin": "generated",
+"id": "sx-1006"
+},
+{
+"category": "Medical Terminology",
+"question": "What medical term means a sensation of spinning?",
+"answer": "vertigo",
+"acceptable": [],
+"source": "General medical terms (study set)",
+"origin": "generated",
+"id": "sx-1007"
+},
+{
+"category": "Medical Terminology",
+"question": "What medical term means death of cells or tissue?",
+"answer": "necrosis",
+"acceptable": [],
+"source": "General medical terms (study set)",
+"origin": "generated",
+"id": "sx-1008"
+},
+{
+"category": "Medical Terminology",
+"question": "What medical term means waking at night to urinate?",
+"answer": "nocturia",
+"acceptable": [],
+"source": "General medical terms (study set)",
+"origin": "generated",
+"id": "sx-1009"
+},
+{
+"category": "Medical Terminology",
+"question": "What medical term means abnormally low urine output?",
+"answer": "oliguria",
+"acceptable": [],
+"source": "General medical terms (study set)",
+"origin": "generated",
+"id": "sx-1010"
+},
+{
+"category": "Medical Terminology",
+"question": "What medical term means excessive urine output?",
+"answer": "polyuria",
+"acceptable": [],
+"source": "General medical terms (study set)",
+"origin": "generated",
+"id": "sx-1011"
+},
+{
+"category": "Medical Terminology",
+"question": "What medical term means excessive thirst?",
+"answer": "polydipsia",
+"acceptable": [],
+"source": "General medical terms (study set)",
+"origin": "generated",
+"id": "sx-1012"
+},
+{
+"category": "Medical Terminology",
+"question": "What medical term means excessive hunger?",
+"answer": "polyphagia",
+"acceptable": [],
+"source": "General medical terms (study set)",
+"origin": "generated",
+"id": "sx-1013"
+},
+{
+"category": "Medical Terminology",
+"question": "What medical term means trouble breathing unless sitting or standing upright?",
+"answer": "orthopnea",
+"acceptable": [],
+"source": "General medical terms (study set)",
+"origin": "generated",
+"id": "sx-1014"
+},
+{
+"category": "Medical Terminology",
+"question": "What medical term means relieving symptoms without curing?",
+"answer": "palliative",
+"acceptable": [],
+"source": "General medical terms (study set)",
+"origin": "generated",
+"id": "sx-1015"
+},
+{
+"category": "Medical Terminology",
+"question": "What medical term means unusual paleness?",
+"answer": "pallor",
+"acceptable": [],
+"source": "General medical terms (study set)",
+"origin": "generated",
+"id": "sx-1016"
+},
+{
+"category": "Medical Terminology",
+"question": "What medical term means examining the body by touch?",
+"answer": "palpation",
+"acceptable": [],
+"source": "General medical terms (study set)",
+"origin": "generated",
+"id": "sx-1017"
+},
+{
+"category": "Medical Terminology",
+"question": "What medical term means tapping the body and listening to the sound produced?",
+"answer": "percussion",
+"acceptable": [],
+"source": "General medical terms (study set)",
+"origin": "generated",
+"id": "sx-1018"
+},
+{
+"category": "Medical Terminology",
+"question": "What medical term means a feeling of a pounding or racing heart?",
+"answer": "palpitation",
+"acceptable": [],
+"source": "General medical terms (study set)",
+"origin": "generated",
+"id": "sx-1019"
+},
+{
+"category": "Medical Terminology",
+"question": "What medical term means paralysis of the legs and lower body?",
+"answer": "paraplegia",
+"acceptable": [],
+"source": "General medical terms (study set)",
+"origin": "generated",
+"id": "sx-1020"
+},
+{
+"category": "Medical Terminology",
+"question": "What medical term means paralysis of all four limbs?",
+"answer": "quadriplegia",
+"acceptable": [],
+"source": "General medical terms (study set)",
+"origin": "generated",
+"id": "sx-1021"
+},
+{
+"category": "Medical Terminology",
+"question": "What medical term means numbness, tingling, or a pins and needles feeling?",
+"answer": "paresthesia",
+"acceptable": [],
+"source": "General medical terms (study set)",
+"origin": "generated",
+"id": "sx-1022"
+},
+{
+"category": "Medical Terminology",
+"question": "What medical term means a disease-causing organism?",
+"answer": "pathogen",
+"acceptable": [],
+"source": "General medical terms (study set)",
+"origin": "generated",
+"id": "sx-1023"
+},
+{
+"category": "Medical Terminology",
+"question": "What medical term means tiny pinpoint spots of bleeding in the skin?",
+"answer": "petechiae",
+"acceptable": [],
+"source": "General medical terms (study set)",
+"origin": "generated",
+"id": "sx-1024"
+},
+{
+"category": "Medical Terminology",
+"question": "What medical term means inflammation of a vein?",
+"answer": "phlebitis",
+"acceptable": [],
+"source": "General medical terms (study set)",
+"origin": "generated",
+"id": "sx-1025"
+},
+{
+"category": "Medical Terminology",
+"question": "What medical term means abnormal sensitivity to light?",
+"answer": "photophobia",
+"acceptable": [],
+"source": "General medical terms (study set)",
+"origin": "generated",
+"id": "sx-1026"
+},
+{
+"category": "Medical Terminology",
+"question": "What medical term means inflammation of the lining around the lungs?",
+"answer": "pleurisy",
+"acceptable": [],
+"source": "General medical terms (study set)",
+"origin": "generated",
+"id": "sx-1027"
+},
+{
+"category": "Medical Terminology",
+"question": "What medical term means a growth projecting from a mucous membrane?",
+"answer": "polyp",
+"acceptable": [],
+"source": "General medical terms (study set)",
+"origin": "generated",
+"id": "sx-1028"
+},
+{
+"category": "Medical Terminology",
+"question": "What medical term means an early symptom that signals the onset of disease?",
+"answer": "prodrome",
+"acceptable": [],
+"source": "General medical terms (study set)",
+"origin": "generated",
+"id": "sx-1029"
+},
+{
+"category": "Medical Terminology",
+"question": "What medical term means the expected course and outcome of a disease?",
+"answer": "prognosis",
+"acceptable": [],
+"source": "General medical terms (study set)",
+"origin": "generated",
+"id": "sx-1030"
+},
+{
+"category": "Medical Terminology",
+"question": "What medical term means treatment given to prevent disease?",
+"answer": "prophylaxis",
+"acceptable": [],
+"source": "General medical terms (study set)",
+"origin": "generated",
+"id": "sx-1031"
+},
+{
+"category": "Medical Terminology",
+"question": "What medical term means an artificial replacement for a body part?",
+"answer": "prosthesis",
+"acceptable": [],
+"source": "General medical terms (study set)",
+"origin": "generated",
+"id": "sx-1032"
+},
+{
+"category": "Medical Terminology",
+"question": "What medical term means itching?",
+"answer": "pruritus",
+"acceptable": [],
+"source": "General medical terms (study set)",
+"origin": "generated",
+"id": "sx-1033"
+},
+{
+"category": "Medical Terminology",
+"question": "What medical term means drooping of an organ or eyelid?",
+"answer": "ptosis",
+"acceptable": [],
+"source": "General medical terms (study set)",
+"origin": "generated",
+"id": "sx-1034"
+},
+{
+"category": "Medical Terminology",
+"question": "What medical term means containing pus?",
+"answer": "purulent",
+"acceptable": [],
+"source": "General medical terms (study set)",
+"origin": "generated",
+"id": "sx-1035"
+},
+{
+"category": "Medical Terminology",
+"question": "What medical term means crackling sounds heard in the lungs?",
+"answer": "rales",
+"acceptable": [
+"crackles"
+],
+"source": "General medical terms (study set)",
+"origin": "generated",
+"id": "sx-1036"
+},
+{
+"category": "Medical Terminology",
+"question": "What medical term means a period when signs of disease lessen or disappear?",
+"answer": "remission",
+"acceptable": [],
+"source": "General medical terms (study set)",
+"origin": "generated",
+"id": "sx-1037"
+},
+{
+"category": "Medical Terminology",
+"question": "What medical term means low, snoring lung sounds from mucus in larger airways?",
+"answer": "rhonchi",
+"acceptable": [],
+"source": "General medical terms (study set)",
+"origin": "generated",
+"id": "sx-1038"
+},
+{
+"category": "Medical Terminology",
+"question": "What medical term means bloody, as in wound drainage?",
+"answer": "sanguineous",
+"acceptable": [],
+"source": "General medical terms (study set)",
+"origin": "generated",
+"id": "sx-1039"
+},
+{
+"category": "Medical Terminology",
+"question": "What medical term means clear and watery, as in wound drainage?",
+"answer": "serous",
+"acceptable": [],
+"source": "General medical terms (study set)",
+"origin": "generated",
+"id": "sx-1040"
+},
+{
+"category": "Medical Terminology",
+"question": "What medical term means a life-threatening, body-wide response to infection?",
+"answer": "sepsis",
+"acceptable": [],
+"source": "General medical terms (study set)",
+"origin": "generated",
+"id": "sx-1041"
+},
+{
+"category": "Medical Terminology",
+"question": "What medical term means a lasting condition that results from a disease or injury?",
+"answer": "sequela",
+"acceptable": [],
+"source": "General medical terms (study set)",
+"origin": "generated",
+"id": "sx-1042"
+},
+{
+"category": "Medical Terminology",
+"question": "What medical term means an instrument that measures blood pressure?",
+"answer": "sphygmomanometer",
+"acceptable": [],
+"source": "General medical terms (study set)",
+"origin": "generated",
+"id": "sx-1043"
+},
+{
+"category": "Medical Terminology",
+"question": "What medical term means an injury to a ligament?",
+"answer": "sprain",
+"acceptable": [],
+"source": "General medical terms (study set)",
+"origin": "generated",
+"id": "sx-1044"
+},
+{
+"category": "Medical Terminology",
+"question": "What medical term means an injury to a muscle or tendon?",
+"answer": "strain",
+"acceptable": [],
+"source": "General medical terms (study set)",
+"origin": "generated",
+"id": "sx-1045"
+},
+{
+"category": "Medical Terminology",
+"question": "What medical term means abnormal narrowing of a passage?",
+"answer": "stenosis",
+"acceptable": [],
+"source": "General medical terms (study set)",
+"origin": "generated",
+"id": "sx-1046"
+},
+{
+"category": "Medical Terminology",
+"question": "What medical term means a harsh, high-pitched breathing sound from upper airway blockage?",
+"answer": "stridor",
+"acceptable": [],
+"source": "General medical terms (study set)",
+"origin": "generated",
+"id": "sx-1047"
+},
+{
+"category": "Medical Terminology",
+"question": "What medical term means the contraction phase of the heartbeat?",
+"answer": "systole",
+"acceptable": [],
+"source": "General medical terms (study set)",
+"origin": "generated",
+"id": "sx-1048"
+},
+{
+"category": "Medical Terminology",
+"question": "What medical term means an abnormally fast heart rate?",
+"answer": "tachycardia",
+"acceptable": [],
+"source": "General medical terms (study set)",
+"origin": "generated",
+"id": "sx-1049"
+},
+{
+"category": "Medical Terminology",
+"question": "What medical term means abnormally rapid breathing?",
+"answer": "tachypnea",
+"acceptable": [],
+"source": "General medical terms (study set)",
+"origin": "generated",
+"id": "sx-1050"
+},
+{
+"category": "Medical Terminology",
+"question": "What medical term means sustained muscle spasms, often from low calcium?",
+"answer": "tetany",
+"acceptable": [],
+"source": "General medical terms (study set)",
+"origin": "generated",
+"id": "sx-1051"
+},
+{
+"category": "Medical Terminology",
+"question": "What medical term means formation of a clot inside a blood vessel?",
+"answer": "thrombosis",
+"acceptable": [],
+"source": "General medical terms (study set)",
+"origin": "generated",
+"id": "sx-1052"
+},
+{
+"category": "Medical Terminology",
+"question": "What medical term means sorting patients by how urgently they need care?",
+"answer": "triage",
+"acceptable": [],
+"source": "General medical terms (study set)",
+"origin": "generated",
+"id": "sx-1053"
+},
+{
+"category": "Medical Terminology",
+"question": "What medical term means hives?",
+"answer": "urticaria",
+"acceptable": [],
+"source": "General medical terms (study set)",
+"origin": "generated",
+"id": "sx-1054"
+},
+{
+"category": "Medical Terminology",
+"question": "What medical term means narrowing of blood vessels?",
+"answer": "vasoconstriction",
+"acceptable": [],
+"source": "General medical terms (study set)",
+"origin": "generated",
+"id": "sx-1055"
+},
+{
+"category": "Medical Terminology",
+"question": "What medical term means widening of blood vessels?",
+"answer": "vasodilation",
+"acceptable": [],
+"source": "General medical terms (study set)",
+"origin": "generated",
+"id": "sx-1056"
+},
+{
+"category": "Medical Terminology",
+"question": "What medical term means injection of cement into a fractured vertebra?",
+"answer": "vertebroplasty",
+"acceptable": [],
+"source": "General medical terms (study set)",
+"origin": "generated",
+"id": "sx-1057"
+},
+{
+"category": "Medical Terminology",
+"question": "What medical term means a raised, itchy area of skin?",
+"answer": "wheal",
+"acceptable": [],
+"source": "General medical terms (study set)",
+"origin": "generated",
+"id": "sx-1058"
+},
+{
+"category": "Medical Terminology",
+"question": "What medical term means a whistling sound during breathing?",
+"answer": "wheeze",
+"acceptable": [],
+"source": "General medical terms (study set)",
+"origin": "generated",
+"id": "sx-1059"
+},
+{
+"category": "Medical Terminology",
+"question": "What medical term means dry mouth?",
+"answer": "xerostomia",
+"acceptable": [],
+"source": "General medical terms (study set)",
+"origin": "generated",
+"id": "sx-1060"
+},
+{
+"category": "Medical Terminology",
+"question": "What medical term means inflammation of the appendix?",
+"answer": "appendicitis",
+"acceptable": [],
+"source": "General medical terms (study set)",
+"origin": "generated",
+"id": "sx-1061"
+},
+{
+"category": "Medical Terminology",
+"question": "What medical term means inflammation of the gallbladder?",
+"answer": "cholecystitis",
+"acceptable": [],
+"source": "General medical terms (study set)",
+"origin": "generated",
+"id": "sx-1062"
+},
+{
+"category": "Medical Terminology",
+"question": "What medical term means inflammation of small pouches in the wall of the colon?",
+"answer": "diverticulitis",
+"acceptable": [],
+"source": "General medical terms (study set)",
+"origin": "generated",
+"id": "sx-1063"
+},
+{
+"category": "Medical Terminology",
+"question": "What medical term means kidney stones?",
+"answer": "nephrolithiasis",
+"acceptable": [],
+"source": "General medical terms (study set)",
+"origin": "generated",
+"id": "sx-1064"
+},
+{
+"category": "Medical Terminology",
+"question": "What medical term means infection or inflammation of the middle ear?",
+"answer": "otitis media",
+"acceptable": [],
+"source": "General medical terms (study set)",
+"origin": "generated",
+"id": "sx-1065"
+},
+{
+"category": "Medical Terminology",
+"question": "What medical term means pink eye?",
+"answer": "conjunctivitis",
+"acceptable": [],
+"source": "General medical terms (study set)",
+"origin": "generated",
+"id": "sx-1066"
+},
+{
+"category": "Medical Terminology",
+"question": "What medical term means whooping cough?",
+"answer": "pertussis",
+"acceptable": [],
+"source": "General medical terms (study set)",
+"origin": "generated",
+"id": "sx-1067"
+},
+{
+"category": "Medical Terminology",
+"question": "What medical term means chickenpox?",
+"answer": "varicella",
+"acceptable": [
+"chicken pox"
+],
+"source": "General medical terms (study set)",
+"origin": "generated",
+"id": "sx-1068"
+},
+{
+"category": "Medical Terminology",
+"question": "What medical term means shingles?",
+"answer": "herpes zoster",
+"acceptable": [],
+"source": "General medical terms (study set)",
+"origin": "generated",
+"id": "sx-1069"
+},
+{
+"category": "Medical Terminology",
+"question": "What medical term means measles?",
+"answer": "rubeola",
+"acceptable": [
+"measles"
+],
+"source": "General medical terms (study set)",
+"origin": "generated",
+"id": "sx-1070"
+},
+{
+"category": "Medical Terminology",
+"question": "What medical term means German measles?",
+"answer": "rubella",
+"acceptable": [],
+"source": "General medical terms (study set)",
+"origin": "generated",
+"id": "sx-1071"
+},
+{
+"category": "Medical Terminology",
+"question": "What medical term means inflammation of the parotid salivary gland, as seen in mumps?",
+"answer": "parotitis",
+"acceptable": [],
+"source": "General medical terms (study set)",
+"origin": "generated",
+"id": "sx-1072"
+},
+{
+"category": "Medical Terminology",
+"question": "What medical term means a bacterial disease that causes lockjaw?",
+"answer": "tetanus",
+"acceptable": [],
+"source": "General medical terms (study set)",
+"origin": "generated",
+"id": "sx-1073"
+},
+{
+"category": "Medical Terminology",
+"question": "What medical term means a mycobacterial infection that mainly attacks the lungs?",
+"answer": "tuberculosis",
+"acceptable": [],
+"source": "General medical terms (study set)",
+"origin": "generated",
+"id": "sx-1074"
+},
+{
+"category": "Medical Terminology",
+"question": "What medical term means a contagious skin infection with honey-colored crusts?",
+"answer": "impetigo",
+"acceptable": [],
+"source": "General medical terms (study set)",
+"origin": "generated",
+"id": "sx-1075"
+},
+{
+"category": "Medical Terminology",
+"question": "What medical term means an itchy skin infestation caused by a burrowing mite?",
+"answer": "scabies",
+"acceptable": [],
+"source": "General medical terms (study set)",
+"origin": "generated",
+"id": "sx-1076"
+},
+{
+"category": "Medical Terminology",
+"question": "What medical term means an infestation with lice?",
+"answer": "pediculosis",
+"acceptable": [],
+"source": "General medical terms (study set)",
+"origin": "generated",
+"id": "sx-1077"
+},
+{
+"category": "Medical Terminology",
+"question": "What medical term means a fungal skin infection known as ringworm?",
+"answer": "tinea",
+"acceptable": [],
+"source": "General medical terms (study set)",
+"origin": "generated",
+"id": "sx-1078"
+},
+{
+"category": "Medical Terminology",
+"question": "What medical term means a chronic immune disease causing thick, scaly skin plaques?",
+"answer": "psoriasis",
+"acceptable": [],
+"source": "General medical terms (study set)",
+"origin": "generated",
+"id": "sx-1079"
+},
+{
+"category": "Medical Terminology",
+"question": "What medical term means loss of skin pigment in patches?",
+"answer": "vitiligo",
+"acceptable": [],
+"source": "General medical terms (study set)",
+"origin": "generated",
+"id": "sx-1080"
+},
+{
+"category": "Medical Terminology",
+"question": "What medical term means the most dangerous common form of skin cancer?",
+"answer": "melanoma",
+"acceptable": [],
+"source": "General medical terms (study set)",
+"origin": "generated",
+"id": "sx-1081"
+},
+{
+"category": "Medical Terminology",
+"question": "What medical term means arthritis caused by uric acid crystals?",
+"answer": "gout",
+"acceptable": [],
+"source": "General medical terms (study set)",
+"origin": "generated",
+"id": "sx-1082"
+},
+{
+"category": "Medical Terminology",
+"question": "What medical term means a disorder of recurring seizures?",
+"answer": "epilepsy",
+"acceptable": [],
+"source": "General medical terms (study set)",
+"origin": "generated",
+"id": "sx-1083"
+},
+{
+"category": "Medical Terminology",
+"question": "What medical term means a buildup of cerebrospinal fluid in the brain?",
+"answer": "hydrocephalus",
+"acceptable": [],
+"source": "General medical terms (study set)",
+"origin": "generated",
+"id": "sx-1084"
 }
 ]
