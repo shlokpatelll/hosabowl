@@ -21,6 +21,29 @@ const CATEGORIES = [
   'Pharmacology',
 ];
 
+/**
+ * How often each category comes up, from the official HOSA Bowl test plan:
+ * 12% for each of five core areas, and 40% shared by the other eight (5% each).
+ * Categories that are not on the plan only appear when a player picks them.
+ */
+const WEIGHTS = {
+  'HOSA': 12,
+  'Parliamentary Procedure': 12,
+  'Current Health Topics': 12,
+  'Medical Terminology': 12,
+  'Anatomy & Physiology': 12,
+  'History of Medicine': 5,
+  'Health Care Systems': 5,
+  'Health Careers': 5,
+  'Legal & Ethical': 5,
+  'Nutrition': 5,
+  'Safety': 5,
+  'Infection Control': 5,
+  'Math Conversions': 5,
+  'Pathophysiology & Disease': 0,
+  'Pharmacology': 0,
+};
+
 const CATEGORY_GROUPS = {
   'HOSA Related': ['HOSA'],
   'Parliamentary Procedure': ['Parliamentary Procedure'],
@@ -132,16 +155,34 @@ class QuestionBank {
 
   /**
    * Pick a random question matching the filter that is not in `seen`.
-   * If every matching question has been seen, `seen` is cleared for that pool (the deck reshuffles).
+   * A category is chosen first, using the test plan weights, then a question inside it.
+   * When a category runs out of unseen questions, only that category reshuffles.
    * Returns null when nothing matches the filter at all.
    */
   random(filter = {}, seen = new Set(), rng = Math.random) {
     const pool = this.filter(filter);
     if (!pool.length) return null;
-    let fresh = pool.filter((q) => !seen.has(q.id));
+    const byCat = new Map();
+    for (const q of pool) {
+      if (!byCat.has(q.category)) byCat.set(q.category, []);
+      byCat.get(q.category).push(q);
+    }
+    // Off-plan categories get a normal 5% share when the player picked a subset that includes them.
+    const picks = (filter.categories || []).length;
+    const chosenByPlayer = picks > 0 && picks < CATEGORIES.length;
+    let cats = [...byCat.keys()].map((name) => [name, WEIGHTS[name] || (chosenByPlayer ? 5 : 0)]);
+    if (!cats.some(([, w]) => w > 0)) cats = cats.map(([name]) => [name, 1]);
+    let r = rng() * cats.reduce((sum, [, w]) => sum + w, 0);
+    let category = cats.filter(([, w]) => w > 0).pop()[0];
+    for (const [name, w] of cats) {
+      if (w > 0 && r < w) { category = name; break; }
+      r -= w;
+    }
+    const list = byCat.get(category);
+    let fresh = list.filter((q) => !seen.has(q.id));
     if (!fresh.length) {
-      for (const q of pool) seen.delete(q.id);
-      fresh = pool;
+      for (const q of list) seen.delete(q.id);
+      fresh = list;
     }
     const picked = fresh[Math.floor(rng() * fresh.length)];
     return picked.make ? picked.make(rng) : picked;
@@ -162,4 +203,4 @@ class QuestionBank {
   }
 }
 
-module.exports = { QuestionBank, normalizeQuestion, CATEGORIES, CATEGORY_GROUPS };
+module.exports = { QuestionBank, normalizeQuestion, CATEGORIES, CATEGORY_GROUPS, WEIGHTS };

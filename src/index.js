@@ -6,10 +6,11 @@ import roomModule from './room.js';
 import health from '../data/questions/health.json';
 import parli from '../data/questions/hosa_parli.json';
 import notes from '../data/questions/notes.json';
+import sources from '../data/questions/sources.json';
 
 const { QuestionBank, CATEGORY_GROUPS } = questions;
 const { Room } = roomModule;
-const bank = new QuestionBank([...health, ...parli, ...notes].filter((q) => !dynamic.REPLACES.has(q.id)));
+const bank = new QuestionBank([...health, ...parli, ...notes, ...sources].filter((q) => !dynamic.REPLACES.has(q.id)));
 bank.addDynamic(dynamic.DYNAMIC);
 
 const ROOM_CODE_RE = /^[a-z0-9][a-z0-9-]{0,31}$/;
