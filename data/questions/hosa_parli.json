@@ -24,7 +24,7 @@
   {
     "id": "hp-0003",
     "category": "HOSA",
-    "question": "At the November 1975 planning meeting, representatives of six states voted to form the American Health Occupations Education Student Organization, an early name later changed to HOSA. What was that organization's acronym?",
+    "question": "HOSA's original name, American Health Occupations Education Student Organization, had what acronym?",
     "answer": "AHOESO",
     "acceptable": [],
     "source": "https://hosa.org/history/",
@@ -76,7 +76,7 @@
   {
     "id": "hp-0008",
     "category": "HOSA",
-    "question": "HOSA's original motto, submitted by the Florida State Association, read \"The Hands of Youth Mold the Health of Tomorrow.\" In 1979, recognizing that HOSA also serves adults, the Delegate Assembly replaced which word with \"HOSA\"?",
+    "question": "In 1979, HOSA's motto \"The Hands of Youth\" replaced which word with \"HOSA\"?",
     "answer": "Youth",
     "acceptable": [],
     "source": "https://hosa.org/history/",
@@ -118,10 +118,10 @@
   {
     "id": "hp-0012",
     "category": "HOSA",
-    "question": "In the official description of the HOSA emblem, the circle represents the continuity of health care and the triangle the three aspects of well-being. What element signifies the caring of each HOSA member?",
+    "question": "In the HOSA emblem, what element signifies the caring of each member?",
     "answer": "Hands",
     "acceptable": [
-      "The hands"
+      "the hands"
     ],
     "source": "https://hosa.org/history/",
     "origin": "generated"
@@ -323,10 +323,10 @@
   {
     "id": "hp-0030",
     "category": "HOSA",
-    "question": "The HOSA Bylaws list five divisions that chartered associations may include: Secondary, Postsecondary/Collegiate, Middle School, Alumni, and what division made up of health professionals and other adults who support Health Science Education?",
+    "question": "HOSA's divisions are Secondary, Postsecondary/Collegiate, Middle School, Alumni, and what?",
     "answer": "Professional",
     "acceptable": [
-      "Professional Division"
+      "professional division"
     ],
     "source": "https://hosa.org/wp-content/uploads/2026/05/HOSA-BYLAWS-to-post-May-2026.pdf (HOSA Bylaws)",
     "origin": "generated"
@@ -365,11 +365,12 @@
   {
     "id": "hp-0034",
     "category": "HOSA",
-    "question": "What ILC committee, made up of a secondary and a postsecondary/collegiate student and advisor, reviews the list of delegates, reports the number present at each session, and distributes and tallies ballots?",
+    "question": "Which ILC committee counts delegates and tallies ballots?",
     "answer": "Credentials/Tellers Committee",
     "acceptable": [
-      "Credentials and Tellers Committee",
-      "Credentials Committee"
+      "credentials committee",
+      "tellers committee",
+      "credentials and tellers"
     ],
     "source": "https://hosa.org/wp-content/uploads/2026/05/HOSA-BYLAWS-to-post-May-2026.pdf (HOSA Bylaws)",
     "origin": "generated"
@@ -377,11 +378,12 @@
   {
     "id": "hp-0035",
     "category": "HOSA",
-    "question": "With the approval of the Executive Council, what HOSA committee proposes to the convention a list of rules, an order of business, and a code of conduct for the International Leadership Conference?",
+    "question": "Which HOSA committee proposes ILC rules, order of business, and code of conduct?",
     "answer": "Rules/Arbitration Committee",
     "acceptable": [
-      "Rules and Arbitration Committee",
-      "Rules Committee"
+      "rules committee",
+      "arbitration committee",
+      "rules and arbitration"
     ],
     "source": "https://hosa.org/wp-content/uploads/2026/05/HOSA-BYLAWS-to-post-May-2026.pdf (HOSA Bylaws)",
     "origin": "generated"
@@ -581,11 +583,10 @@
   {
     "id": "hp-0054",
     "category": "HOSA",
-    "question": "Each HOSA Bowl buzzer round lasts 10 minutes. For how many minutes do team members compete head-to-head against the member with the same letter before the round opens to all four members?",
+    "question": "In a 10-minute HOSA Bowl round, how many minutes are head-to-head?",
     "answer": "8",
     "acceptable": [
-      "Eight",
-      "8 minutes"
+      "eight"
     ],
     "source": "https://hosa.org/wp-content/uploads/2026/08/HOSA-Bowl-26-27.pdf (HOSA Bowl guidelines 2026-27)",
     "origin": "generated"
@@ -761,10 +762,10 @@
   {
     "id": "hp-0070",
     "category": "HOSA",
-    "question": "Named for a traditional medical symbol, what HOSA special award honors an individual or group showing extraordinary leadership in promoting HOSA as the pipeline for young people into the health professions?",
+    "question": "Which HOSA award honors leadership promoting HOSA as a health professions pipeline?",
     "answer": "Caduceus Award",
     "acceptable": [
-      "Caduceus"
+      "caduceus"
     ],
     "source": "https://hosa.org/wp-content/uploads/2026/01/Section-A-2025-Final.pdf (HOSA Handbook Section A, 2025)",
     "origin": "generated"
@@ -880,17 +881,13 @@
   {
     "id": "hp-0080",
     "category": "HOSA",
-    "question": "The official HOSA colors selected at the 1976 Constitutional Convention are:",
-    "answer": "Maroon, medical white, and navy blue",
-    "acceptable": [],
+    "question": "HOSA's official colors are maroon, navy blue, and what?",
+    "answer": "Medical white",
+    "acceptable": [
+      "white"
+    ],
     "source": "https://hosa.org/history/",
-    "origin": "generated",
-    "choices": [
-      "Red, white, and royal blue",
-      "Maroon, medical white, and navy blue",
-      "Navy blue, gold, and white",
-      "Maroon, gold, and navy blue"
-    ]
+    "origin": "generated"
   },
   {
     "id": "hp-0081",
@@ -955,62 +952,43 @@
   {
     "id": "hp-0085",
     "category": "HOSA",
-    "question": "HOSA Bowl was first presented as a demonstration (but not adopted) at the Second National Leadership Conference, held in:",
-    "answer": "Cherry Hill, New Jersey",
+    "question": "HOSA Bowl was first demonstrated at the national conference in which New Jersey city?",
+    "answer": "Cherry Hill",
     "acceptable": [],
     "source": "https://hosa.org/history/",
-    "origin": "generated",
-    "choices": [
-      "Oklahoma City, Oklahoma",
-      "Albuquerque, New Mexico",
-      "Cherry Hill, New Jersey",
-      "Asheville, North Carolina"
-    ]
+    "origin": "generated"
   },
   {
     "id": "hp-0086",
     "category": "HOSA",
-    "question": "At the Third National Conference in 1980, which two events were conducted as pilot events?",
-    "answer": "Parliamentary Procedure and Community Awareness",
+    "question": "Parliamentary Procedure and what other event were piloted at HOSA's 1980 national conference?",
+    "answer": "Community Awareness",
     "acceptable": [],
     "source": "https://hosa.org/history/",
-    "origin": "generated",
-    "choices": [
-      "Medical Terminology and Medical Spelling",
-      "Parliamentary Procedure and Community Awareness",
-      "HOSA Bowl and Outstanding Chapter",
-      "CPR/First Aid and Nursing Assisting"
-    ]
+    "origin": "generated"
   },
   {
     "id": "hp-0087",
     "category": "HOSA",
-    "question": "HOSA, Inc. was formed in 1980 primarily to:",
-    "answer": "Serve as the legally responsible agent for the student organization",
-    "acceptable": [],
+    "question": "HOSA, Inc., formed in 1980, serves as what kind of agent for the student organization?",
+    "answer": "Legally responsible agent",
+    "acceptable": [
+      "legal",
+      "legally responsible"
+    ],
     "source": "https://hosa.org/history/",
-    "origin": "generated",
-    "choices": [
-      "Manage the competitive events program",
-      "Elect the student officers",
-      "Publish the HOSA E-Magazine",
-      "Serve as the legally responsible agent for the student organization"
-    ]
+    "origin": "generated"
   },
   {
     "id": "hp-0088",
     "category": "HOSA",
-    "question": "In 1960, before HOSA existed, health occupations students' organizational needs were met through Future Nurses Clubs and:",
-    "answer": "Vocational Industrial Clubs of America (VICA)",
-    "acceptable": [],
+    "question": "Before HOSA, health occupations students joined Future Nurses Clubs and what organization known as VICA?",
+    "answer": "Vocational Industrial Clubs of America",
+    "acceptable": [
+      "VICA"
+    ],
     "source": "https://hosa.org/history/",
-    "origin": "generated",
-    "choices": [
-      "Future Business Leaders of America",
-      "Vocational Industrial Clubs of America (VICA)",
-      "Distributive Education Clubs of America",
-      "Future Farmers of America"
-    ]
+    "origin": "generated"
   },
   {
     "id": "hp-0089",
@@ -1030,47 +1008,33 @@
   {
     "id": "hp-0090",
     "category": "HOSA",
-    "question": "In 1977, HOSA was one of two new student organizations recognized by the U.S. Office of Education. The other was:",
+    "question": "In 1977, the U.S. Office of Education recognized HOSA and what industrial arts student association?",
     "answer": "American Industrial Arts Student Association",
-    "acceptable": [],
+    "acceptable": [
+      "AIASA"
+    ],
     "source": "https://hosa.org/history/",
-    "origin": "generated",
-    "choices": [
-      "Vocational Industrial Clubs of America",
-      "Distributive Education Clubs of America",
-      "American Industrial Arts Student Association",
-      "Future Business Leaders of America"
-    ]
+    "origin": "generated"
   },
   {
     "id": "hp-0091",
     "category": "HOSA",
-    "question": "According to the HOSA Bylaws, members of which division pay no affiliation fees and may not vote, make motions, hold office, or compete in events?",
+    "question": "Which HOSA division pays no affiliation fees and cannot vote or compete?",
     "answer": "Alumni Division",
-    "acceptable": [],
+    "acceptable": [
+      "alumni"
+    ],
     "source": "https://hosa.org/wp-content/uploads/2026/05/HOSA-BYLAWS-to-post-May-2026.pdf (HOSA Bylaws)",
-    "origin": "generated",
-    "choices": [
-      "Professional Division",
-      "Postsecondary/Collegiate Division",
-      "Alumni Division",
-      "Middle School Division"
-    ]
+    "origin": "generated"
   },
   {
     "id": "hp-0092",
     "category": "HOSA",
-    "question": "According to the HOSA Bylaws, members-at-large are NOT eligible to:",
-    "answer": "Serve as voting delegates to the International Leadership Conference",
+    "question": "Can HOSA members-at-large serve as voting delegates at the ILC?",
+    "answer": "No",
     "acceptable": [],
     "source": "https://hosa.org/wp-content/uploads/2026/05/HOSA-BYLAWS-to-post-May-2026.pdf (HOSA Bylaws)",
-    "origin": "generated",
-    "choices": [
-      "Serve as voting delegates to the International Leadership Conference",
-      "Affiliate directly with a chartered association",
-      "Affiliate by geographic region",
-      "Be members where no active chapter is established"
-    ]
+    "origin": "generated"
   },
   {
     "id": "hp-0093",
@@ -1090,32 +1054,27 @@
   {
     "id": "hp-0094",
     "category": "HOSA",
-    "question": "According to the HOSA Bylaws, if no candidate for international office receives a majority vote:",
-    "answer": "Another round of balloting begins immediately, with the candidate receiving the fewest votes removed",
-    "acceptable": [],
+    "question": "If no candidate for HOSA international office gets a majority vote, what happens after dropping the lowest candidate?",
+    "answer": "Another ballot",
+    "acceptable": [
+      "another round of balloting",
+      "revote",
+      "vote again",
+      "reballot"
+    ],
     "source": "https://hosa.org/wp-content/uploads/2026/05/HOSA-BYLAWS-to-post-May-2026.pdf (HOSA Bylaws)",
-    "origin": "generated",
-    "choices": [
-      "The HOSA, Inc. Board of Directors appoints the officer",
-      "The candidate with a plurality is declared elected",
-      "Another round of balloting begins immediately, with the candidate receiving the fewest votes removed",
-      "The election is postponed to the next conference"
-    ]
+    "origin": "generated"
   },
   {
     "id": "hp-0095",
     "category": "HOSA",
-    "question": "All of the following are true of HOSA international officer elections EXCEPT:",
-    "answer": "Write-in votes are permitted",
-    "acceptable": [],
+    "question": "In HOSA international officer elections, are write-in votes permitted?",
+    "answer": "No",
+    "acceptable": [
+      "not permitted"
+    ],
     "source": "https://hosa.org/wp-content/uploads/2026/05/HOSA-BYLAWS-to-post-May-2026.pdf (HOSA Bylaws)",
-    "origin": "generated",
-    "choices": [
-      "Officers other than the President are elected by ballot",
-      "Write-in votes are permitted",
-      "Qualified candidates may be nominated from the floor",
-      "A candidate may seek only one office at a time"
-    ]
+    "origin": "generated"
   },
   {
     "id": "hp-0096",
@@ -1150,17 +1109,14 @@
   {
     "id": "hp-0098",
     "category": "HOSA",
-    "question": "According to the HOSA Bylaws, which body manages all HOSA finances and furnishes an annual audit to each chartered association?",
-    "answer": "The Board of Directors of HOSA, Inc.",
-    "acceptable": [],
+    "question": "Which body manages HOSA finances and furnishes an annual audit?",
+    "answer": "Board of Directors",
+    "acceptable": [
+      "HOSA Board of Directors",
+      "board of directors of HOSA Inc"
+    ],
     "source": "https://hosa.org/wp-content/uploads/2026/05/HOSA-BYLAWS-to-post-May-2026.pdf (HOSA Bylaws)",
-    "origin": "generated",
-    "choices": [
-      "The Board of Directors of HOSA, Inc.",
-      "The Credentials/Tellers Committee",
-      "The HOSA-100 International Advisory Council",
-      "The International Executive Council"
-    ]
+    "origin": "generated"
   },
   {
     "id": "hp-0099",
@@ -1270,32 +1226,29 @@
   {
     "id": "hp-0106",
     "category": "HOSA",
-    "question": "In a HOSA Bowl buzzer round, during the final two minutes of the 10-minute round:",
-    "answer": "Any of the four team members may buzz in and answer",
-    "acceptable": [],
+    "question": "In the final two minutes of a HOSA Bowl round, how many team members may buzz?",
+    "answer": "All four",
+    "acceptable": [
+      "four",
+      "4",
+      "all 4",
+      "any"
+    ],
     "source": "https://hosa.org/wp-content/uploads/2026/08/HOSA-Bowl-26-27.pdf (HOSA Bowl guidelines 2026-27)",
-    "origin": "generated",
-    "choices": [
-      "Only Team Member A may answer",
-      "Each question is read only once with no rebound",
-      "Teams may write notes to one another",
-      "Any of the four team members may buzz in and answer"
-    ]
+    "origin": "generated"
   },
   {
     "id": "hp-0107",
     "category": "HOSA",
-    "question": "If a HOSA Bowl match remains tied after the tiebreaker items, the team that advances is determined by:",
+    "question": "If a HOSA Bowl match stays tied after tiebreakers, what scores decide it?",
     "answer": "Round One test scores",
-    "acceptable": [],
+    "acceptable": [
+      "round one",
+      "round 1 test",
+      "written test"
+    ],
     "source": "https://hosa.org/wp-content/uploads/2026/08/HOSA-Bowl-26-27.pdf (HOSA Bowl guidelines 2026-27)",
-    "origin": "generated",
-    "choices": [
-      "Sudden-death questions",
-      "Round One test scores",
-      "A coin toss",
-      "Dress code bonus points"
-    ]
+    "origin": "generated"
   },
   {
     "id": "hp-0108",
@@ -1315,32 +1268,22 @@
   {
     "id": "hp-0109",
     "category": "HOSA",
-    "question": "Which of the following activities would NOT be approved for Barbara James Service Award hours?",
-    "answer": "Building a parade float that promotes HOSA",
+    "question": "Would building a HOSA parade float count toward Barbara James Service Award hours?",
+    "answer": "No",
     "acceptable": [],
     "source": "https://hosa.org/wp-content/uploads/2026/08/BJSA-26-27.pdf (Barbara James Service Award guidelines 2026-27)",
-    "origin": "generated",
-    "choices": [
-      "Helping at a community flu clinic",
-      "Serving as a rescue squad volunteer",
-      "Building a parade float that promotes HOSA",
-      "Volunteering at a hospice"
-    ]
+    "origin": "generated"
   },
   {
     "id": "hp-0110",
     "category": "HOSA",
-    "question": "Under HOSA's dress code, the Business Dress alternative to the official uniform calls for a suit in which colors?",
-    "answer": "Black or navy blue",
-    "acceptable": [],
+    "question": "HOSA's Business Dress alternative allows a suit in black or what color?",
+    "answer": "Navy blue",
+    "acceptable": [
+      "navy"
+    ],
     "source": "https://hosa.org/wp-content/uploads/2026/08/26-27-HOSA-Appendix-D-Dress-Code-FINAL-.docx-1.pdf (Appendix D Dress Code) ; https://hosa.org/wp-content/uploads/2026/01/Section-A-2025-Final.pdf (HOSA Handbook Section A, 2025)",
-    "origin": "generated",
-    "choices": [
-      "Any dark color",
-      "Gray or black",
-      "Black or navy blue",
-      "Navy blue or maroon"
-    ]
+    "origin": "generated"
   },
   {
     "id": "hp-0111",
@@ -1390,62 +1333,46 @@
   {
     "id": "hp-0114",
     "category": "HOSA",
-    "question": "A HOSA member elected President-Elect serves:",
-    "answer": "One year as President-Elect and one year as President",
-    "acceptable": [],
+    "question": "How many years does a HOSA member serve as President-Elect before becoming President?",
+    "answer": "1",
+    "acceptable": [
+      "one",
+      "one year"
+    ],
     "source": "https://hosa.org/wp-content/uploads/2026/01/Section-A-2025-Final.pdf (HOSA Handbook Section A, 2025)",
-    "origin": "generated",
-    "choices": [
-      "Two years as President-Elect",
-      "One year as President-Elect and one year as President",
-      "One year as President-Elect and two years as President",
-      "One year as President-Elect only"
-    ]
+    "origin": "generated"
   },
   {
     "id": "hp-0115",
     "category": "HOSA",
-    "question": "To be a candidate for the HOSA International Executive Council, a member must have a minimum grade point average of:",
-    "answer": "2.0 on a 4-point scale",
-    "acceptable": [],
+    "question": "What minimum GPA, on a 4-point scale, must HOSA Executive Council candidates have?",
+    "answer": "2.0",
+    "acceptable": [
+      "2",
+      "two"
+    ],
     "source": "https://hosa.org/wp-content/uploads/2026/11/Policies-and-Procedures-June-2026.docx.pdf (HOSA Policies and Procedures, June 2026) ; https://hosa.org/wp-content/uploads/2026/01/Section-A-2025-Final.pdf (HOSA Handbook Section A, 2025)",
-    "origin": "generated",
-    "choices": [
-      "3.0 on a 4-point scale",
-      "2.0 on a 4-point scale",
-      "3.5 on a 4-point scale",
-      "2.5 on a 4-point scale"
-    ]
+    "origin": "generated"
   },
   {
     "id": "hp-0116",
     "category": "HOSA",
-    "question": "HOSA is one of the career and technical student organizations recognized by the U.S. Department of Education. Which of the following is NOT one of those organizations?",
-    "answer": "National Honor Society",
+    "question": "Is the National Honor Society a career and technical student organization?",
+    "answer": "No",
     "acceptable": [],
     "source": "https://hosa.org/wp-content/uploads/2026/01/Section-A-2025-Final.pdf (HOSA Handbook Section A, 2025)",
-    "origin": "generated",
-    "choices": [
-      "National Honor Society",
-      "SkillsUSA",
-      "DECA",
-      "Technology Student Association"
-    ]
+    "origin": "generated"
   },
   {
     "id": "hp-0117",
     "category": "HOSA",
-    "question": "The Vice President of the Health Science Education Division of which organization serves as an ex-officio member of the HOSA, Inc. Board of Directors?",
-    "answer": "Association for Career and Technical Education (ACTE)",
-    "acceptable": [],
+    "question": "ACTE's Vice President of which education division sits ex-officio on the HOSA, Inc. board?",
+    "answer": "Health Science Education",
+    "acceptable": [
+      "health science"
+    ],
     "source": "https://hosa.org/wp-content/uploads/2026/01/Section-A-2025-Final.pdf (HOSA Handbook Section A, 2025) ; https://hosa.org/hosa-inc-board-of-directors/",
-    "origin": "generated",
-    "choices": [
-      "American Medical Association",
-      "American Hospital Association",
-      "Association for Career and Technical Education (ACTE)",
-      "National Education Association"
-    ]
+    "origin": "generated"
   },
   {
     "id": "hp-0118",
@@ -1555,17 +1482,13 @@
   {
     "id": "hp-0125",
     "category": "HOSA",
-    "question": "According to HOSA's appendix on new events, which type of HOSA event is judged against a published standard rather than against other competitors?",
+    "question": "Which HOSA event type is judged against a standard, not other competitors?",
     "answer": "Recognition events",
-    "acceptable": [],
+    "acceptable": [
+      "recognition"
+    ],
     "source": "https://hosa.org/wp-content/uploads/2026/08/26-27-HOSA-Appendix-E-FINAL-1.pdf (Appendix E New Events)",
-    "origin": "generated",
-    "choices": [
-      "Recognition events",
-      "Regular events",
-      "Industry-driven pilot events",
-      "Demonstration events"
-    ]
+    "origin": "generated"
   },
   {
     "id": "hp-0126",
@@ -1764,12 +1687,10 @@
   {
     "id": "hp-0142",
     "category": "Parliamentary Procedure",
-    "question": "Needing no second and allowed to interrupt a speaker, what incidental motion must be raised before debate begins on an original main motion and suppresses it if two-thirds vote against considering it?",
-    "answer": "Objection to the consideration of the question",
+    "question": "What motion lets members refuse to consider a main motion, needing no second?",
+    "answer": "Objection to consideration",
     "acceptable": [
-      "Object to the consideration of the question",
-      "Objection to consideration",
-      "Objection to the consideration of a question"
+      "objection to the consideration of the question"
     ],
     "source": "https://www.jimslaughter.com/uploads/robertsrulesorder12theditionquickguidechart2022.pdf (Parliamentary Motions Guide, RONR 12th ed.) ; https://en.wikipedia.org/wiki/Objection_to_the_consideration_of_a_question (citing RONR)",
     "origin": "generated"
@@ -1818,11 +1739,10 @@
   {
     "id": "hp-0147",
     "category": "Parliamentary Procedure",
-    "question": "Made only by a member who voted on the prevailing side, what motion brings a question back before the assembly to be voted on again as though the original vote had not occurred?",
+    "question": "What motion brings a question back to be voted on again?",
     "answer": "Reconsider",
     "acceptable": [
-      "Motion to reconsider",
-      "Reconsider the vote"
+      "motion to reconsider"
     ],
     "source": "https://www.jimslaughter.com/uploads/robertsrulesorder12theditionquickguidechart2022.pdf (Parliamentary Motions Guide, RONR 12th ed.) ; https://en.wikipedia.org/wiki/Reconsideration_of_a_motion (citing RONR)",
     "origin": "generated"
@@ -1912,11 +1832,9 @@
   {
     "id": "hp-0155",
     "category": "Parliamentary Procedure",
-    "question": "Robert's Rules says a two-thirds vote is attained when the affirmative votes are at least double the negative votes. If 34 members vote in the negative, at least how many affirmative votes are needed?",
+    "question": "With 34 negative votes, how many affirmative votes reach two-thirds?",
     "answer": "68",
-    "acceptable": [
-      "Sixty-eight"
-    ],
+    "acceptable": [],
     "source": "https://robertsrules.com/frequently-asked-questions/",
     "origin": "generated"
   },
@@ -2097,12 +2015,12 @@
   {
     "id": "hp-0171",
     "category": "Parliamentary Procedure",
-    "question": "An engineering officer in the U.S. Army who was once embarrassed when asked without warning to preside over a public meeting held in a church, who wrote the original Robert's Rules of Order?",
+    "question": "What U.S. Army engineering officer wrote the original Robert's Rules of Order?",
     "answer": "Henry Martyn Robert",
     "acceptable": [
       "Henry M. Robert",
       "Henry Robert",
-      "General Robert"
+      "Robert"
     ],
     "source": "https://robertsrules.com/our-history/ ; https://en.wikipedia.org/wiki/Henry_Martyn_Robert",
     "origin": "generated"
@@ -2147,11 +2065,9 @@
   {
     "id": "hp-0175",
     "category": "Parliamentary Procedure",
-    "question": "What term does Robert's Rules use for a group, such as a club, convention, or legislature, that meets to consider and decide in full and free discussion on actions to be taken in the name of the group?",
+    "question": "What does Robert's Rules call a group that meets to discuss and decide on actions?",
     "answer": "Deliberative assembly",
-    "acceptable": [
-      "A deliberative assembly"
-    ],
+    "acceptable": [],
     "source": "https://robertsrules.com/books/newly-revised-3rd-in-brief-edition/ ; https://en.wikipedia.org/wiki/Debate_(parliamentary_procedure) (citing RONR)",
     "origin": "generated"
   },
@@ -2377,17 +2293,11 @@
   {
     "id": "hp-0193",
     "category": "Parliamentary Procedure",
-    "question": "Which of the following lists subsidiary motions in correct order from highest to lowest rank?",
-    "answer": "Lay on the table, previous question, limit or extend limits of debate",
+    "question": "Which ranks highest: lay on the table, previous question, or limit debate?",
+    "answer": "Lay on the table",
     "acceptable": [],
     "source": "https://www.jimslaughter.com/uploads/robertsrulesorder12theditionquickguidechart2022.pdf (Parliamentary Motions Guide, RONR 12th ed.)",
-    "origin": "generated",
-    "choices": [
-      "Lay on the table, previous question, limit or extend limits of debate",
-      "Commit, postpone to a certain time, amend",
-      "Previous question, lay on the table, commit",
-      "Amend, commit, postpone indefinitely"
-    ]
+    "origin": "generated"
   },
   {
     "id": "hp-0194",
@@ -2437,77 +2347,62 @@
   {
     "id": "hp-0197",
     "category": "Parliamentary Procedure",
-    "question": "Under Robert's Rules, the proper use of the motion to lay on the table is to:",
-    "answer": "Set aside a pending question temporarily to deal with something urgent",
-    "acceptable": [],
+    "question": "Which motion temporarily sets aside a pending question for something urgent?",
+    "answer": "Lay on the table",
+    "acceptable": [
+      "to lay on the table",
+      "table"
+    ],
     "source": "https://robertsrules.com/frequently-asked-questions/ ; https://en.wikipedia.org/wiki/Table_(parliamentary_procedure) (citing RONR)",
-    "origin": "generated",
-    "choices": [
-      "Kill a motion without a direct vote",
-      "Postpone a motion to the next meeting",
-      "End debate immediately",
-      "Set aside a pending question temporarily to deal with something urgent"
-    ]
+    "origin": "generated"
   },
   {
     "id": "hp-0198",
     "category": "Parliamentary Procedure",
-    "question": "A member wants to dispose of an original main motion before any debate has begun, without a direct vote on it. The proper motion is:",
-    "answer": "Objection to the consideration of the question",
-    "acceptable": [],
+    "question": "Which motion disposes of a main motion before debate, without voting directly on it?",
+    "answer": "Objection to consideration",
+    "acceptable": [
+      "objection to the consideration of the question",
+      "object to consideration"
+    ],
     "source": "https://robertsrules.com/frequently-asked-questions/ ; https://en.wikipedia.org/wiki/Objection_to_the_consideration_of_a_question (citing RONR)",
-    "origin": "generated",
-    "choices": [
-      "Lay on the table",
-      "Division of the assembly",
-      "Objection to the consideration of the question",
-      "Previous question"
-    ]
+    "origin": "generated"
   },
   {
     "id": "hp-0199",
     "category": "Parliamentary Procedure",
-    "question": "Under Robert's Rules, the motion to reconsider may be made by:",
-    "answer": "A member who voted on the prevailing side",
-    "acceptable": [],
+    "question": "Under Robert's Rules, a motion to reconsider must come from a member who voted on which side?",
+    "answer": "Prevailing side",
+    "acceptable": [
+      "prevailing",
+      "winning side"
+    ],
     "source": "https://www.jimslaughter.com/uploads/parliamentarymotionsmatchuproberts12thanswerkey.pdf (Motions Match-Up, RONR 12th ed.) ; https://en.wikipedia.org/wiki/Reconsideration_of_a_motion (citing RONR)",
-    "origin": "generated",
-    "choices": [
-      "Only the presiding officer",
-      "A member who voted on the prevailing side",
-      "Only the maker of the original motion",
-      "Any member of the assembly"
-    ]
+    "origin": "generated"
   },
   {
     "id": "hp-0200",
     "category": "Parliamentary Procedure",
-    "question": "Which of the following would be sufficient to adopt a motion to rescind?",
-    "answer": "A majority vote with previous notice",
-    "acceptable": [],
+    "question": "What vote, with previous notice, adopts a motion to rescind?",
+    "answer": "Majority",
+    "acceptable": [
+      "a majority"
+    ],
     "source": "https://en.wikipedia.org/wiki/Repeal#Parliamentary_procedure (citing RONR)",
-    "origin": "generated",
-    "choices": [
-      "A majority vote without previous notice",
-      "A one-third vote",
-      "A majority vote with previous notice",
-      "A plurality vote"
-    ]
+    "origin": "generated"
   },
   {
     "id": "hp-0201",
     "category": "Parliamentary Procedure",
-    "question": "In a large assembly voting by voice, the presiding officer who is a member should vote:",
-    "answer": "Only when his or her vote would affect the result",
-    "acceptable": [],
+    "question": "When should a presiding officer who is a member vote in a large assembly?",
+    "answer": "When it affects the result",
+    "acceptable": [
+      "when the vote affects the result",
+      "only when it changes the result",
+      "when it would change the outcome"
+    ],
     "source": "https://robertsrules.com/frequently-asked-questions/",
-    "origin": "generated",
-    "choices": [
-      "Only on motions concerning the bylaws",
-      "Only when his or her vote would affect the result",
-      "On every motion",
-      "Never, under any circumstances"
-    ]
+    "origin": "generated"
   },
   {
     "id": "hp-0202",
@@ -2527,122 +2422,94 @@
   {
     "id": "hp-0203",
     "category": "Parliamentary Procedure",
-    "question": "Which of the following should be included in the minutes of a meeting?",
-    "answer": "The hour of adjournment",
+    "question": "Should meeting minutes record the hour of adjournment?",
+    "answer": "Yes",
     "acceptable": [],
     "source": "https://www.jimslaughter.com/uploads/minutes12th.pdf (Minutes, RONR 12th ed.)",
-    "origin": "generated",
-    "choices": [
-      "The hour of adjournment",
-      "The secretary's opinion of the debate",
-      "The name of the seconder",
-      "Remarks of guest speakers"
-    ]
+    "origin": "generated"
   },
   {
     "id": "hp-0204",
     "category": "Parliamentary Procedure",
-    "question": "Under Robert's Rules, a so-called friendly amendment:",
-    "answer": "Must be adopted by the assembly by vote or unanimous consent",
+    "question": "Can the maker of a motion alone accept a \"friendly amendment\" once the chair has stated the motion?",
+    "answer": "No",
     "acceptable": [],
     "source": "https://robertsrules.com/frequently-asked-questions/",
-    "origin": "generated",
-    "choices": [
-      "May be offered only by the chair",
-      "Is adopted automatically if the maker of the motion accepts it",
-      "Must be adopted by the assembly by vote or unanimous consent",
-      "Requires no action once it is seconded"
-    ]
+    "origin": "generated"
   },
   {
     "id": "hp-0205",
     "category": "Parliamentary Procedure",
-    "question": "On a non-ballot vote requiring a majority, the result is a tie. The chair, who is a member, may:",
-    "answer": "Vote in the affirmative to cause the motion to be adopted",
-    "acceptable": [],
+    "question": "On a tied vote needing a majority, should a chair who is a member vote yes or no to adopt it?",
+    "answer": "Yes",
+    "acceptable": [
+      "in the affirmative",
+      "affirmative",
+      "aye"
+    ],
     "source": "https://robertsrules.com/frequently-asked-questions/",
-    "origin": "generated",
-    "choices": [
-      "Declare the motion adopted without voting",
-      "Refer the motion to a committee",
-      "Order the vote repeated until the tie is broken",
-      "Vote in the affirmative to cause the motion to be adopted"
-    ]
+    "origin": "generated"
   },
   {
     "id": "hp-0206",
     "category": "Parliamentary Procedure",
-    "question": "When a rule requires a majority of the votes cast, abstentions:",
-    "answer": "Have no effect on the outcome",
-    "acceptable": [],
+    "question": "When a rule requires a majority of votes cast, what effect do abstentions have?",
+    "answer": "None",
+    "acceptable": [
+      "no effect",
+      "nothing"
+    ],
     "source": "https://robertsrules.com/frequently-asked-questions/",
-    "origin": "generated",
-    "choices": [
-      "Are added to the side with more votes",
-      "Have no effect on the outcome",
-      "Count as affirmative votes",
-      "Count as negative votes"
-    ]
+    "origin": "generated"
   },
   {
     "id": "hp-0207",
     "category": "Parliamentary Procedure",
-    "question": "Under Robert's Rules, once a quorum has been established at a meeting, it:",
-    "answer": "Is presumed present only until someone points out that it is not",
-    "acceptable": [],
+    "question": "Once established, a quorum is presumed present until someone does what?",
+    "answer": "Points out it is not",
+    "acceptable": [
+      "points it out",
+      "notes its absence",
+      "raises the issue",
+      "points out no quorum"
+    ],
     "source": "https://robertsrules.com/frequently-asked-questions/",
-    "origin": "generated",
-    "choices": [
-      "Must be verified before every vote",
-      "Is presumed present only until someone points out that it is not",
-      "Continues no matter how many members leave",
-      "May be waived by unanimous consent"
-    ]
+    "origin": "generated"
   },
   {
     "id": "hp-0208",
     "category": "Parliamentary Procedure",
-    "question": "During debate, a member calls out \"Question!\" from his seat. Under Robert's Rules:",
-    "answer": "Debate continues; a member must obtain the floor and move the previous question",
-    "acceptable": [],
+    "question": "A member shouts \"Question!\" during debate. Does debate stop?",
+    "answer": "No",
+    "acceptable": [
+      "it continues"
+    ],
     "source": "https://robertsrules.com/frequently-asked-questions/",
-    "origin": "generated",
-    "choices": [
-      "Debate must stop immediately",
-      "The pending motion is automatically laid on the table",
-      "The chair must take the vote at once",
-      "Debate continues; a member must obtain the floor and move the previous question"
-    ]
+    "origin": "generated"
   },
   {
     "id": "hp-0209",
     "category": "Parliamentary Procedure",
-    "question": "Which statement about an appeal from the decision of the chair is correct?",
-    "answer": "It must be made at the time of the chair's ruling",
-    "acceptable": [],
+    "question": "When must an appeal from the chair's decision be made?",
+    "answer": "At the time of the ruling",
+    "acceptable": [
+      "immediately",
+      "at the time",
+      "right away"
+    ],
     "source": "https://en.wikipedia.org/wiki/Appeal_(motion) (citing RONR) ; https://www.jimslaughter.com/uploads/robertsrulesorder12theditionquickguidechart2022.pdf (Parliamentary Motions Guide, RONR 12th ed.)",
-    "origin": "generated",
-    "choices": [
-      "It must be made at the time of the chair's ruling",
-      "It may be made at any later meeting",
-      "It does not require a second",
-      "It requires a two-thirds vote to sustain the chair"
-    ]
+    "origin": "generated"
   },
   {
     "id": "hp-0210",
     "category": "Parliamentary Procedure",
-    "question": "Which of the following can NOT be suspended, even by a unanimous vote?",
-    "answer": "The requirement of a quorum",
-    "acceptable": [],
+    "question": "Can a quorum requirement be suspended by unanimous vote?",
+    "answer": "No",
+    "acceptable": [
+      "cannot"
+    ],
     "source": "https://en.wikipedia.org/wiki/Suspension_of_the_rules (citing RONR)",
-    "origin": "generated",
-    "choices": [
-      "A rule in the parliamentary authority",
-      "A standing rule",
-      "A special rule of order",
-      "The requirement of a quorum"
-    ]
+    "origin": "generated"
   },
   {
     "id": "hp-0211",
@@ -2707,32 +2574,28 @@
   {
     "id": "hp-0215",
     "category": "Parliamentary Procedure",
-    "question": "A question laid on the table may be taken from the table during the same session or during the next session if that session is held within:",
-    "answer": "A quarterly time interval",
-    "acceptable": [],
+    "question": "To take a motion from the table next session, that session must be within what time interval?",
+    "answer": "Quarterly",
+    "acceptable": [
+      "a quarterly time interval",
+      "3 months",
+      "three months"
+    ],
     "source": "https://en.wikipedia.org/wiki/Table_(parliamentary_procedure) (citing RONR)",
-    "origin": "generated",
-    "choices": [
-      "One week",
-      "One year",
-      "A quarterly time interval",
-      "Thirty days"
-    ]
+    "origin": "generated"
   },
   {
     "id": "hp-0216",
     "category": "Parliamentary Procedure",
-    "question": "If the motion to postpone indefinitely is adopted, the main motion is:",
-    "answer": "Killed for the duration of the session",
-    "acceptable": [],
+    "question": "Adopting \"postpone indefinitely\" kills the main motion for how long?",
+    "answer": "The session",
+    "acceptable": [
+      "duration of the session",
+      "the rest of the session",
+      "session"
+    ],
     "source": "https://en.wikipedia.org/wiki/Postpone_indefinitely (citing RONR) ; https://www.jimslaughter.com/uploads/robertsrulesorder12theditionquickguidechart2022.pdf (Parliamentary Motions Guide, RONR 12th ed.)",
-    "origin": "generated",
-    "choices": [
-      "Immediately voted on without debate",
-      "Killed for the duration of the session",
-      "Sent to a committee",
-      "Delayed until the next meeting"
-    ]
+    "origin": "generated"
   },
   {
     "id": "hp-0217",
@@ -2752,77 +2615,54 @@
   {
     "id": "hp-0218",
     "category": "Parliamentary Procedure",
-    "question": "The correct order of the three steps that bring a motion before the assembly is:",
-    "answer": "A member makes the motion, another member seconds it, the chair states the question",
-    "acceptable": [],
+    "question": "To bring a motion before the assembly: a member moves, another seconds, then the chair does what?",
+    "answer": "States the question",
+    "acceptable": [
+      "state the question",
+      "states it"
+    ],
     "source": "https://www.jimslaughter.com/uploads/motion12th.pdf (Handling of a Motion, RONR 12th ed.)",
-    "origin": "generated",
-    "choices": [
-      "The chair states the question, a member makes the motion, another member seconds it",
-      "A member makes the motion, another member seconds it, the chair states the question",
-      "A member seconds, a member makes the motion, the chair puts the question",
-      "A member makes the motion, the chair puts the question, another member seconds it"
-    ]
+    "origin": "generated"
   },
   {
     "id": "hp-0219",
     "category": "Parliamentary Procedure",
-    "question": "Under Robert's Rules, proxy voting:",
-    "answer": "Is not permitted unless required by law or authorized by the bylaws",
-    "acceptable": [],
+    "question": "Is proxy voting allowed under Robert's Rules if law and bylaws are silent?",
+    "answer": "No",
+    "acceptable": [
+      "not permitted"
+    ],
     "source": "https://robertsrules.com/frequently-asked-questions/",
-    "origin": "generated",
-    "choices": [
-      "Is permitted only in committees",
-      "Is permitted by a two-thirds vote",
-      "Is not permitted unless required by law or authorized by the bylaws",
-      "Is always permitted"
-    ]
+    "origin": "generated"
   },
   {
     "id": "hp-0220",
     "category": "Parliamentary Procedure",
-    "question": "In a meeting of a small board where not more than about a dozen members are present, the presiding officer may:",
-    "answer": "Make motions, speak in debate, and vote on all questions",
+    "question": "In a small board of about a dozen, may the presiding officer make motions and vote?",
+    "answer": "Yes",
     "acceptable": [],
     "source": "https://robertsrules.com/frequently-asked-questions/",
-    "origin": "generated",
-    "choices": [
-      "Never vote",
-      "Vote only to break a tie",
-      "Vote only by ballot",
-      "Make motions, speak in debate, and vote on all questions"
-    ]
+    "origin": "generated"
   },
   {
     "id": "hp-0221",
     "category": "Parliamentary Procedure",
-    "question": "Which statement about ex-officio members of a board is correct under Robert's Rules?",
-    "answer": "They have the same rights as other members, including the right to vote",
+    "question": "Under Robert's Rules, may ex-officio board members vote?",
+    "answer": "Yes",
     "acceptable": [],
     "source": "https://robertsrules.com/frequently-asked-questions/",
-    "origin": "generated",
-    "choices": [
-      "They must resign their other office to serve",
-      "They are never counted in determining a quorum",
-      "They have the same rights as other members, including the right to vote",
-      "They may never vote"
-    ]
+    "origin": "generated"
   },
   {
     "id": "hp-0222",
     "category": "Parliamentary Procedure",
-    "question": "Under Robert's Rules, a member with a direct personal or monetary interest in a motion that is not common to other members:",
-    "answer": "Should not vote on it, but cannot be compelled to refrain from voting",
-    "acceptable": [],
+    "question": "Under Robert's Rules, can a member with a personal interest in a motion be compelled not to vote?",
+    "answer": "No",
+    "acceptable": [
+      "cannot"
+    ],
     "source": "https://robertsrules.com/frequently-asked-questions/",
-    "origin": "generated",
-    "choices": [
-      "Is barred from voting by ruling of the chair",
-      "Must vote in the negative",
-      "Must leave the meeting room",
-      "Should not vote on it, but cannot be compelled to refrain from voting"
-    ]
+    "origin": "generated"
   },
   {
     "id": "hp-0223",
@@ -2842,16 +2682,12 @@
   {
     "id": "hp-0224",
     "category": "Parliamentary Procedure",
-    "question": "Under Robert's Rules, a board may hold its meetings by videoconference or teleconference only if:",
-    "answer": "The bylaws specifically authorize it",
-    "acceptable": [],
+    "question": "A board may meet by videoconference only if what document authorizes it?",
+    "answer": "Bylaws",
+    "acceptable": [
+      "the bylaws"
+    ],
     "source": "https://robertsrules.com/frequently-asked-questions/",
-    "origin": "generated",
-    "choices": [
-      "The bylaws specifically authorize it",
-      "The chair approves it",
-      "An emergency is declared",
-      "A majority of members agree by email"
-    ]
+    "origin": "generated"
   }
 ]

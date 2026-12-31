@@ -1097,13 +1097,9 @@
   {
     "id": "hl-0087",
     "category": "History of Medicine",
-    "question": "Born in Pergamon around 129 CE, which physician of the Roman Empire based his anatomical reports mainly on dissections of apes, and whose views dominated Western medicine for more than 1,300 years?",
+    "question": "Which physician born in Pergamon based anatomy on dissecting apes?",
     "answer": "Galen",
-    "acceptable": [
-      "Claudius Galen",
-      "Aelius Galenus",
-      "Galen of Pergamon"
-    ],
+    "acceptable": [],
     "source": "https://en.wikipedia.org/wiki/Galen",
     "origin": "generated"
   },
@@ -1431,19 +1427,15 @@
   {
     "id": "hl-0113",
     "category": "History of Medicine",
-    "question": "In 1952, anesthesiologist Virginia Apgar developed a 10-point score used to assess",
-    "answer": "The status of newborns right after birth",
+    "question": "Virginia Apgar's 10-point score assesses whom?",
+    "answer": "Newborns",
     "acceptable": [
-      "Newborns"
+      "newborn",
+      "newborn infants",
+      "babies"
     ],
     "source": "https://en.wikipedia.org/wiki/Virginia_Apgar",
-    "origin": "generated",
-    "choices": [
-      "The status of newborns right after birth",
-      "Level of consciousness after head injury",
-      "Pain intensity in adults",
-      "Severity of burns"
-    ]
+    "origin": "generated"
   },
   {
     "id": "hl-0114",
@@ -1490,7 +1482,7 @@
   {
     "id": "hl-0117",
     "category": "Health Care Systems",
-    "question": "With benefits and program names that vary somewhat between states, which insurance program provides free or low-cost coverage to some low-income people, families and children, pregnant women, the elderly, and people with disabilities?",
+    "question": "Which joint state and federal insurance program covers low-income people?",
     "answer": "Medicaid",
     "acceptable": [],
     "source": "https://www.healthcare.gov/glossary/medicaid/",
@@ -1536,7 +1528,7 @@
   {
     "id": "hl-0121",
     "category": "Health Care Systems",
-    "question": "What type of health insurance plan usually limits coverage to doctors who work for or contract with it, generally won't cover out-of-network care except in an emergency, and often focuses on prevention and wellness?",
+    "question": "What insurance plan, abbreviated HMO, generally won't cover out-of-network care except emergencies?",
     "answer": "Health Maintenance Organization",
     "acceptable": [
       "HMO"
@@ -1700,19 +1692,13 @@
   {
     "id": "hl-0135",
     "category": "Health Care Systems",
-    "question": "A plan that contracts with providers to create a network, so you pay less for in-network providers but can still use out-of-network providers at additional cost, is a(n)",
-    "answer": "PPO",
+    "question": "What network plan, abbreviated PPO, still covers out-of-network providers at higher cost?",
+    "answer": "Preferred Provider Organization",
     "acceptable": [
-      "Preferred Provider Organization"
+      "PPO"
     ],
     "source": "https://www.healthcare.gov/glossary/preferred-provider-organization-ppo/",
-    "origin": "generated",
-    "choices": [
-      "PPO",
-      "HMO",
-      "EPO",
-      "CHIP"
-    ]
+    "origin": "generated"
   },
   {
     "id": "hl-0136",
@@ -2061,19 +2047,13 @@
   {
     "id": "hl-0161",
     "category": "Health Careers",
-    "question": "Which professionals diagnose, manage, and treat conditions of the eye and visual system, including examining eyes and prescribing corrective lenses, and typically hold an O.D. degree?",
+    "question": "What professionals with O.D. degrees examine eyes and prescribe lenses?",
     "answer": "Optometrists",
     "acceptable": [
-      "Optometrist"
+      "optometrist"
     ],
     "source": "https://www.bls.gov/ooh/healthcare/optometrists.htm",
-    "origin": "generated",
-    "choices": [
-      "Optometrists",
-      "Opticians",
-      "Ophthalmic technicians",
-      "Audiologists"
-    ]
+    "origin": "generated"
   },
   {
     "id": "hl-0162",
@@ -2355,35 +2335,24 @@
   {
     "id": "hl-0186",
     "category": "Legal & Ethical",
-    "question": "Which document lets you name a person to make medical decisions for you when you are unable to make them yourself?",
+    "question": "What power of attorney lets someone make medical decisions for you?",
     "answer": "Durable power of attorney for health care",
     "acceptable": [
-      "Health care power of attorney",
-      "Health care proxy"
+      "durable power of attorney",
+      "health care power of attorney",
+      "durable"
     ],
     "source": "https://medlineplus.gov/advancedirectives.html",
-    "origin": "generated",
-    "choices": [
-      "Durable power of attorney for health care",
-      "Living will",
-      "Do-not-resuscitate order",
-      "Informed consent form"
-    ]
+    "origin": "generated"
   },
   {
     "id": "hl-0187",
     "category": "Legal & Ethical",
-    "question": "A law that bars legal claims after a certain period of time has passed following an injury is called a",
+    "question": "What law bars legal claims after a set time period?",
     "answer": "Statute of limitations",
     "acceptable": [],
     "source": "https://www.law.cornell.edu/wex/statute_of_limitations",
-    "origin": "generated",
-    "choices": [
-      "Statute of limitations",
-      "Res ipsa loquitur",
-      "Respondeat superior",
-      "Subpoena duces tecum"
-    ]
+    "origin": "generated"
   },
   {
     "id": "hl-0188",
@@ -2418,17 +2387,13 @@
   {
     "id": "hl-0190",
     "category": "Legal & Ethical",
-    "question": "The U.S. Public Health Service Untreated Syphilis Study at Tuskegee, conducted between 1932 and 1972, is infamous because researchers",
-    "answer": "Did not collect informed consent from participants",
-    "acceptable": [],
+    "question": "The Tuskegee syphilis study is infamous because researchers failed to obtain what from participants?",
+    "answer": "Informed consent",
+    "acceptable": [
+      "consent"
+    ],
     "source": "https://www.cdc.gov/tuskegee/about/index.html",
-    "origin": "generated",
-    "choices": [
-      "Did not collect informed consent from participants",
-      "Tested the first polio vaccine on children",
-      "Performed the first human heart transplant",
-      "Released patient records to newspapers"
-    ]
+    "origin": "generated"
   },
   {
     "id": "hl-0191",
@@ -2482,34 +2447,24 @@
   {
     "id": "hl-0194",
     "category": "Legal & Ethical",
-    "question": "Confidential exchanges between a patient and doctor that legally cannot be made public without the communicator's consent, except in rare circumstances, are called",
+    "question": "What are legally protected confidential exchanges between patient and doctor called?",
     "answer": "Privileged communications",
     "acceptable": [
-      "Privileged communication"
+      "privileged communication"
     ],
     "source": "https://www.law.cornell.edu/wex/privileged_communication",
-    "origin": "generated",
-    "choices": [
-      "Privileged communications",
-      "Implied contracts",
-      "Invasions of privacy",
-      "Expressed contracts"
-    ]
+    "origin": "generated"
   },
   {
     "id": "hl-0195",
     "category": "Legal & Ethical",
-    "question": "A contract that has no explicitly stated terms but is found to exist based on the conduct of the parties, such as a patient holding out an arm for an injection, is a(n)",
+    "question": "A patient holds out an arm for an injection. What type of contract is this?",
     "answer": "Implied contract",
-    "acceptable": [],
+    "acceptable": [
+      "implied"
+    ],
     "source": "https://www.law.cornell.edu/wex/implied_contract",
-    "origin": "generated",
-    "choices": [
-      "Implied contract",
-      "Express contract",
-      "Void contract",
-      "Written contract"
-    ]
+    "origin": "generated"
   },
   {
     "id": "hl-0196",
@@ -3108,20 +3063,14 @@
   {
     "id": "hl-0242",
     "category": "Safety",
-    "question": "Which section of a Safety Data Sheet describes the initial care that should be given by untrained responders to someone exposed to the chemical?",
-    "answer": "Section 4: First-aid measures",
+    "question": "Which numbered section of a Safety Data Sheet gives first-aid measures?",
+    "answer": "4",
     "acceptable": [
-      "Section 4",
-      "First-aid measures"
+      "section 4",
+      "four"
     ],
     "source": "https://www.osha.gov/sites/default/files/publications/OSHA3514.pdf",
-    "origin": "generated",
-    "choices": [
-      "Section 4: First-aid measures",
-      "Section 1: Identification",
-      "Section 8: Exposure controls/personal protection",
-      "Section 2: Hazard identification"
-    ]
+    "origin": "generated"
   },
   {
     "id": "hl-0243",
@@ -3143,32 +3092,28 @@
   {
     "id": "hl-0244",
     "category": "Safety",
-    "question": "When pulling a patient up in bed, all of the following are recommended EXCEPT",
-    "answer": "Grabbing the person under the arms and pulling",
-    "acceptable": [],
+    "question": "When pulling a patient up in bed, you should never pull them under what body part?",
+    "answer": "Arms",
+    "acceptable": [
+      "arm",
+      "armpits"
+    ],
     "source": "https://medlineplus.gov/ency/patientinstructions/000429.htm",
-    "origin": "generated",
-    "choices": [
-      "Grabbing the person under the arms and pulling",
-      "Using a slide sheet or draw sheet",
-      "Having at least 2 people move the person",
-      "Raising the bed to reduce strain on your back"
-    ]
+    "origin": "generated"
   },
   {
     "id": "hl-0245",
     "category": "Safety",
-    "question": "Which statement about the use of restraints in a medical setting is correct?",
-    "answer": "Providers should first try other methods to control a patient and ensure safety",
-    "acceptable": [],
+    "question": "What should providers try before using restraints on a patient?",
+    "answer": "Other methods",
+    "acceptable": [
+      "alternatives",
+      "other options",
+      "less restrictive methods",
+      "other ways to control the patient"
+    ],
     "source": "https://medlineplus.gov/ency/patientinstructions/000450.htm",
-    "origin": "generated",
-    "choices": [
-      "Providers should first try other methods to control a patient and ensure safety",
-      "Restraints may be used as punishment for disruptive behavior",
-      "Restraints are the first choice for any confused patient",
-      "Restraints may be used for staff convenience"
-    ]
+    "origin": "generated"
   },
   {
     "id": "hl-0246",
@@ -3182,10 +3127,10 @@
   {
     "id": "hl-0247",
     "category": "Infection Control",
-    "question": "In the chain of infection, an agent leaves its reservoir through a portal of exit, is conveyed by a mode of transmission, and enters through a portal of entry to infect what final link?",
+    "question": "What is the final link an agent reaches in the chain of infection?",
     "answer": "Susceptible host",
     "acceptable": [
-      "Host"
+      "host"
     ],
     "source": "https://archive.cdc.gov/www_cdc_gov/csels/dsepd/ss1978/lesson1/section10.html",
     "origin": "generated"
@@ -3401,17 +3346,13 @@
   {
     "id": "hl-0266",
     "category": "Infection Control",
-    "question": "Under contact precautions, health care personnel should wear which PPE for all interactions that may involve contact with the patient or the patient's environment?",
+    "question": "Under contact precautions, what two pieces of PPE are required?",
     "answer": "Gown and gloves",
-    "acceptable": [],
+    "acceptable": [
+      "gloves and gown"
+    ],
     "source": "https://www.cdc.gov/infection-control/hcp/basics/transmission-based-precautions.html",
-    "origin": "generated",
-    "choices": [
-      "Gown and gloves",
-      "N95 respirator only",
-      "Surgical mask only",
-      "Goggles only"
-    ]
+    "origin": "generated"
   },
   {
     "id": "hl-0267",
@@ -3517,38 +3458,26 @@
   {
     "id": "hl-0273",
     "category": "Infection Control",
-    "question": "One of the two common steam-sterilizing temperatures is",
-    "answer": "121 degrees C (250 degrees F)",
+    "question": "Steam sterilization commonly uses 121 degrees Celsius. What is that in Fahrenheit?",
+    "answer": "250",
     "acceptable": [
-      "121 degrees C",
-      "250 degrees F"
+      "250 F",
+      "250 degrees"
     ],
     "source": "https://www.cdc.gov/infection-control/hcp/disinfection-sterilization/steam-sterilization.html",
-    "origin": "generated",
-    "choices": [
-      "121 degrees C (250 degrees F)",
-      "100 degrees C (212 degrees F)",
-      "60 degrees C (140 degrees F)",
-      "37 degrees C (98.6 degrees F)"
-    ]
+    "origin": "generated"
   },
   {
     "id": "hl-0274",
     "category": "Infection Control",
-    "question": "In the CDC example sequence for removing PPE, which item is removed last, after leaving the patient room if it is a respirator?",
+    "question": "In the CDC sequence, what PPE is removed last?",
     "answer": "Mask or respirator",
     "acceptable": [
-      "Mask",
-      "Respirator"
+      "mask",
+      "respirator"
     ],
     "source": "https://www.cdc.gov/infection-control/media/pdfs/Toolkits-PPE-Sequence-P.pdf",
-    "origin": "generated",
-    "choices": [
-      "Mask or respirator",
-      "Gloves",
-      "Gown",
-      "Goggles or face shield"
-    ]
+    "origin": "generated"
   },
   {
     "id": "hl-0275",
@@ -3853,14 +3782,12 @@
   {
     "id": "hl-0296",
     "category": "Current Health Topics",
-    "question": "In October 2025, the Nobel Prize in Physiology or Medicine was awarded to Mary Brunkow, Fred Ramsdell and Shimon Sakaguchi for discoveries concerning peripheral immune tolerance. The laureates identified the immune system's 'security guards,' which stop other immune cells from attacking the body's own tissues. What type of immune cell is this?",
+    "question": "The 2025 Nobel Prize in Medicine concerned which immune cells that prevent attacks on the body's own tissues?",
     "answer": "Regulatory T cells",
     "acceptable": [
+      "regulatory T cell",
       "Tregs",
-      "Treg cells",
-      "T regulatory cells",
-      "regulatory T lymphocytes",
-      "suppressor T cells"
+      "T regulatory cells"
     ],
     "source": "https://www.nobelprize.org/prizes/medicine/2025/press-release/",
     "origin": "generated"
@@ -3868,67 +3795,47 @@
   {
     "id": "hl-0297",
     "category": "Current Health Topics",
-    "question": "According to the Nobel Assembly's October 2025 announcement, 2025 Nobel laureates Mary Brunkow and Fred Ramsdell discovered in 2001 that a mouse strain especially vulnerable to autoimmune disease carried a mutation in a gene they named:",
+    "question": "2025 Nobel laureates linked autoimmune disease in mice to a gene they named what?",
     "answer": "Foxp3",
     "acceptable": [],
     "source": "https://www.nobelprize.org/prizes/medicine/2025/press-release/",
-    "origin": "generated",
-    "choices": [
-      "Foxp3",
-      "BRCA1",
-      "CFTR",
-      "TP53"
-    ]
+    "origin": "generated"
   },
   {
     "id": "hl-0298",
     "category": "Current Health Topics",
-    "question": "The 2026 Nobel Prize in Physiology or Medicine, announced in October 2026, went to Karl Deisseroth, Peter Hegemann and Georg Nagel for discoveries concerning light-gated ion channels. Their work produced a method that uses light to switch nerve cells on and off, letting researchers map the circuits behind memories, feelings and behaviors in the living brain. Name this method.",
+    "question": "The 2026 Nobel Prize in Medicine honored what method that controls nerve cells with light?",
     "answer": "Optogenetics",
-    "acceptable": [
-      "optogenetic",
-      "optogenetic stimulation"
-    ],
+    "acceptable": [],
     "source": "https://www.nobelprize.org/prizes/medicine/2026/press-release/",
     "origin": "generated"
   },
   {
     "id": "hl-0299",
     "category": "Current Health Topics",
-    "question": "Honored with the 2026 Nobel Prize in Physiology or Medicine, Peter Hegemann and Georg Nagel studied how the single-celled alga Chlamydomonas swims toward light. In the early 2000s they discovered a protein on the alga's surface that opens an ion channel when illuminated by blue light. Name this protein.",
+    "question": "What light-sensitive algae protein opens an ion channel under blue light?",
     "answer": "Channelrhodopsin",
-    "acceptable": [
-      "channelrhodopsin-2",
-      "ChR2",
-      "channelrhodopsins"
-    ],
+    "acceptable": [],
     "source": "https://www.nobelprize.org/prizes/medicine/2026/press-release/",
     "origin": "generated"
   },
   {
     "id": "hl-0300",
     "category": "Current Health Topics",
-    "question": "In November 2025, a Washington State resident with underlying medical conditions who kept backyard poultry was hospitalized and later died of avian influenza. CDC sequencing showed this was the first human case ever reported worldwide of which influenza A subtype?",
+    "question": "A 2025 Washington death was the first human case of which bird flu subtype?",
     "answer": "H5N5",
-    "acceptable": [
-      "A(H5N5)",
-      "influenza A(H5N5)",
-      "H5N5 avian influenza",
-      "H5N5 bird flu"
-    ],
+    "acceptable": [],
     "source": "https://www.who.int/emergencies/disease-outbreak-news/item/2025-DON590",
     "origin": "generated"
   },
   {
     "id": "hl-0301",
     "category": "Current Health Topics",
-    "question": "In November 2025, Ethiopia confirmed its first-ever outbreak of this severe hemorrhagic fever, which is clinically similar to Ebola and has a case fatality ratio of up to 88%. Cases began in Jinka town in the South Ethiopia Region, and the virus's natural host, fruit bats, were found in the area. Name the disease.",
+    "question": "In November 2025, Ethiopia confirmed its first outbreak of which Ebola-like hemorrhagic fever?",
     "answer": "Marburg virus disease",
     "acceptable": [
       "Marburg",
-      "Marburg virus",
-      "MVD",
-      "Marburg hemorrhagic fever"
+      "Marburg fever"
     ],
     "source": "https://www.who.int/emergencies/disease-outbreak-news/item/2025-DON585",
     "origin": "generated"
@@ -3936,27 +3843,20 @@
   {
     "id": "hl-0302",
     "category": "Current Health Topics",
-    "question": "In September 2025, the Democratic Republic of the Congo declared its 16th Ebola virus disease outbreak. The first known case was a pregnant woman admitted to the Bulape General Reference Hospital. In which DRC province is the Bulape Health Zone located?",
+    "question": "Congo's September 2025 Ebola outbreak, in the Bulape Health Zone, was in which province?",
     "answer": "Kasai",
-    "acceptable": [
-      "Kasai Province",
-      "Kasaï",
-      "Kasaï Province"
-    ],
+    "acceptable": [],
     "source": "https://www.who.int/emergencies/disease-outbreak-news/item/2025-DON580",
     "origin": "generated"
   },
   {
     "id": "hl-0303",
     "category": "Current Health Topics",
-    "question": "In May 2026, the WHO Director-General declared a public health emergency of international concern over an Ebola disease outbreak in the Democratic Republic of the Congo and Uganda. Unlike the Zaire ebolavirus, the species of orthoebolavirus causing this outbreak has no licensed vaccine or specific treatment. Name this virus.",
+    "question": "Which Ebola species caused the May 2026 emergency in Congo and Uganda?",
     "answer": "Bundibugyo virus",
     "acceptable": [
       "Bundibugyo",
-      "Bundibugyo ebolavirus",
-      "BDBV",
-      "Bundibugyo virus disease",
-      "BVD"
+      "Bundibugyo ebolavirus"
     ],
     "source": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON602",
     "origin": "generated"
@@ -3964,24 +3864,16 @@
   {
     "id": "hl-0304",
     "category": "Current Health Topics",
-    "question": "In May 2026, CDC mobilized its response to the Democratic Republic of the Congo's 17th Ebola outbreak, caused by Bundibugyo virus, which was confirmed in which eastern DRC province?",
+    "question": "Congo's May 2026 Bundibugyo Ebola outbreak was confirmed in which eastern province?",
     "answer": "Ituri",
-    "acceptable": [
-      "Ituri Province"
-    ],
+    "acceptable": [],
     "source": "https://www.cdc.gov/media/releases/2026/cdc-mobilizes-international-ebola-response.html",
-    "origin": "generated",
-    "choices": [
-      "Ituri",
-      "Kasai",
-      "Equateur",
-      "Kinshasa"
-    ]
+    "origin": "generated"
   },
   {
     "id": "hl-0305",
     "category": "Current Health Topics",
-    "question": "In May 2026, WHO was notified of severe respiratory illness among travelers on the cruise ship M/V Hondius. As of July 2, 2026, 13 cases including three deaths had been reported, 12 of them laboratory-confirmed with a hantavirus species that is endemic in South America and is the only hantavirus for which limited human-to-human transmission has been reported. Name this virus.",
+    "question": "The 2026 cruise ship M/V Hondius outbreak was caused by which South American hantavirus?",
     "answer": "Andes virus",
     "acceptable": [
       "Andes hantavirus",
@@ -3994,7 +3886,7 @@
   {
     "id": "hl-0306",
     "category": "Current Health Topics",
-    "question": "In early 2026, WHO reported multi-country recalls of infant formula contaminated with cereulide, a heat-stable toxin that causes sudden vomiting, traced to arachidonic acid (ARA) oil. Cereulide is produced by certain strains of which Gram-positive, spore-forming bacterium?",
+    "question": "The toxin cereulide, found in recalled 2026 infant formula, is produced by which bacterium?",
     "answer": "Bacillus cereus",
     "acceptable": [
       "B. cereus"
@@ -4005,7 +3897,7 @@
   {
     "id": "hl-0307",
     "category": "Current Health Topics",
-    "question": "In late 2025, CDC investigated the first-ever outbreak of infant botulism linked to infant formula, after sick infants who had consumed ByHeart Whole Nutrition formula were treated with BabyBIG. Infant botulism occurs when a baby swallows spores of which bacterium?",
+    "question": "Infant botulism, linked in 2025 to ByHeart formula, is caused by spores of which bacterium?",
     "answer": "Clostridium botulinum",
     "acceptable": [
       "C. botulinum"
@@ -4016,13 +3908,12 @@
   {
     "id": "hl-0308",
     "category": "Current Health Topics",
-    "question": "In October 2025, California health officials identified three unrelated mpox cases in Southern California residents with no recent international travel. This was the first U.S. evidence of community spread of which mpox clade, which had previously been seen in the U.S. only in travelers?",
+    "question": "Which mpox clade showed its first U.S. community spread in California in October 2025?",
     "answer": "Clade I",
     "acceptable": [
       "clade 1",
-      "clade one",
-      "clade I mpox",
-      "clade I monkeypox virus"
+      "1",
+      "one"
     ],
     "source": "https://www.cdph.ca.gov/Programs/OPA/Pages/NR25-015.aspx",
     "origin": "generated"
@@ -4030,37 +3921,29 @@
   {
     "id": "hl-0309",
     "category": "Current Health Topics",
-    "question": "In February 2026, WHO reported cases in the United Kingdom and India of a recombinant monkeypox virus (MPXV) strain. This new strain contains genetic elements from which two clades?",
-    "answer": "Clade Ib and clade IIb",
+    "question": "A 2026 recombinant mpox strain mixes genes from clade Ib and which other clade?",
+    "answer": "Clade IIb",
     "acceptable": [
-      "Ib and IIb"
+      "IIb",
+      "2b",
+      "clade 2b"
     ],
     "source": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON595",
-    "origin": "generated",
-    "choices": [
-      "Clade Ib and clade IIb",
-      "Clade Ia and clade IIa",
-      "Clade I and clade III",
-      "Clade IIa and clade IIb"
-    ]
+    "origin": "generated"
   },
   {
     "id": "hl-0310",
     "category": "Current Health Topics",
-    "question": "In 2025, China's Guangdong Province, especially the city of Foshan, had more than 16,000 locally transmitted cases of an Aedes mosquito-borne viral disease that causes fever and joint pain. WHO called it the largest documented outbreak of this disease in China to date. Name the disease.",
+    "question": "China's 2025 Foshan outbreak was which Aedes mosquito disease causing fever and joint pain?",
     "answer": "Chikungunya",
-    "acceptable": [
-      "chikungunya virus disease",
-      "CHIKV",
-      "chikungunya fever"
-    ],
+    "acceptable": [],
     "source": "https://www.who.int/emergencies/disease-outbreak-news/item/2025-DON581",
     "origin": "generated"
   },
   {
     "id": "hl-0311",
     "category": "Current Health Topics",
-    "question": "In November 2025, the Region of the Americas lost its measles elimination status after the Pan American Health Organization (PAHO) found that one country had sustained measles transmission for more than a year. Name this country, which by November 2026 had interrupted the chain of transmission and was working to regain its status.",
+    "question": "Which country in the Americas lost measles elimination status in November 2025?",
     "answer": "Canada",
     "acceptable": [],
     "source": "https://www.paho.org/en/news/17-11-2026-paho-urges-countries-step-efforts-stop-measles-outbreaks-and-move-towards",
@@ -4069,43 +3952,28 @@
   {
     "id": "hl-0312",
     "category": "Current Health Topics",
-    "question": "In November 2026, after PAHO's Regional Monitoring and Re-Verification Commission found that the same measles virus lineage had circulated for 12 months or more, three countries lost their measles elimination status. Which of the following countries was NOT one of them?",
-    "answer": "Brazil",
+    "question": "In November 2026, PAHO ended measles elimination status for the U.S., Mexico, and what other country?",
+    "answer": "Bolivia",
     "acceptable": [],
     "source": "https://www.paho.org/en/news/17-11-2026-paho-urges-countries-step-efforts-stop-measles-outbreaks-and-move-towards",
-    "origin": "generated",
-    "choices": [
-      "Brazil",
-      "Bolivia",
-      "Mexico",
-      "United States"
-    ]
+    "origin": "generated"
   },
   {
     "id": "hl-0313",
     "category": "Current Health Topics",
-    "question": "Since New World screwworm re-emerged in Central America and Mexico, CDC has confirmed one travel-associated human case in the United States, in August 2025. That patient had returned from travel to which country?",
+    "question": "The U.S. travel case of New World screwworm in August 2025 returned from which country?",
     "answer": "El Salvador",
     "acceptable": [],
     "source": "https://www.cdc.gov/new-world-screwworm/situation-summary/index.html",
-    "origin": "generated",
-    "choices": [
-      "El Salvador",
-      "Brazil",
-      "Peru",
-      "Colombia"
-    ]
+    "origin": "generated"
   },
   {
     "id": "hl-0314",
     "category": "Current Health Topics",
-    "question": "On June 3, 2026, USDA confirmed the first U.S. animal case in the current New World screwworm outbreak. The USDA-led response to this flesh-eating fly larva includes animal movement controls, surveillance, and the release of what kind of flies?",
+    "question": "Releasing what kind of flies helps control the New World screwworm?",
     "answer": "Sterile flies",
     "acceptable": [
-      "sterile male flies",
-      "sterile screwworm flies",
-      "sterilized flies",
-      "sterile insects"
+      "sterile"
     ],
     "source": "https://www.cdc.gov/new-world-screwworm/situation-summary/index.html",
     "origin": "generated"
@@ -4113,7 +3981,7 @@
   {
     "id": "hl-0315",
     "category": "Current Health Topics",
-    "question": "On January 22, 2026, the U.S. Department of Health and Human Services and the U.S. Department of State announced that the United States had completed its withdrawal from which global health agency, a year after the plan to leave was announced?",
+    "question": "The U.S. completed its withdrawal from which global health agency in January 2026?",
     "answer": "World Health Organization",
     "acceptable": [
       "WHO"
@@ -4124,30 +3992,23 @@
   {
     "id": "hl-0316",
     "category": "Current Health Topics",
-    "question": "The Dietary Guidelines for Americans, 2025-2030, released in January 2026, recommend more protein than earlier editions. Their daily protein target, based on body weight, is:",
-    "answer": "1.2 to 1.6 grams per kilogram",
+    "question": "The 2025-2030 Dietary Guidelines advise how many grams of protein per kilogram daily?",
+    "answer": "1.2 to 1.6",
     "acceptable": [
-      "1.2-1.6 g/kg"
+      "1.2-1.6",
+      "1.2 to 1.6 grams"
     ],
     "source": "https://www.cnn.com/2026/01/07/health/dietary-guidelines-rfk-maha",
-    "origin": "generated",
-    "choices": [
-      "1.2 to 1.6 grams per kilogram",
-      "0.5 to 0.8 grams per kilogram",
-      "2.0 to 2.5 grams per kilogram",
-      "3.0 to 3.5 grams per kilogram"
-    ]
+    "origin": "generated"
   },
   {
     "id": "hl-0317",
     "category": "Current Health Topics",
-    "question": "The Dietary Guidelines for Americans, 2025-2030, released in January 2026, replaced the circular MyPlate graphic with a new visual that places meats, cheese and vegetables in its widest section at the top. What is this new graphic called?",
+    "question": "What graphic replaced MyPlate in the 2025-2030 Dietary Guidelines?",
     "answer": "Inverted pyramid",
     "acceptable": [
-      "inverted food pyramid",
-      "upside-down pyramid",
-      "upside-down food pyramid",
-      "the New Pyramid"
+      "upside down pyramid",
+      "pyramid"
     ],
     "source": "https://www.cnn.com/2026/01/07/health/dietary-guidelines-rfk-maha",
     "origin": "generated"
@@ -4155,13 +4016,10 @@
   {
     "id": "hl-0318",
     "category": "Current Health Topics",
-    "question": "In December 2025, CDC adopted its vaccine advisers' recommendation for individual-based (shared) decision-making on the hepatitis B birth dose for infants whose mothers test negative for the virus. If these infants do not get the vaccine at birth, how old should they be, at the earliest, for the first dose?",
+    "question": "Under CDC's December 2025 advice, delayed hepatitis B vaccine starts no earlier than what age?",
     "answer": "2 months",
     "acceptable": [
-      "two months",
-      "2 months old",
-      "2 months of age",
-      "two months of age"
+      "two months"
     ],
     "source": "https://www.cnn.com/2025/12/16/health/cdc-hepatitis-b-vaccines",
     "origin": "generated"
@@ -4169,40 +4027,28 @@
   {
     "id": "hl-0319",
     "category": "Current Health Topics",
-    "question": "In December 2025, the FDA approved a once-daily pill version of Novo Nordisk's weight-loss drug Wegovy, which must be taken on an empty stomach. Name the GLP-1 drug that is the active ingredient in both the Wegovy pill and the Wegovy injection.",
+    "question": "What GLP-1 drug is the active ingredient in Wegovy?",
     "answer": "Semaglutide",
-    "acceptable": [
-      "oral semaglutide"
-    ],
+    "acceptable": [],
     "source": "https://www.cnn.com/2025/12/22/health/wegovy-pill-glp1-weight-loss-drugs",
     "origin": "generated"
   },
   {
     "id": "hl-0320",
     "category": "Current Health Topics",
-    "question": "In December 2025, the FDA approved Nuzolvence (zoliflodacin) and Blujepa (gepotidacin), two new oral medicines for which sexually transmitted infection, citing the global rise in drug resistance?",
+    "question": "Nuzolvence and Blujepa, approved in December 2025, treat which sexually transmitted infection?",
     "answer": "Gonorrhea",
-    "acceptable": [
-      "uncomplicated urogenital gonorrhea"
-    ],
+    "acceptable": [],
     "source": "https://www.fda.gov/news-events/press-announcements/fda-approves-two-oral-therapies-treat-gonorrhea",
-    "origin": "generated",
-    "choices": [
-      "Gonorrhea",
-      "Syphilis",
-      "Chlamydia",
-      "Trichomoniasis"
-    ]
+    "origin": "generated"
   },
   {
     "id": "hl-0321",
     "category": "Current Health Topics",
-    "question": "In September 2025, the FDA authorized Essilor Stellest eyeglass lenses, which use rings of tiny raised dots around a clear center, to slow the progression of which eye condition in children ages 6 to 12?",
+    "question": "Stellest eyeglass lenses, authorized in 2025, slow which eye condition in children?",
     "answer": "Myopia",
     "acceptable": [
-      "nearsightedness",
-      "near-sightedness",
-      "pediatric myopia"
+      "nearsightedness"
     ],
     "source": "https://www.fda.gov/news-events/press-announcements/fda-authorizes-marketing-first-eyeglass-lenses-slow-progression-pediatric-myopia",
     "origin": "generated"
@@ -4210,29 +4056,20 @@
   {
     "id": "hl-0322",
     "category": "Current Health Topics",
-    "question": "In July 2026, the FDA approved Lipfendra (enlicitide), a once-daily tablet to lower LDL ('bad') cholesterol. It is the first oral drug that inhibits which protein, previously targeted only by injectable drugs?",
+    "question": "Lipfendra, approved in 2026, is the first oral drug inhibiting which cholesterol-related protein?",
     "answer": "PCSK9",
-    "acceptable": [
-      "proprotein convertase subtilisin/kexin type 9"
-    ],
+    "acceptable": [],
     "source": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-oral-pcsk9-inhibitor-lower-ldl-cholesterol-adults-high-cholesterol",
-    "origin": "generated",
-    "choices": [
-      "PCSK9",
-      "HMG-CoA reductase",
-      "Angiotensin-converting enzyme",
-      "SGLT2"
-    ]
+    "origin": "generated"
   },
   {
     "id": "hl-0323",
     "category": "Current Health Topics",
-    "question": "In July 2026, the FDA expanded approval of the gene therapy Casgevy (exagamglogene autotemcel) to patients as young as 2 years old. This made it the first gene therapy approved for children that young with which inherited red blood cell disorder marked by painful vaso-occlusive crises?",
+    "question": "Gene therapy Casgevy was approved in 2026 down to age 2 for which red blood cell disorder?",
     "answer": "Sickle cell disease",
     "acceptable": [
-      "SCD",
-      "sickle cell anemia",
-      "sickle cell"
+      "sickle cell",
+      "sickle cell anemia"
     ],
     "source": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-gene-therapy-young-children-sickle-cell-disease",
     "origin": "generated"
@@ -4240,33 +4077,23 @@
   {
     "id": "hl-0324",
     "category": "Current Health Topics",
-    "question": "A CDC report released in September 2025 found a sharp rise in NDM-producing carbapenem-resistant Enterobacterales (NDM-CRE), bacteria resistant to nearly all available antibiotics. Between 2019 and 2023, U.S. NDM-CRE infections increased by more than:",
-    "answer": "460%",
+    "question": "By about what percent did U.S. NDM-CRE infections rise from 2019 to 2023?",
+    "answer": "460",
     "acceptable": [
-      "460 percent"
+      "460%",
+      "460 percent",
+      "over 460 percent"
     ],
     "source": "https://www.cdc.gov/media/releases/2025/2025-cdc-report-finds-sharp-rise-in-dangerous-drug-resistant-bacteria.html",
-    "origin": "generated",
-    "choices": [
-      "460%",
-      "46%",
-      "160%",
-      "1,000%"
-    ]
+    "origin": "generated"
   },
   {
     "id": "hl-0325",
     "category": "Current Health Topics",
-    "question": "In January 2026, India notified WHO of two laboratory-confirmed Nipah virus infections in health care workers at the same private hospital in Barasat. This was the third Nipah outbreak reported in which Indian state?",
+    "question": "Which Indian state reported Nipah virus infections in health workers in January 2026?",
     "answer": "West Bengal",
     "acceptable": [],
     "source": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON593",
-    "origin": "generated",
-    "choices": [
-      "West Bengal",
-      "Kerala",
-      "Tamil Nadu",
-      "Punjab"
-    ]
+    "origin": "generated"
   }
 ]
