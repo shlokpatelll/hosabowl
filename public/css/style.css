@@ -104,6 +104,8 @@ label { font-size: 0.9rem; }
 .question-text .buzz-mark.correct { background: var(--green); color: #fff; }
 .question-text .buzz-mark.incorrect { background: var(--red); color: #fff; }
 .question-text .unread { color: #a3abb8; }
+.question-text .w { transition: opacity 0.12s ease-out; }
+.question-text .w.hid { opacity: 0; transition: none; }
 .placeholder { color: var(--muted); font-family: var(--font); font-size: 1rem; }
 
 .timer { height: 6px; background: #e9edf3; border-radius: 99px; overflow: hidden; margin-top: 0.9rem; }

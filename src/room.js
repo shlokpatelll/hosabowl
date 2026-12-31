@@ -307,8 +307,7 @@ class Room {
   _readWord() {
     if (this.state !== 'reading' || this.paused) return;
     if (this.wordIndex >= this.words.length) { this._finishReading(); return; }
-    const i = this.wordIndex++;
-    this.broadcast('room:word', { n: this.questionNumber, i, w: this.words[i] });
+    this.wordIndex++;   // players pace the words themselves; this just keeps the server's place
     if (this.wordIndex >= this.words.length) {
       this._scheduleWord(this.settings.readingSpeed); // short beat, then open the buzz window
     } else {
@@ -355,7 +354,7 @@ class Room {
     return { ok: true, paused: this.paused };
   }
 
-  buzzIn(playerId, { voice = false } = {}) {
+  buzzIn(playerId, { voice = false, shown } = {}) {
     const p = this.players.get(playerId);
     if (!p) return { error: 'Not in room.' };
     if (this.state !== 'reading' && this.state !== 'window') {
@@ -367,6 +366,9 @@ class Room {
     clearTimeout(this.timers.read);
     if (this.state === 'window') {
       clearTimeout(this.timers.window);
+    } else if (Number.isInteger(shown)) {
+      // The buzzer's screen runs a moment behind the server: resume from what they actually saw.
+      this.wordIndex = Math.max(this.wordIndex - 8, 0, Math.min(this.wordIndex, shown));
     }
     // Spoken answers get a fixed 5 seconds.
     const ms = voice ? VOICE_ANSWER_MS : this.settings.answerTime * 1000;
@@ -595,7 +597,8 @@ class Room {
         stemCount: this.stemCount,
         labels: this.labels,
         totalWords: this.words.length,
-        words: this.words.slice(0, revealed ? this.words.length : this.wordIndex),
+        words: this.words,
+        wordIndex: revealed ? this.words.length : this.wordIndex,
       } : null,
       buzz: this.buzz ? {
         playerId: this.buzz.playerId,

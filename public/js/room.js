@@ -10,7 +10,10 @@
 
   let me = null;          // { id, token, name }
   let S = null;           // latest room snapshot from the server
-  let words = [];         // words revealed so far for question number `qn`
+  let words = [];         // every word of question number `qn`
+  let shown = 0;          // how many of them are on screen
+  let nextWordAt = 0;     // when the next one appears
+  let wordEls = [];       // the on-screen span for each word
   let qn = 0;
   let categories = [];    // [{name, count}]
   let groups = {};
@@ -80,13 +83,6 @@
   });
 
   socket.on('room:state', (s) => { if (joined) applyState(s); });
-  socket.on('room:word', ({ n, i, w }) => {
-    if (!S || n !== qn) return;
-    if (i === words.length) {
-      words.push(w);
-      renderQuestionText();
-    }
-  });
   socket.on('room:live', ({ playerId, text }) => {
     if (S && S.buzz && S.buzz.playerId === playerId) {
       S.buzz.liveText = text;
@@ -128,11 +124,21 @@
   function applyState(s) {
     const prev = S;
     S = s;
-    if (s.question && s.question.number !== qn) {
-      qn = s.question.number;
-      words = s.question.words.slice();
-    } else if (s.question && s.question.words.length > words.length) {
-      words = s.question.words.slice();
+    if (s.question) {
+      const speed = s.settings.readingSpeed;
+      const at = s.question.wordIndex;
+      if (s.question.number !== qn) {
+        qn = s.question.number;
+        words = s.question.words.slice();
+        shown = at;                                        // above 0 only when joining mid-question
+        nextWordAt = performance.now() + Math.min(400, speed);
+      } else if (s.state === 'revealed') {
+        shown = words.length;
+      } else if (s.state === 'buzz') {
+        shown = Math.max(shown, at);                       // freeze, never take words back
+      } else if (!prev || prev.state === 'buzz' || prev.paused) {
+        nextWordAt = performance.now() + speed;            // reading again
+      }
     }
 
     // Timer for answering / buzz window.
@@ -228,6 +234,7 @@
     }
     const markEl = (r) => el('span', { class: `buzz-mark ${r.verdict}`, title: `${r.name}: ${r.text || '(no answer)'}`, text: r.verdict === 'correct' ? '✓' : '✗' });
 
+    // Every word is laid out up front (hidden), so lines never jump while it is being read.
     const labels = new Set(S.question.labels || []);
     let current = el('span');
     box.append(current);
@@ -235,18 +242,37 @@
       if (current.childNodes.length) current.append(' ');
       current.append(node);
     };
-    words.forEach((w, i) => {
+    wordEls = words.map((w, i) => {
       (marks.get(i) || []).forEach((r) => add(markEl(r)));
+      if (S.state === 'buzz' && i === shown) add(bell());
+      const span = el('span', { class: i < shown ? 'w' : 'w hid', text: w });
       if (labels.has(i)) {
         current = el('span', { class: `choice${correctLetter && w[0] === correctLetter ? ' correct' : ''}` });
         box.append(current);
-        current.append(w);
-        return;
+        current.append(span);
+      } else {
+        add(span);
       }
-      add(w);
+      return span;
     });
     for (const [at, list] of marks) if (at >= words.length) list.forEach((r) => add(markEl(r)));
-    if (S.state === 'buzz') add(el('span', { class: 'buzz-mark', style: 'background:#b7791f;color:#fff', text: '🔔' }));
+    if (S.state === 'buzz' && shown >= words.length) add(bell());
+  }
+
+  function bell() {
+    return el('span', { class: 'buzz-mark', style: 'background:#b7791f;color:#fff', text: '🔔' });
+  }
+
+  /** Put words on screen on a steady clock, independent of the network. */
+  function revealWords(now) {
+    if (!S || !S.question || S.paused || pendingBuzz) return;
+    if (S.state !== 'reading' && S.state !== 'window') return;
+    if (shown >= words.length || now < nextWordAt) return;
+    const speed = S.settings.readingSpeed;
+    if (wordEls[shown]) wordEls[shown].classList.remove('hid');
+    shown += 1;
+    // Keep an even rhythm; after a long stall (hidden tab) restart the beat instead of rushing.
+    nextWordAt = now - nextWordAt > speed ? now + speed : nextWordAt + speed;
   }
 
   function renderLive() {
@@ -421,6 +447,7 @@
   // ------------------------------------------------------------------ timer animation
 
   function tick() {
+    revealWords(performance.now());
     const bar = $('timer');
     const label = $('timer-label');
     if (!timer) {
@@ -456,7 +483,7 @@
     const spoken = speakMode;
     // The mic has to start inside the click itself or some browsers refuse it.
     if (spoken) startListening(); else input.focus();
-    send('room:buzz', { voice: spoken }).then((res) => {
+    send('room:buzz', { voice: spoken, shown }).then((res) => {
       pendingBuzz = false;
       if (res.ok && myAnswerTurn()) {
         if (input.value) socket.emit('room:live', { text: input.value });
