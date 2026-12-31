@@ -73,7 +73,7 @@ label { font-size: 0.9rem; }
 .hero { text-align: center; padding: 2.2rem 1rem 1.4rem; }
 .hero h1 { font-size: 2.2rem; margin: 0 0 0.4rem; color: var(--navy); }
 .hero p { color: var(--muted); max-width: 680px; margin: 0 auto; }
-.home-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; margin-top: 1rem; }
+.home-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1rem; margin-top: 1rem; }
 .home-grid .card { display: flex; flex-direction: column; gap: 0.6rem; }
 .home-grid .card p { margin: 0; color: var(--muted); font-size: 0.92rem; flex: 1; }
 .row { display: flex; gap: 0.5rem; align-items: center; flex-wrap: wrap; }

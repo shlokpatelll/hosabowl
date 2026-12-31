@@ -76,6 +76,14 @@
         <div class="card">
           <h3>Settings <span class="badge gray hidden" id="controlled-badge">host only</span></h3>
           <div class="settings">
+            <div class="setting">
+              <label for="s-mode">Answer by (just you)</label>
+              <select id="s-mode">
+                <option value="type">Typing</option>
+                <option value="speak">Speaking (5 sec)</option>
+              </select>
+            </div>
+            <div class="small muted" id="mode-note">Speaking uses your browser's speech recognition, which may send audio to its maker.</div>
             <fieldset id="settings-fs">
               <div class="setting">
                 <label for="s-speed">Reading speed</label>

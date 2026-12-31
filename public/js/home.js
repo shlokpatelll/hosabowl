@@ -23,6 +23,12 @@
     location.href = `/room/solo-${code}?private=1`;
   });
 
+  document.getElementById('speak-btn').addEventListener('click', async () => {
+    ensureName();
+    const { code } = await getJSON('/api/new-room-code');
+    location.href = `/room/solo-${code}?private=1&speak=1`;
+  });
+
   document.getElementById('create-btn').addEventListener('click', async () => {
     ensureName();
     const raw = document.getElementById('create-code').value;

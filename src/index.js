@@ -170,9 +170,9 @@ export class Hub extends DurableObject {
 
     Object.assign(handlers, {
       'room:next': (c) => c.room.next(c.playerId),
-      'room:buzz': (c) => c.room.buzzIn(c.playerId),
+      'room:buzz': (c, p) => c.room.buzzIn(c.playerId, { voice: !!(p && p.voice) }),
       'room:live': (c, p) => c.room.liveAnswer(c.playerId, p && p.text),
-      'room:answer': (c, p) => c.room.submitAnswer(c.playerId, p && p.text),
+      'room:answer': (c, p) => c.room.submitAnswer(c.playerId, p && p.text, p && p.alternatives),
       'room:pause': (c) => c.room.togglePause(c.playerId),
       'room:settings': (c, p) => c.room.updateSettings(c.playerId, p),
       'room:chat': (c, p) => c.room.chat(c.playerId, p && p.text),

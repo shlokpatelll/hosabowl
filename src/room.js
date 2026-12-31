@@ -16,6 +16,8 @@ const DEFAULT_SETTINGS = Object.freeze({
   controlled: false,   // if true only the host may change settings / skip / pause
 });
 
+const VOICE_ANSWER_MS = 5000;  // time to say an answer
+const VOICE_GRACE_MS = 2000;   // lets the transcript arrive after the 5 seconds
 const POINTS = { correct: 10, neg: -5 };
 const LIMITS = { name: 24, chat: 300, answer: 200, log: 100, history: 50, players: 50 };
 const HOST_GRACE_MS = 15000;
@@ -351,7 +353,7 @@ class Room {
     return { ok: true, paused: this.paused };
   }
 
-  buzzIn(playerId) {
+  buzzIn(playerId, { voice = false } = {}) {
     const p = this.players.get(playerId);
     if (!p) return { error: 'Not in room.' };
     if (this.state !== 'reading' && this.state !== 'window') {
@@ -364,9 +366,12 @@ class Room {
     if (this.state === 'window') {
       clearTimeout(this.timers.window);
     }
-    const ms = this.settings.answerTime * 1000;
+    // Spoken answers get a fixed 5 seconds.
+    const ms = voice ? VOICE_ANSWER_MS : this.settings.answerTime * 1000;
     this.buzz = {
       playerId,
+      voice,
+      ms,
       endsAt: Date.now() + ms,
       liveText: '',
       prompted: false,
@@ -375,7 +380,7 @@ class Room {
     };
     this.state = 'buzz';
     p.buzzes++;
-    this._setAnswerTimer(ms);
+    this._setAnswerTimer(ms + (voice ? VOICE_GRACE_MS : 0));
     this._log('buzz', `${p.name} buzzed.`, p);
     this._emitState();
     return { ok: true };
@@ -396,9 +401,16 @@ class Room {
     return { ok: true };
   }
 
-  submitAnswer(playerId, text) {
+  submitAnswer(playerId, text, alternatives) {
     if (this.state !== 'buzz' || !this.buzz || this.buzz.playerId !== playerId) return { error: 'You are not answering.' };
-    return this._resolveBuzz(cleanText(text, LIMITS.answer));
+    let best = cleanText(text, LIMITS.answer);
+    // Speech recognition offers several guesses at what was said; take the one that fits best.
+    if (this.buzz.voice && Array.isArray(alternatives)) {
+      const guesses = [best, ...alternatives.slice(0, 3).map((a) => cleanText(a, LIMITS.answer))].filter(Boolean);
+      const verdictOf = (g) => judge(g, this.q, { allowPrompt: !this.buzz.prompted }).verdict;
+      best = guesses.find((g) => verdictOf(g) === 'correct') || guesses.find((g) => verdictOf(g) === 'prompt') || guesses[0] || '';
+    }
+    return this._resolveBuzz(best);
   }
 
   _resolveBuzz(text, { force = false, timeout = false } = {}) {
@@ -409,9 +421,8 @@ class Room {
     if (result.verdict === 'prompt') {
       buzz.prompted = true;
       buzz.liveText = text;
-      const ms = this.settings.answerTime * 1000;
-      buzz.endsAt = Date.now() + ms;
-      this._setAnswerTimer(ms);
+      buzz.endsAt = Date.now() + buzz.ms;
+      this._setAnswerTimer(buzz.ms + (buzz.voice ? VOICE_GRACE_MS : 0));
       this._log('judge', `${p ? p.name : 'Player'} answered "${text}" — prompt (be more specific).`, p, { verdict: 'prompt' });
       this._emitState();
       return { ok: true, verdict: 'prompt' };
@@ -588,7 +599,8 @@ class Room {
         liveText: this.buzz.liveText,
         prompted: this.buzz.prompted,
         remainingMs: Math.max(0, this.buzz.endsAt - now),
-        totalMs: this.settings.answerTime * 1000,
+        totalMs: this.buzz.ms,
+        voice: this.buzz.voice,
       } : null,
       windowRemainingMs,
       windowTotalMs: this.settings.buzzWindow * 1000,

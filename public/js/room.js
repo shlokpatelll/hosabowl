@@ -21,6 +21,15 @@
   let pendingSubmit = false;  // Enter pressed before the buzz was confirmed
   let joined = false;
 
+  // Speaking mode is a personal choice, so it lives in this browser and not in the room settings.
+  const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
+  const MODE_KEY = 'hbr:answerMode';
+  const SPEAK_MS = 5000;
+  const speakLink = params.get('speak') === '1';
+  let speakMode = false;
+  try { speakMode = !!SR && (speakLink || localStorage.getItem(MODE_KEY) === 'speak'); } catch { speakMode = !!SR && speakLink; }
+  let voice = null;           // the current listening turn
+
   const socket = io({ autoConnect: false, transports: ['websocket', 'polling'] });
 
   // ------------------------------------------------------------------ setup
@@ -45,6 +54,7 @@
     let name = getName();
     if (!name) name = await askName('');
     me = { name };
+    initSpeakControls();
     socket.connect();
   }
 
@@ -60,6 +70,8 @@
       (res.log || []).forEach(addLog);
       qn = 0; // force a full redraw of the question
       applyState(res.state);
+      // The "Speaking practice" button on the home page starts without multiple choice.
+      if (speakLink && !qn && code.startsWith('solo-') && isHost()) send('room:settings', { questionType: 'free' });
     });
   });
 
@@ -143,8 +155,11 @@
       form.classList.remove('hidden');
       // Keep anything typed while the buzz was in flight (the box opens optimistically).
       if (newTurn && !s.buzz.prompted && !pendingBuzz) input.value = '';
-      input.focus();
+      if (!s.buzz.voice) input.focus();
+      // A prompt ("be more specific") opens the mic again.
+      else if (s.buzz.prompted && !(prev && prev.buzz && prev.buzz.prompted)) startListening();
     } else if (!pendingBuzz) {
+      stopListening();
       form.classList.add('hidden');
       if (document.activeElement === input) input.blur();
     }
@@ -175,7 +190,7 @@
     const buzz = $('buzz-btn');
     const locked = S.lockedOut.includes(me.id);
     buzz.disabled = !((S.state === 'reading' || S.state === 'window') && !S.paused && !locked);
-    buzz.replaceChildren(locked && S.state !== 'revealed' ? 'Locked out' : 'Buzz', el('kbd', { text: 'Space' }));
+    buzz.replaceChildren(locked && S.state !== 'revealed' ? 'Locked out' : speakMode ? '🎤 Buzz & speak' : 'Buzz', el('kbd', { text: 'Space' }));
   }
 
   function renderStatus() {
@@ -438,13 +453,17 @@
     const input = $('answer-input');
     input.value = '';
     $('answer-form').classList.remove('hidden');
-    input.focus();
-    send('room:buzz').then((res) => {
+    const spoken = speakMode;
+    // The mic has to start inside the click itself or some browsers refuse it.
+    if (spoken) startListening(); else input.focus();
+    send('room:buzz', { voice: spoken }).then((res) => {
       pendingBuzz = false;
       if (res.ok && myAnswerTurn()) {
         if (input.value) socket.emit('room:live', { text: input.value });
-        if (pendingSubmit) submitAnswer();
+        if (voice && voice.done) finishListening();
+        else if (pendingSubmit) submitAnswer();
       } else if (!myAnswerTurn()) {
+        stopListening();
         $('answer-form').classList.add('hidden');
         if (document.activeElement === input) input.blur();
       }
@@ -454,7 +473,108 @@
   function submitAnswer() {
     clearTimeout(liveTimer);
     liveTimer = null;
-    send('room:answer', { text: $('answer-input').value });
+    const alternatives = voice ? voice.alternatives : undefined;
+    stopListening();
+    send('room:answer', { text: $('answer-input').value, alternatives });
+  }
+
+  // ------------------------------------------------------------------ speaking
+
+  /** Spoken letters often come back as words ("bee", "see"). */
+  function spokenLetter(text) {
+    if (!S || !S.question || !S.question.hasChoices) return text;
+    const t = text.trim().toLowerCase().replace(/[.!?]$/, '').replace(/^(letter|option|choice) /, '');
+    const letters = { a: 'a', ay: 'a', hey: 'a', b: 'b', be: 'b', bee: 'b', c: 'c', see: 'c', sea: 'c', d: 'd', dee: 'd' };
+    return Object.prototype.hasOwnProperty.call(letters, t) ? letters[t] : text;
+  }
+
+  function startListening() {
+    stopListening();
+    const turn = { heard: '', alternatives: [], done: false, rec: new SR() };
+    voice = turn;
+    const rec = turn.rec;
+    rec.lang = 'en-US';
+    rec.interimResults = true;
+    rec.maxAlternatives = 4;
+    rec.onresult = (e) => {
+      if (voice !== turn) return;
+      const results = [...e.results];
+      turn.heard = spokenLetter(results.map((r) => r[0].transcript).join(' ').trim());
+      turn.alternatives = results.length === 1 ? [...results[0]].slice(1).map((a) => spokenLetter(a.transcript.trim())) : [];
+      $('answer-input').value = turn.heard;
+      if (myAnswerTurn()) socket.emit('room:live', { text: turn.heard });
+    };
+    rec.onerror = (e) => {
+      if (voice !== turn || e.error === 'no-speech' || e.error === 'aborted') return;
+      toast(e.error === 'not-allowed' || e.error === 'service-not-allowed'
+        ? 'Microphone is blocked. Allow it in your browser, or type your answer.'
+        : 'Could not hear you. Type your answer instead.', true);
+      voice = null;
+      clearTimeout(turn.timer);
+      $('answer-input').placeholder = 'Type your answer and press Enter';
+      $('answer-input').focus();
+    };
+    // Recognition ends by itself after a pause in speech.
+    rec.onend = () => {
+      if (voice !== turn) return;
+      if (!turn.heard && performance.now() < turn.until) {
+        try { rec.start(); return; } catch { /* fall through and submit */ }
+      }
+      finishListening();
+    };
+    turn.until = performance.now() + SPEAK_MS;
+    turn.timer = setTimeout(() => {
+      try { rec.stop(); } catch { /* already stopped */ }
+      turn.timer = setTimeout(() => { if (voice === turn) finishListening(); }, 1200);
+    }, SPEAK_MS);
+    $('answer-input').placeholder = 'Listening… say your answer';
+    try { rec.start(); } catch { rec.onerror({ error: 'start-failed' }); }
+  }
+
+  function finishListening() {
+    if (!voice) return;
+    voice.done = true;
+    if (pendingBuzz) return;      // sent once the server confirms the buzz
+    if (!myAnswerTurn()) { stopListening(); return; }
+    $('answer-input').value = voice.heard;
+    submitAnswer();
+  }
+
+  function stopListening() {
+    if (!voice) return;
+    const turn = voice;
+    voice = null;
+    clearTimeout(turn.timer);
+    $('answer-input').placeholder = 'Type your answer and press Enter';
+    try { turn.rec.abort(); } catch { /* already stopped */ }
+  }
+
+  /** Ask for the mic ahead of time so the permission box doesn't eat the 5 seconds. */
+  async function warmUpMic() {
+    try {
+      const stream = await navigator.mediaDevices.getUserMedia({ audio: true });
+      stream.getTracks().forEach((t) => t.stop());
+    } catch {
+      toast('Allow the microphone to answer by speaking.', true);
+    }
+  }
+
+  function initSpeakControls() {
+    const select = $('s-mode');
+    if (!SR) {
+      select.querySelector('[value="speak"]').disabled = true;
+      $('mode-note').textContent = 'Speaking needs Chrome, Edge or Safari.';
+      return;
+    }
+    select.value = speakMode ? 'speak' : 'type';
+    select.addEventListener('change', () => {
+      speakMode = select.value === 'speak';
+      try { localStorage.setItem(MODE_KEY, select.value); } catch { /* ignore */ }
+      if (speakMode) warmUpMic();
+      select.blur();
+      if (S) renderControls();
+    });
+    if (speakMode) warmUpMic();
   }
   function doNext() {
     if (!S || $('next-btn').disabled) return;
