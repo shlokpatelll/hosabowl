@@ -59,7 +59,7 @@
   }
 
   socket.on('connect', () => {
-    socket.emit('room:join', { code, name: getName() || me.name, token: getToken(code), create: { public: !wantPrivate } }, (res) => {
+    socket.emit('room:join', { code, pid: window.HBR.getPlayerId(), name: getName() || me.name, token: getToken(code), create: { public: !wantPrivate } }, (res) => {
       if (!res || res.error) { fatal((res && res.error) || 'Could not join the room.'); socket.disconnect(); return; }
       me = res.you;
       setToken(code, me.token);

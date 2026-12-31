@@ -37,6 +37,18 @@
     try { localStorage.setItem(`hbr:token:${code}`, token); } catch { /* ignore */ }
   }
 
+  /** A random id for this browser, so leaderboard totals add up across rooms. */
+  let playerId = '';
+  function getPlayerId() {
+    if (playerId) return playerId;
+    try { playerId = localStorage.getItem('hbr:pid') || ''; } catch { /* ignore */ }
+    if (!/^[a-f0-9]{32}$/.test(playerId)) {
+      playerId = [...crypto.getRandomValues(new Uint8Array(16))].map((b) => b.toString(16).padStart(2, '0')).join('');
+      try { localStorage.setItem('hbr:pid', playerId); } catch { /* ignore */ }
+    }
+    return playerId;
+  }
+
   let toastTimer = null;
   function toast(message, isError) {
     let t = document.querySelector('.toast');
@@ -77,5 +89,5 @@
     });
   }
 
-  window.HBR = { el, getName, setName, getToken, setToken, toast, getJSON, askName };
+  window.HBR = { getPlayerId, el, getName, setName, getToken, setToken, toast, getJSON, askName };
 })();

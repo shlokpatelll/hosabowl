@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Leaderboard — HOSA Bowl Reader</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <nav class="nav">
+    <div class="nav-inner">
+      <a class="brand" href="/"><span class="logo">HB</span> HOSA Bowl Reader</a>
+      <a class="navlink" href="/">Play</a>
+      <a class="navlink" href="/browse">Question Database</a>
+      <a class="navlink active" href="/leaderboard">Leaderboard</a>
+      <a class="navlink" href="/about">About</a>
+    </div>
+  </nav>
+  <main class="container" style="max-width:920px">
+    <p class="muted small">Totals from every room, updated as people play. The name you play under is shown here publicly.
+      Skipped or timed-out questions and "I was right" overrides don't count.</p>
+    <section class="two-col">
+      <div class="card">
+        <h2>Most questions answered</h2>
+        <table class="cat-table board" id="board-answered"><tr><td class="muted">Loading…</td></tr></table>
+      </div>
+      <div class="card">
+        <h2>Most correct</h2>
+        <table class="cat-table board" id="board-correct"><tr><td class="muted">Loading…</td></tr></table>
+      </div>
+    </section>
+  </main>
+  <script src="/js/common.js"></script>
+  <script src="/js/leaderboard.js"></script>
+</body>
+</html>

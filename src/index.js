@@ -36,6 +36,26 @@ export class Hub extends DurableObject {
     this.rooms = new Map();
     this.emptyTimers = new Map();
     this.sockets = new Map(); // socket id -> socket
+    // Leaderboard totals are the one thing that must survive restarts and deploys.
+    this.sql = state.storage.sql;
+    this.sql.exec(`CREATE TABLE IF NOT EXISTS stats (
+      key TEXT PRIMARY KEY, name TEXT NOT NULL, answered INTEGER NOT NULL, correct INTEGER NOT NULL)`);
+  }
+
+  recordAnswer({ key, name, correct }) {
+    try {
+      this.sql.exec(`INSERT INTO stats (key, name, answered, correct) VALUES (?, ?, 1, ?)
+        ON CONFLICT(key) DO UPDATE SET name = excluded.name, answered = answered + 1, correct = correct + excluded.correct`,
+      key, name, correct ? 1 : 0);
+    } catch (err) {
+      console.error('Leaderboard write failed:', err);
+    }
+  }
+
+  leaderboard(column) {
+    const tiebreak = column === 'correct' ? 'answered ASC' : 'correct DESC';
+    return this.sql.exec(`SELECT name, answered, correct FROM stats WHERE ${column} > 0
+      ORDER BY ${column} DESC, ${tiebreak}, name LIMIT 25`).toArray();
   }
 
   async fetch(request) {
@@ -57,6 +77,7 @@ export class Hub extends DurableObject {
     const json = (data, status = 200) => Response.json(data, { status, headers: SECURITY });
     const path = url.pathname;
     if (path === '/healthz') return json({ ok: true, questions: bank.size, rooms: rooms.size });
+    if (path === '/api/leaderboard') return json({ answered: this.leaderboard('answered'), correct: this.leaderboard('correct') });
     if (path === '/api/categories') return json({ total: bank.size, categories: bank.categoryCounts(), groups: CATEGORY_GROUPS });
     if (path === '/api/rooms') {
       const list = [...rooms.values()]
@@ -96,6 +117,7 @@ export class Hub extends DurableObject {
       code,
       bank,
       settings,
+      onAnswer: (a) => this.recordAnswer(a),
       broadcast: (event, payload) => {
         for (const s of this.sockets.values()) if (s.channel === code) this.emitTo(s, event, payload);
       },
@@ -149,7 +171,9 @@ export class Hub extends DurableObject {
       const room = this.getOrCreateRoom(code, settings);
       if (!room) return reply(ack, { error: 'The server is full. Try again later.' });
       socket.channel = code; // join the channel first so this socket also receives the broadcast state
-      const res = room.join(socket.id, { name: payload.name, token: payload.token });
+      const pid = typeof payload.pid === 'string' && /^[a-f0-9]{32}$/.test(payload.pid) ? payload.pid : '';
+      const statKey = pid ? crypto.createHash('sha256').update(pid).digest('hex') : '';
+      const res = room.join(socket.id, { name: payload.name, token: payload.token, statKey });
       if (res.error) {
         socket.channel = null;
         if (room.players.size === 0) { room.destroy(); rooms.delete(code); }

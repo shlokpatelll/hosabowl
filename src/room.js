@@ -57,7 +57,8 @@ class Room {
    * @param {(event: string, payload: any) => void} opts.broadcast  emit to everyone in the room
    * @param {object} [opts.settings]
    */
-  constructor({ code, bank, broadcast, settings = {}, hostGraceMs = HOST_GRACE_MS }) {
+  constructor({ code, bank, broadcast, settings = {}, hostGraceMs = HOST_GRACE_MS, onAnswer = () => {} }) {
+    this.onAnswer = onAnswer;
     this.code = code;
     this.hostGraceMs = hostGraceMs;
     this.bank = bank;
@@ -101,7 +102,7 @@ class Room {
    * Add a socket to the room. Reuses the player record if the token matches (reconnect / second tab).
    * @returns {{player?: object, error?: string, isNew?: boolean}}
    */
-  join(socketId, { name, token } = {}) {
+  join(socketId, { name, token, statKey } = {}) {
     if (this.destroyed) return { error: 'Room is closed.' };
     if (typeof token === 'string' && this.banned.has(token)) return { error: 'You were removed from this room.' };
     let player = typeof token === 'string' && this.tokens.has(token) ? this.players.get(this.tokens.get(token)) : null;
@@ -124,6 +125,7 @@ class Room {
     } else if (cleanName && cleanName !== player.name) {
       player.name = cleanName;
     }
+    if (statKey) player.statKey = statKey;   // who this is on the public leaderboard
     const wasOnline = player.sockets.size > 0;
     player.sockets.add(socketId);
     if (!this.hostId || !this.players.has(this.hostId)) this.hostId = player.id;
@@ -445,6 +447,8 @@ class Room {
       wordIndex: this.wordIndex,
     };
     this.results.push(entry);
+    // Only real answers count for the leaderboard (not silence, and not "I was right" overrides).
+    if (p && p.statKey && text) this.onAnswer({ key: p.statKey, name: p.name, correct });
     if (p) {
       p.score += points;
       if (correct) p.correct++;
